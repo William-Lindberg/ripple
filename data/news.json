@@ -1,0 +1,210 @@
+{
+  "updatedAt": "2026-12-16T19:41:15Z",
+  "sample": false,
+  "articles": [
+    {
+      "id": "20261216-around-seven-million-households-in-england-need",
+      "topic": "Economy",
+      "sub": "Energy bills",
+      "region": "United Kingdom",
+      "countries": [
+        "826"
+      ],
+      "headline": "Around seven million households in England need to act to get £100 energy payment promptly",
+      "dek": "Around 20 million households will get £100, mostly paid automatically in January. Letters explain how those not paying Council Tax by Direct Debit can get it paid into their bank account.",
+      "body": [
+        "The government is writing to households in England about how to get a £100 Household Energy Payment this winter, HM Treasury said on 16 December. The Treasury said the payment will go to around 20 million households whose homes are in Council Tax bands A to D. It says that is around 80% of households in England. Most will get the money paid automatically into their bank account in January.",
+        "The Treasury estimates that around seven million eligible households do not pay Council Tax by Direct Debit, an automatic regular payment from a bank account. It said these households need to act if they want their £100 promptly. Letters from the Chancellor are arriving from the week of 16 December. They explain how to share bank details safely with the local council.",
+        "Eligible households that already pay Council Tax by Direct Debit do not need to do anything, the Treasury said. Households that do not share their bank details will still get the £100. But it will be added as credit to their Council Tax account, instead of being paid into their bank account.",
+        "The government says the payment is meant to help with higher energy costs, which it says are caused by global conflicts. It said councils will get an extra £100 million for vulnerable households who are not eligible for the payment. It has also extended a cut to VAT, a tax on goods and services, on electricity bills until 30 June 2027. The government says this takes £50 off the annual price cap.",
+        "The Treasury did not say how big the January price cap rise will be. It gave no deadline for sharing bank details, and no exact date for the automatic payments. It did not say who qualifies for the extra council help, or how people can check that a letter is genuine.",
+        "The announcement covers only bands A to D in England. It does not say whether other parts of the UK or higher bands get similar help. It is the only source for this story and includes no views from outside the government.",
+        "The energy price cap is due to rise in January, the Treasury said. It says around a third of households are on fixed tariffs, deals with a price set for a fixed time, and are protected from the rise while their deal lasts. The Chancellor urged families to shop around and check whether another tariff would be cheaper for their home.",
+        "The government also plans to remove standing charges, the fixed daily part of a bill, from gas bills, but gave no exact date. The Chancellor said he is bringing forward energy reforms to lower bills in the long term, without giving details. The Energy Secretary said the only lasting way to lower bills is to make the energy system less exposed to fossil fuel prices. She urged people to follow the guidance and check what other support they can get."
+      ],
+      "keyPoints": [
+        "The Treasury says around 20 million households in England will get a £100 energy payment.",
+        "Most will get it paid automatically into their bank account in January.",
+        "Around seven million who do not pay Council Tax by Direct Debit need to share bank details to be paid promptly."
+      ],
+      "impacts": [
+        "If you live in England in Council Tax bands A to D and pay by Direct Debit, the government says the £100 should arrive in your bank account automatically in January.",
+        "If you are eligible but pay Council Tax another way, the letter explains how to give your council your bank details; if you do not, the £100 will be added as credit to your Council Tax account instead.",
+        "If you are on a fixed energy tariff, the government says you are protected from the January price cap rise while that deal lasts."
+      ],
+      "whyItMatters": "The payment is part of the government's effort to help households with higher energy costs, which it links to global conflicts, as the energy price cap rises.",
+      "contested": false,
+      "sources": [
+        {
+          "name": "HM Treasury",
+          "url": "https://www.gov.uk/government/news/millions-urged-to-take-steps-to-receive-100-household-energy-payment-from-government-they-are-entitled-to-this-winter"
+        }
+      ],
+      "readMin": 3,
+      "developing": true,
+      "publishedAt": "2026-12-16T19:41:15Z",
+      "format": "breaking",
+      "sections": [
+        {
+          "heading": "What happened",
+          "paragraphs": [
+            "The government is writing to households in England about how to get a £100 Household Energy Payment this winter, HM Treasury said on 16 December. The Treasury said the payment will go to around 20 million households whose homes are in Council Tax bands A to D. It says that is around 80% of households in England. Most will get the money paid automatically into their bank account in January.",
+            "The Treasury estimates that around seven million eligible households do not pay Council Tax by Direct Debit, an automatic regular payment from a bank account. It said these households need to act if they want their £100 promptly. Letters from the Chancellor are arriving from the week of 16 December. They explain how to share bank details safely with the local council."
+          ]
+        },
+        {
+          "heading": "What we know",
+          "paragraphs": [
+            "Eligible households that already pay Council Tax by Direct Debit do not need to do anything, the Treasury said. Households that do not share their bank details will still get the £100. But it will be added as credit to their Council Tax account, instead of being paid into their bank account.",
+            "The government says the payment is meant to help with higher energy costs, which it says are caused by global conflicts. It said councils will get an extra £100 million for vulnerable households who are not eligible for the payment. It has also extended a cut to VAT, a tax on goods and services, on electricity bills until 30 June 2027. The government says this takes £50 off the annual price cap."
+          ]
+        },
+        {
+          "heading": "What is not yet known",
+          "paragraphs": [
+            "The Treasury did not say how big the January price cap rise will be. It gave no deadline for sharing bank details, and no exact date for the automatic payments. It did not say who qualifies for the extra council help, or how people can check that a letter is genuine.",
+            "The announcement covers only bands A to D in England. It does not say whether other parts of the UK or higher bands get similar help. It is the only source for this story and includes no views from outside the government."
+          ]
+        },
+        {
+          "heading": "What happens next",
+          "paragraphs": [
+            "The energy price cap is due to rise in January, the Treasury said. It says around a third of households are on fixed tariffs, deals with a price set for a fixed time, and are protected from the rise while their deal lasts. The Chancellor urged families to shop around and check whether another tariff would be cheaper for their home.",
+            "The government also plans to remove standing charges, the fixed daily part of a bill, from gas bills, but gave no exact date. The Chancellor said he is bringing forward energy reforms to lower bills in the long term, without giving details. The Energy Secretary said the only lasting way to lower bills is to make the energy system less exposed to fossil fuel prices. She urged people to follow the guidance and check what other support they can get."
+          ]
+        }
+      ],
+      "seo": {
+        "title": "£100 Household Energy Payment: who needs to act",
+        "description": "Around 20 million households in England will get a £100 energy payment; around seven million need to share bank details to be paid promptly.",
+        "slug": "seven-million-households-england-act-100-energy-payment",
+        "keywords": [
+          "Household Energy Payment",
+          "£100 energy payment",
+          "Council Tax Direct Debit",
+          "energy price cap",
+          "fixed tariffs"
+        ],
+        "tags": [
+          "energy bills",
+          "United Kingdom",
+          "household finances",
+          "Council Tax"
+        ]
+      },
+      "imageAlt": "A household energy bill and an envelope lying on a doormat inside a front door"
+    }
+  ],
+  "markets": [
+    {
+      "label": "Shares worldwide",
+      "value": "4,460",
+      "change": 0.3,
+      "note": "Big company shares up a little; good for pensions",
+      "term": "Stock index"
+    },
+    {
+      "label": "Oil (a barrel)",
+      "value": "$66.20",
+      "change": -0.6,
+      "note": "Oil cheaper; fuel prices stay steady",
+      "term": "Inflation"
+    },
+    {
+      "label": "US long-term loan cost",
+      "value": "4.08%",
+      "change": -0.5,
+      "note": "Mortgage rates may ease slightly",
+      "term": "Bond yield"
+    },
+    {
+      "label": "1 euro in dollars",
+      "value": "1.172",
+      "change": 0.2,
+      "note": "Euro buys a bit more in dollars",
+      "term": "Exchange rate"
+    }
+  ],
+  "glossary": [
+    {
+      "term": "Inflation",
+      "def": "The pace at which prices rise over time. With 3% inflation, a basket of shopping that cost $100 last year costs about $103 now."
+    },
+    {
+      "term": "Interest rate",
+      "def": "The price of borrowing money, shown as a yearly percentage. Borrow $1,000 at 5% and you pay about $50 in interest a year."
+    },
+    {
+      "term": "Central bank",
+      "def": "A public institution that sets a country's main interest rate and manages its money. Its choices affect what your mortgage or savings account pays."
+    },
+    {
+      "term": "GDP",
+      "def": "Gross domestic product: the total value of everything a country produces in a year. It is the main yardstick for how big an economy is."
+    },
+    {
+      "term": "Recession",
+      "def": "A period when the economy shrinks, usually for six months or more. Shops sell less, firms hire fewer people, and jobs get harder to find."
+    },
+    {
+      "term": "Tariff",
+      "def": "A tax on goods brought in from abroad. A 10% tariff on a $20 imported shirt adds $2, often passed on to shoppers."
+    },
+    {
+      "term": "Exchange rate",
+      "def": "How much one currency is worth in another. It decides how many euros your dollars buy when you go on holiday."
+    },
+    {
+      "term": "Bond yield",
+      "def": "The yearly return investors earn for lending to a government or company. When yields rise, banks often raise mortgage and loan rates too."
+    },
+    {
+      "term": "Unemployment rate",
+      "def": "The share of people who want a job and are looking, but cannot find one. A rate of 5% means 5 in every 100 job-seekers."
+    },
+    {
+      "term": "Stock index",
+      "def": "A single number tracking the share prices of a group of companies. Think of it as a thermometer for the stock market; pension funds often follow one."
+    },
+    {
+      "term": "Fixed vs variable rate",
+      "def": "A fixed rate stays the same for a set period. A variable rate moves with the central bank, so your monthly loan payment can go up or down."
+    },
+    {
+      "term": "Purchasing power",
+      "def": "How much your money can buy. If prices rise 4% but your pay rises 2%, the same wage buys less shopping than before."
+    },
+    {
+      "term": "Coalition government",
+      "def": "A government formed by two or more parties that agree to share power because none won a majority alone, like housemates agreeing on shared rules."
+    },
+    {
+      "term": "Referendum",
+      "def": "A public vote on one specific question, rather than choosing people. Voters might be asked yes or no on changing the voting age."
+    },
+    {
+      "term": "Sanctions",
+      "def": "Penalties one country or group places on another, such as banning trade or freezing bank accounts. They can make some imported goods scarcer or pricier."
+    },
+    {
+      "term": "Emissions",
+      "def": "Gases released into the air, mainly from burning fuel. Driving a petrol car or heating a home with gas both produce carbon dioxide emissions."
+    },
+    {
+      "term": "Artificial intelligence",
+      "def": "Computer software that learns patterns from large amounts of data to do tasks like answering questions. Phone voice assistants and photo search use it."
+    },
+    {
+      "term": "Public health emergency",
+      "def": "An official declaration that a disease or health threat needs urgent, coordinated action. It can unlock extra funding, vaccines, or travel advice quickly."
+    },
+    {
+      "term": "Council Tax",
+      "def": "A local tax on homes in Britain, paid to the council, with the amount set by which value band a home is in."
+    },
+    {
+      "term": "Energy price cap",
+      "def": "A limit set by the regulator on the prices suppliers can charge households on standard energy deals."
+    }
+  ]
+}

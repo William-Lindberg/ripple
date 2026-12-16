@@ -1,0 +1,6 @@
+# Ripple's own site. Everyone may read and index it.
+User-agent: *
+Allow: /
+
+Sitemap: https://william-lindberg.github.io/ripple/sitemap.xml
+Sitemap: https://william-lindberg.github.io/ripple/news-sitemap.xml
