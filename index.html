@@ -14,6 +14,10 @@
 <meta property="og:description" content="The day's news in plain English, with what each story means for you.">
 <meta property="og:type" content="website">
 <meta name="theme-color" content="#060a0e" id="theme-color">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<meta name="apple-mobile-web-app-title" content="Ripple">
+<meta name="mobile-web-app-capable" content="yes">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='15' fill='%232fd6c9'/%3E%3Ccircle cx='16' cy='16' r='9.5' fill='none' stroke='%23060a0e' stroke-width='2'/%3E%3Ccircle cx='16' cy='16' r='4' fill='%23060a0e'/%3E%3C/svg%3E">
 <link rel="preload" href="data/news.json" as="fetch" crossorigin>
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -407,6 +411,7 @@ footer{background:var(--bg-2);border-top:1px solid var(--line);padding:48px 0 32
 .flinks{display:flex;flex-wrap:wrap;gap:4px 20px;margin-top:28px}
 .flinks a{color:var(--ink);font-weight:600;text-decoration:none;min-height:44px;display:inline-flex;align-items:center}
 .flinks a:hover{color:var(--accent-text);text-decoration:underline;text-underline-offset:3px}
+.nl{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px 20px;margin-top:14px;padding:14px 16px;border:1px solid var(--line);border-radius:14px}.nl>div{display:grid;gap:2px}.nl span{color:var(--soft);font-size:14px}
 .fine{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 20px;margin-top:12px;padding-top:16px;border-top:1px solid var(--line)}
 
 /* ===== article page (calm reading surface) ===== */
@@ -792,6 +797,8 @@ dialog.sheet .in>.btn{position:sticky;bottom:calc(12px + env(safe-area-inset-bot
    <div><b data-edit="foot.t4" data-edit-label="Box 4: title">Corrections</b><span data-edit="foot.x4" data-edit-label="Box 4: text">Mistakes are fixed openly with a dated note at the top of the story.</span></div>
   </div>
   <div class="flinks"><a href="#about">How Ripple works</a><a href="#about" data-sec="corrections">Corrections</a><a href="#search">Search</a></div>
+  <div class="nl" id="nl" hidden><div><b data-edit="nl.title" data-edit-label="Email sign-up: title">Get the morning briefing</b><span data-edit="nl.text" data-edit-label="Email sign-up: text">The day's top stories in your inbox each morning, explained in plain English.</span></div><a class="btn" id="nl-go" href="#" target="_blank" rel="noopener" data-edit="nl.button" data-edit-label="Email sign-up: button">Sign up by email</a></div>
+  <div class="nl" id="app-install" hidden><div><b>Get Ripple as an app</b><span>Add it to your home screen. It opens like an app and works without a connection.</span></div><button class="btn ghost" type="button" id="app-go">Install</button></div>
   <div class="fine"><span><b style="color:var(--ink)">Ripple</b> · <span data-edit="foot.tag" data-edit-label="Short line after the name Ripple">the news, explained for you</span></span><span id="fine-note">Prototype: all stories and figures are samples, not live news</span></div>
  </div>
 </footer>
@@ -1595,6 +1602,7 @@ let TEXTS = {};
 function applyTexts(root = document) {
   root.querySelectorAll('[data-edit]').forEach((el) => { const v = TEXTS[el.dataset.edit]; if (typeof v === 'string' && v) el.textContent = v; });
   const n = $('#sitenote'); if (n) n.hidden = !TEXTS['notice.text'];
+  const nu = String(TEXTS['newsletter.url'] || ''), nl = $('#nl'); if (nl) { nl.hidden = !/^https:\/\//.test(nu); if (!nl.hidden) $('#nl-go').href = nu; }
 }
 fetch('data/site.json', { cache: 'no-cache' }).then((r) => (r.ok ? r.json() : {})).then((d) => { if (d && typeof d === 'object') { TEXTS = d; applyTexts(); } }).catch(() => {});
 function renderAbout() {
@@ -2018,6 +2026,11 @@ function loadMap() {
 /* a deep link (story, search, country) shows a skeleton, not the homepage, until the data arrives */
 { const h = location.hash.replace(/^#/, ''); if (h && h !== 'top' && !HOME_SECTIONS.includes(h)) { $('#v-home').hidden = true; $('#main').insertAdjacentHTML('afterbegin', '<div class="vskel" aria-hidden="true"><div class="skel" style="height:16px;width:30%"></div><div class="skel" style="height:96px"></div><div class="skel" style="height:56px"></div><div class="skel" style="height:280px"></div></div>'); } }
 const countriesDone = loadCountries().then(() => {}, () => {});
+let installEvt = null;  // the browser's 'install this app' offer, shown as a button in the footer
+window.addEventListener('beforeinstallprompt', (e) => { e.preventDefault(); installEvt = e; $('#app-install').hidden = false; });
+$('#app-go').addEventListener('click', async () => { if (!installEvt) return; installEvt.prompt(); await installEvt.userChoice.catch(() => {}); installEvt = null; $('#app-install').hidden = true; });
+window.addEventListener('appinstalled', () => { $('#app-install').hidden = true; });
+if ('serviceWorker' in navigator && location.protocol === 'https:') navigator.serviceWorker.register('sw.js').catch(() => {});  // installable app, offline reading
 loadNews();
 fetchWorld().catch(() => {});
 if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', loadMap); else loadMap();
