@@ -1,7 +1,101 @@
 {
-  "updatedAt": "2026-12-16T19:41:15Z",
+  "updatedAt": "2026-12-17T15:52:04Z",
   "sample": false,
   "articles": [
+    {
+      "id": "20261217-bank-of-england-keeps-interest-rate-at-4-after-a",
+      "topic": "Economy",
+      "sub": "Interest rates",
+      "region": "United Kingdom",
+      "countries": [
+        "826"
+      ],
+      "headline": "Bank of England keeps interest rate at 4% after a 5-4 vote",
+      "dek": "Four of the Bank's rate-setters wanted a rise to 4.25%. The Bank said another rise is possible as soon as February.",
+      "body": [
+        "The Bank of England kept Bank Rate, its main interest rate, at 4%. Its Monetary Policy Committee voted 5-4 at a meeting that ended on 16 December. Four members voted to raise the rate by 0.25 percentage points, to 4.25%.",
+        "The committee raised Bank Rate at its November meeting. It said the evidence since then did not justify a second rise in a row. But it said a further rise as soon as February is possible.",
+        "UK inflation, the rate at which prices rise over time, was 3.6% in November, the Bank said. Inflation for services was 3.7%. Both were unchanged from the month before. Because inflation was at 3.6%, the Governor and the Chancellor of the Exchequer exchanged open letters, which were published with the minutes.",
+        "Global energy prices have fallen since November but are still higher than before the Middle East conflict, according to the Bank. Ofgem's energy price cap for January to March will rise by around 26% to £2,166. The Bank forecasts that inflation will climb to around 4% by mid-2027, because high energy prices will push up household bills. It said that peak is lower than it forecast in November.",
+        "The Bank said it is unclear how much the recent strength in the economy reflects stronger supply as well as demand. So far there has been limited evidence that higher energy costs are pushing up other prices. Bank staff expect these knock-on effects to build, adding around 0.7 percentage points to inflation by the second quarter of 2027. How big they get will depend on how far firms can pass higher energy costs on to customers, the Bank said.",
+        "The committee said it will adjust Bank Rate as needed to bring inflation back to its 2% target in the medium term. In a survey of market participants that closed on 4 December, the typical expectation was a rate rise at this meeting. A sizeable minority expected no change. The typical view in that survey was that Bank Rate would peak at 4.5%, up from 4.25% in November."
+      ],
+      "keyPoints": [
+        "The Bank of England kept its main interest rate at 4%.",
+        "Four of the committee's members voted for a rise to 4.25%.",
+        "The Bank said another rise is possible as soon as February."
+      ],
+      "impacts": [
+        "If you are looking for a new mortgage, the Bank said typical quoted mortgage rates have already risen by 1.2-1.3 percentage points since February.",
+        "If you pay for energy on a standard deal, Ofgem's price cap for January to March will rise by around 26% to £2,166.",
+        "If you are planning a household budget, the Bank forecasts that inflation will climb to around 4% by mid-2027."
+      ],
+      "whyItMatters": "The Bank said its recent rate rises have been passed on fully and quickly to borrowing costs for UK households and businesses, at a time when energy costs are pushing prices up.",
+      "contested": true,
+      "sources": [
+        {
+          "name": "Bank of England",
+          "url": "https://www.bankofengland.co.uk/monetary-policy-summary-and-minutes/2026/december-2026"
+        }
+      ],
+      "readMin": 2,
+      "developing": true,
+      "publishedAt": "2026-12-17T15:52:04Z",
+      "views": {
+        "supporters": "Five committee members voted to keep the rate at 4%. The committee said the evidence since its November rise did not justify a second rise in a row, with limited evidence so far that the energy shock is pushing up other prices.",
+        "critics": "Four committee members voted to raise the rate to 4.25%. The committee said price pressure will build the longer energy prices stay high, and that recent strength in the economy could make knock-on effects more likely."
+      },
+      "format": "breaking",
+      "sections": [
+        {
+          "heading": "What happened",
+          "paragraphs": [
+            "The Bank of England kept Bank Rate, its main interest rate, at 4%. Its Monetary Policy Committee voted 5-4 at a meeting that ended on 16 December. Four members voted to raise the rate by 0.25 percentage points, to 4.25%.",
+            "The committee raised Bank Rate at its November meeting. It said the evidence since then did not justify a second rise in a row. But it said a further rise as soon as February is possible."
+          ]
+        },
+        {
+          "heading": "What we know",
+          "paragraphs": [
+            "UK inflation, the rate at which prices rise over time, was 3.6% in November, the Bank said. Inflation for services was 3.7%. Both were unchanged from the month before. Because inflation was at 3.6%, the Governor and the Chancellor of the Exchequer exchanged open letters, which were published with the minutes.",
+            "Global energy prices have fallen since November but are still higher than before the Middle East conflict, according to the Bank. Ofgem's energy price cap for January to March will rise by around 26% to £2,166. The Bank forecasts that inflation will climb to around 4% by mid-2027, because high energy prices will push up household bills. It said that peak is lower than it forecast in November."
+          ]
+        },
+        {
+          "heading": "What is not yet known",
+          "paragraphs": [
+            "The Bank said it is unclear how much the recent strength in the economy reflects stronger supply as well as demand. So far there has been limited evidence that higher energy costs are pushing up other prices. Bank staff expect these knock-on effects to build, adding around 0.7 percentage points to inflation by the second quarter of 2027. How big they get will depend on how far firms can pass higher energy costs on to customers, the Bank said."
+          ]
+        },
+        {
+          "heading": "What happens next",
+          "paragraphs": [
+            "The committee said it will adjust Bank Rate as needed to bring inflation back to its 2% target in the medium term. In a survey of market participants that closed on 4 December, the typical expectation was a rate rise at this meeting. A sizeable minority expected no change. The typical view in that survey was that Bank Rate would peak at 4.5%, up from 4.25% in November."
+          ]
+        }
+      ],
+      "seo": {
+        "title": "Bank of England keeps interest rate at 4% in 5-4 vote",
+        "description": "The Bank of England held its main interest rate at 4% after a 5-4 vote and said a rise as soon as February is possible.",
+        "slug": "bank-england-keeps-interest-rate-4-percent-vote",
+        "keywords": [
+          "Bank of England interest rate",
+          "Bank Rate 4%",
+          "UK inflation 3.6%",
+          "mortgage rates",
+          "energy price cap",
+          "Monetary Policy Committee"
+        ],
+        "tags": [
+          "interest rates",
+          "United Kingdom",
+          "Bank of England",
+          "inflation"
+        ]
+      },
+      "imageAlt": "The stone front of the Bank of England building in the City of London",
+      "checkedBy": "ai"
+    },
     {
       "id": "20261216-around-seven-million-households-in-england-need",
       "topic": "Economy",
@@ -248,6 +342,14 @@
     {
       "term": "Energy price cap",
       "def": "A limit set by the regulator on the prices suppliers can charge households on standard energy deals."
+    },
+    {
+      "term": "Monetary Policy Committee",
+      "def": "The group at the Bank of England that decides the main interest rate."
+    },
+    {
+      "term": "Bank Rate",
+      "def": "The main interest rate set by the Bank of England, which affects what banks charge for loans."
     }
   ],
   "marketsSample": false,
