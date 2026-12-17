@@ -92,7 +92,8 @@
           "Council Tax"
         ]
       },
-      "imageAlt": "A household energy bill and an envelope lying on a doormat inside a front door"
+      "imageAlt": "A household energy bill and an envelope lying on a doormat inside a front door",
+      "checkedBy": "person"
     }
   ],
   "markets": [
@@ -105,7 +106,7 @@
       "note": "Oil cheaper than last month; fuel prices may ease",
       "term": "Inflation",
       "asOf": "2026-11",
-      "prev": 125.0,
+      "prev": 125,
       "prevAsOf": "2026-10",
       "source": "World Bank Commodity Price Data (The Pink Sheet)",
       "url": "https://www.worldbank.org/en/research/commodity-markets",

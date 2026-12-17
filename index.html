@@ -755,8 +755,8 @@ dialog.sheet .in>.btn{position:sticky;bottom:calc(12px + env(safe-area-inset-bot
       <div class="tool" id="paycheck">
        <h3 data-edit="home.pay" data-edit-label="Title of the pay check">Is your pay keeping up with prices?</h3>
        <div class="fields">
-        <label class="field"><span id="paylbl">Monthly take-home pay</span><input id="pay" type="number" inputmode="decimal" min="0" step="any" placeholder="e.g. 2500"></label>
-        <label class="field">Your raise this year, %<input id="raise" type="number" inputmode="decimal" step="any" placeholder="e.g. 3"></label>
+        <label class="field"><span id="paylbl">Monthly take-home pay</span><input id="pay" type="text" inputmode="decimal" autocomplete="off" placeholder="e.g. 2500"></label>
+        <label class="field">Your raise this year, %<input id="raise" type="text" inputmode="decimal" autocomplete="off" placeholder="e.g. 3"></label>
        </div>
        <p class="answer" id="ans" aria-live="polite">Type your pay to see.</p>
        <div class="bars2" id="bars2"></div>
@@ -794,7 +794,7 @@ dialog.sheet .in>.btn{position:sticky;bottom:calc(12px + env(safe-area-inset-bot
   <div class="fgrid">
    <div><b data-edit="foot.t1" data-edit-label="Box 1: title">Facts first</b><span data-edit="foot.x1" data-edit-label="Box 1: text">Our stories link to the official sources they rely on, such as central banks, statistics offices and the UN.</span></div>
    <div><b data-edit="foot.t2" data-edit-label="Box 2: title">Both sides</b><span data-edit="foot.x2" data-edit-label="Box 2: text">When people disagree about a policy, we show the strongest case on each side.</span></div>
-   <div><b data-edit="foot.t3" data-edit-label="Box 3: title">AI-assisted, human-checked</b><span data-edit="foot.x3" data-edit-label="Box 3: text">AI drafts summaries from the sources; a person checks each one before it goes live.</span></div>
+   <div><b data-edit="foot.t3" data-edit-label="Box 3: title">AI-assisted, fact-checked</b><span data-edit="foot.x3" data-edit-label="Box 3: text">AI drafts each story from its sources, then a separate check compares every sentence with those sources. Only stories that pass go live, and each one says whether an editor also checked it.</span></div>
    <div><b data-edit="foot.t4" data-edit-label="Box 4: title">Corrections</b><span data-edit="foot.x4" data-edit-label="Box 4: text">Mistakes are fixed openly with a dated note at the top of the story.</span></div>
   </div>
   <div class="flinks"><a href="#about">How Ripple works</a><a href="#about" data-sec="corrections">Corrections</a><a href="#search">Search</a></div>
@@ -871,7 +871,7 @@ function wIcon(k) {
   const DEFS = `<defs><radialGradient id="${p}s" cx=".4" cy=".35"><stop offset="0" stop-color="#ffe680"/><stop offset="1" stop-color="#ffb21e"/></radialGradient><linearGradient id="${p}c" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff"/><stop offset="1" stop-color="#d6dde8"/></linearGradient><linearGradient id="${p}d" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#c7cfdb"/><stop offset="1" stop-color="#8a96a8"/></linearGradient></defs>`;
   const sun = (x, y, r) => `<g stroke="#f0a400" stroke-width="3" stroke-linecap="round">${[0, 45, 90, 135, 180, 225, 270, 315].map((a) => { const c = Math.cos(a * Math.PI / 180), s = Math.sin(a * Math.PI / 180); return `<line x1="${x + c * (r + 5)}" y1="${y + s * (r + 5)}" x2="${x + c * (r + 10)}" y2="${y + s * (r + 10)}"/>`; }).join('')}</g><circle cx="${x}" cy="${y}" r="${r}" fill="url(#${p}s)"/>`;
   const cloud = (d) => `<path d="M20 58h34a12 12 0 0 0 0-24 16 16 0 0 0-30-4 13 13 0 0 0-4 28z" fill="url(#${p}${d ? 'd' : 'c'})" stroke="rgba(60,70,90,.25)"/>`;
-  const I = { sun: sun(36, 36, 14), part: sun(28, 26, 11) + cloud(false), rain: cloud(true) + '<g stroke="#3b82f6" stroke-width="3.2" stroke-linecap="round"><line x1="26" y1="62" x2="23" y2="69"/><line x1="37" y1="62" x2="34" y2="69"/><line x1="48" y1="62" x2="45" y2="69"/></g>', storm: cloud(true) + '<path d="M38 56 30 66h7l-4 9 11-13h-7l4-6z" fill="#ffc21e" stroke="#d08a00" stroke-width="1"/>' };
+  const I = { none: '<circle cx="36" cy="36" r="17" fill="none" stroke="currentColor" stroke-opacity=".4" stroke-width="3" stroke-dasharray="6 6"/>', sun: sun(36, 36, 14), part: sun(28, 26, 11) + cloud(false), rain: cloud(true) + '<g stroke="#3b82f6" stroke-width="3.2" stroke-linecap="round"><line x1="26" y1="62" x2="23" y2="69"/><line x1="37" y1="62" x2="34" y2="69"/><line x1="48" y1="62" x2="45" y2="69"/></g>', storm: cloud(true) + '<path d="M38 56 30 66h7l-4 9 11-13h-7l4-6z" fill="#ffc21e" stroke="#d08a00" stroke-width="1"/>' };
   return `<svg viewBox="0 0 72 72" aria-hidden="true">${DEFS}${I[k]}</svg>`;
 }
 const MEASURE = {
@@ -886,7 +886,13 @@ function forecast(c) {
   f.push(['Borrowing', ...(r <= 3 ? ['sun', 'Cheap', 'Loans are cheap. Savings earn little.', 'Borrowing costs are low; savings accounts pay little.'] : r <= 7 ? ['part', 'Normal', 'Loans cost a normal amount.', 'Loan and savings rates are around their usual levels.'] : r <= 15 ? ['rain', 'Expensive', 'Loans and credit cards cost a lot.', 'Paying off card debt first saves the most money.'] : ['storm', 'Very expensive', 'Borrowing is very costly.', 'New debt is very costly; savings rates are high.']), `Central bank rate ${fmt(r)}%`]);
   f.push(['Jobs', ...(u <= 4 ? ['sun', 'Plenty', 'Most people who want work find it.', 'Employers are competing for staff, which helps when asking for a raise.'] : u <= 7 ? ['part', 'Okay', 'Jobs are there, but searches take time.', 'Job searches may take a few months.'] : u <= 12 ? ['rain', 'Harder', 'Finding work is harder than usual.', 'Job searches are taking longer than usual.'] : ['storm', 'Very hard', 'Many people cannot find work.', 'Many people are competing for each opening.']), `${fmt(u)}% out of work`]);
   f.push(['Your currency', ...(usd ? ['sun', 'Steady', 'Other currencies are measured against it.', 'How far your dollars go abroad depends on each country.'] : x >= 3 ? ['sun', 'Stronger', 'Imports and trips abroad got cheaper.', 'Imported goods and holidays abroad cost a little less.'] : x >= -3 ? ['part', 'Steady', 'About the same as a year ago.', 'Import prices are not being pushed up by the currency.'] : x >= -12 ? ['rain', 'Weaker', 'Imports and travel cost more.', 'Imported food, fuel and phones may cost more.'] : ['storm', 'Much weaker', 'Imports cost a lot more.', 'Imported goods cost much more; prices may keep rising.']), usd ? 'The yardstick for others' : `${sign(x)}% vs US dollar`]);
-  return f.map(([k, ic, w, m, you, n]) => ({ k, ic, w, m, you, n }));
+  // only official, up-to-date figures: a missing or sample figure is never turned into a forecast
+  const meta = c.stats_meta || {}, field = { Prices: 'inflation', Borrowing: 'policyRate', Jobs: 'unemployment', 'Your currency': 'fxYoY' };
+  return f.map(([k, ic, w, m, you, n]) => {
+    const x = meta[field[k]];
+    if (!(k === 'Your currency' && usd) && (!x || x.sample || c.statsSample !== false && !x.source)) return { k, ic: 'none', w: 'No figure yet', m: 'We have no recent official figure for this.', you: 'We only show figures from official sources, and we have none recent enough for this yet.', n: '', none: true };
+    return { k, ic, w, m, you, n: x && x.stale ? `${n} · older figure` : n };
+  });
 }
 
 /* ================= state ================= */
@@ -1231,11 +1237,11 @@ function guessCountry() {
   return null;
 }
 /* Where a country's figures came from (data/countries.json stats_meta, filled by the figures updater). */
-function figSample(c) { const m = c.stats_meta || {}; return c.statsSample !== false || ['inflation', 'policyRate', 'unemployment', 'fxYoY'].some((f) => !m[f] || m[f].sample); }
+function figSample() { return false; } // sample figures are no longer shown at all (see forecast)
 function figSources(c) {
   const m = c.stats_meta || {}, src = new Map();
   for (const f of ['inflation', 'policyRate', 'unemployment', 'fxYoY']) { const x = m[f]; if (x && !x.sample && x.source) src.set(x.source, x.period || x.asOf || ''); }
-  if (!src.size) return `national statistics office and central bank figures for ${c.name} · sample figures`;
+  if (!src.size) return 'no official figures yet';
   return [...src].map(([s, p]) => p ? `${s} (${p})` : s).join(', ') + (figSample(c) ? ' · some figures are samples' : '');
 }
 function setCountry(id, auto = false) {
@@ -1358,7 +1364,7 @@ function renderArticle(a) {
     <div class="krow"><span class="kick">${esc(a.topic)}</span><span class="meta" aria-hidden="true">·</span><span class="kick" style="--c:var(--soft)">${esc(a.sub)}</span><span class="meta" aria-hidden="true">·</span><span class="kick" style="--c:var(--soft)">${esc(rname(a.region))}</span>${a.developing ? DEV : ''}${NEWS.sample && !a.byHand ? '<span class="chip">Sample story</span>' : ''}</div>
     <h1 tabindex="-1" id="view-h">${esc(a.headline)}</h1>
     <p class="dek">${esc(a.dek)}</p>
-    <div class="byline"><b>Ripple editorial team</b><span>Published <time datetime="${esc(a.publishedAt)}">${esc(absTime(a.publishedAt))}</time></span>${a.updatedAt ? `<span class="upd${a.developing ? ' al' : ''}">Updated <time datetime="${esc(a.updatedAt)}" title="${esc(absTime(a.updatedAt))}">${esc(clock(a.updatedAt))}</time></span>` : ''}<span>${esc(a.readMin)} min read</span><a class="chip" href="#about">${a.byHand ? 'Written by our editor' : 'AI-assisted · human-checked'}</a></div>
+    <div class="byline"><b>Ripple editorial team</b><span>Published <time datetime="${esc(a.publishedAt)}">${esc(absTime(a.publishedAt))}</time></span>${a.updatedAt ? `<span class="upd${a.developing ? ' al' : ''}">Updated <time datetime="${esc(a.updatedAt)}" title="${esc(absTime(a.updatedAt))}">${esc(clock(a.updatedAt))}</time></span>` : ''}<span>${esc(a.readMin)} min read</span><a class="chip" href="#about">${a.byHand ? 'Written by our editor' : a.checkedBy === 'person' ? 'AI-assisted · checked by an editor' : 'AI-assisted · fact-checked against its sources'}</a></div>
     ${corr.map((c) => `<p class="corr"><b>Correction${c.date ? `, ${esc(dateLong(c.date))}` : ''}:</b> ${esc(c.text)}</p>`).join('')}
     ${img ? `<figure class="afig"><img src="${esc(img.src)}" alt="${esc(img.alt || img.caption || '')}" ${img.width && img.height ? `width="${+img.width}" height="${+img.height}" style="aspect-ratio:${+img.width}/${+img.height}"` : ''} loading="lazy" decoding="async"><figcaption>${esc(img.caption || '')}<span>Photo: ${esc(img.credit)} · ${esc(img.license)}</span></figcaption></figure>`
       : ctry.length ? `<figure class="afig"><div class="art skel" data-art="${esc(a.id)}"></div><figcaption>Map: countries in this story</figcaption></figure>` : ''}
@@ -1383,17 +1389,22 @@ function renderArticle(a) {
   </div>`;
   fillArt($('#v-article'));
 }
+/* a story's own page (a/<id>.html) has the right title, summary and picture when shared, and stays up */
+function shareUrl() {
+  const r = currentRoute;
+  return r.v === 'article' && NEWS && !NEWS.sample ? new URL(`a/${encodeURIComponent(r.id)}.html`, location.href.split('#')[0]).href : location.href;
+}
 function toast(msg) { const t = $('#toast'); t.textContent = msg; t.classList.add('on'); clearTimeout(toast.t); toast.t = setTimeout(() => t.classList.remove('on'), 2000); }
 document.addEventListener('click', async (e) => {
   const c = e.target.closest('[data-copy]');
   if (c) {
     const label = c.querySelector('span');
-    try { await navigator.clipboard.writeText(location.href); label.textContent = 'Link copied'; toast('Link copied'); setTimeout(() => { label.textContent = 'Copy link'; }, 2000); }
-    catch { if (!c.nextElementSibling || c.nextElementSibling.tagName !== 'INPUT') c.insertAdjacentHTML('afterend', `<input readonly aria-label="Link to this story" value="${esc(location.href)}">`); const inp = c.nextElementSibling; inp.focus(); inp.select(); }
+    try { await navigator.clipboard.writeText(shareUrl()); label.textContent = 'Link copied'; toast('Link copied'); setTimeout(() => { label.textContent = 'Copy link'; }, 2000); }
+    catch { if (!c.nextElementSibling || c.nextElementSibling.tagName !== 'INPUT') c.insertAdjacentHTML('afterend', `<input readonly aria-label="Link to this story" value="${esc(shareUrl())}">`); const inp = c.nextElementSibling; inp.focus(); inp.select(); }
     return;
   }
   const s = e.target.closest('[data-share]');
-  if (s) { const a = artById(currentRoute.id); try { await navigator.share({ title: a ? a.headline : document.title, url: location.href }); } catch {} return; }
+  if (s) { const a = artById(currentRoute.id); try { await navigator.share({ title: a ? a.headline : document.title, url: shareUrl() }); } catch {} return; }
   const b = e.target.closest('[data-back]');
   // go back only when the previous history entry is a Ripple page; otherwise href="#top" opens the homepage
   if (b && ((history.state && history.state.d) || 0) > 0) { e.preventDefault(); history.back(); }
@@ -1402,10 +1413,13 @@ document.addEventListener('click', async (e) => {
 /* ================= search ================= */
 const norm = (s) => String(s || '').toLowerCase().normalize('NFD').replace(/\p{Diacritic}/gu, '').replace(/[^\p{L}\p{N}%.]+/gu, ' ').replace(/(\D)\.|\.(\D|$)/g, '$1 $2').replace(/\s+/g, ' ').trim();
 let IDX = null;
+/* other names people search for */
+const ALIAS = { 826: 'uk u.k britain great britain british england scotland wales northern ireland', 840: 'us u.s usa u.s.a america american united states', 643: 'russia russian', 156: 'china chinese prc', 392: 'japan japanese', 276: 'germany german deutschland', 250: 'france french', 410: 'south korea korea korean', 784: 'uae emirates dubai abu dhabi', 356: 'india indian', 76: 'brazil brasil', 484: 'mexico mexican', 36: 'australia aussie', 124: 'canada canadian', 380: 'italy italian', 724: 'spain spanish espana', 528: 'netherlands holland dutch', 756: 'switzerland swiss', 752: 'sweden swedish', 578: 'norway norwegian', 208: 'denmark danish', 246: 'finland finnish', 616: 'poland polish', 804: 'ukraine ukrainian', 792: 'turkey turkiye turkish', 682: 'saudi arabia saudi', 710: 'south africa', 566: 'nigeria nigerian', 404: 'kenya kenyan', 818: 'egypt egyptian', 376: 'israel israeli', 275: 'palestine palestinian gaza west bank', 364: 'iran iranian', 586: 'pakistan pakistani', 50: 'bangladesh', 360: 'indonesia indonesian', 608: 'philippines filipino', 704: 'vietnam viet nam vietnamese', 764: 'thailand thai', 158: 'taiwan taiwanese', 32: 'argentina argentine', 152: 'chile chilean', 170: 'colombia colombian' };
+const aliasOf = (iso) => ALIAS[+iso] || '';
 function buildIndex() {
   IDX = ARTS.map((a) => ({ a, f: [
     [norm(a.headline), 5], [norm(a.dek), 3], [norm([...(a.keyPoints || []), ...(a.impacts || [])].join(' ')), 2], [norm(a.whyItMatters), 2],
-    [norm((a.body || []).join(' ')), 1], [norm([a.topic, a.sub, a.region, rname(a.region)].join(' ')), 3], [norm((a.countries || []).map(countryName).join(' ')), 3],
+    [norm((a.body || []).join(' ')), 1], [norm([a.topic, a.sub, a.region, rname(a.region)].join(' ')), 3], [norm((a.countries || []).map((c) => countryName(c) + ' ' + aliasOf(c)).join(' ')), 3],
   ], h: norm(a.headline) }));
 }
 const tokRe = (t, last) => new RegExp(`(^| )${reEsc(t)}${last ? '' : '(s|es)?( |$)'}`);
@@ -1556,7 +1570,8 @@ function runSearch() {
   let quick = '';
   if (phrase.length >= 2) {
     const pool = new Map(); COUNTRIES.forEach((c) => pool.set(c.iso_n3, c.name)); D.countryCount.forEach((_, iso) => pool.set(iso, countryName(iso)));
-    const hit = [...pool.entries()].find(([, name]) => norm(name).startsWith(phrase));
+    const ents = [...pool.entries()];
+    const hit = ents.find(([, name]) => norm(name) === phrase) || ents.find(([iso]) => (' ' + norm(aliasOf(iso)) + ' ').includes(' ' + phrase + ' ')) || (phrase.length > 2 && ents.find(([, name]) => norm(name).startsWith(phrase)));
     if (hit) { const n = D.countryCount.get(hit[0]) || 0; quick = `<a class="qcountry" href="#country-${esc(hit[0])}">Country: ${esc(hit[1])} · ${plural(n, 'story', 'stories')} <span>${use('i-chev')}</span></a>`; }
   }
   $('#scount').textContent = plural(list.length, 'story', 'stories');
@@ -1611,8 +1626,8 @@ function renderAbout() {
     <a class="back" href="#top" data-back>${use('i-chev')}Back</a>
     <div><span class="kick">About</span><h1 tabindex="-1" id="view-h" data-edit="about.title" data-edit-label="Page title">How Ripple works</h1></div>
     <section><h2 data-edit="about.t1" data-edit-label="Part 1: title">What this is</h2><p data-edit="about.x1" data-edit-label="Part 1: text">Ripple explains the day's news in plain English, with what each story means for you.</p>${NEWS && NEWS.sample ? '<p>This is a prototype: every story and figure is a sample.</p>' : ''}</section>
-    <section><h2 data-edit="about.t2" data-edit-label="Part 2: title">How stories are made</h2><p data-edit="about.x2" data-edit-label="Part 2: text">Our system checks official sources several times a day, such as central banks, statistics offices, governments and the UN. AI drafts a short summary with links to those sources, and an editor checks it before it goes live.</p></section>
-    <section><h2 data-edit="about.t3" data-edit-label="Part 3: title">Same front page for everyone</h2><p data-edit="about.x3" data-edit-label="Part 3: text">Everyone sees the same stories in the same order. Choosing your country only changes your forecast and what each story means for you, never which stories you see.</p></section>
+    <section><h2 data-edit="about.t2" data-edit-label="Part 2: title">How stories are made</h2><p data-edit="about.x2" data-edit-label="Part 2: text">Our system checks official sources several times a day, such as central banks, statistics offices, governments and the UN. AI drafts a short summary with links to those sources. A separate check then compares every sentence with the sources, and only stories that pass go live. Each story says whether an editor also checked it.</p></section>
+    <section><h2 data-edit="about.t3" data-edit-label="Part 3: title">Same front page for everyone</h2><p data-edit="about.x3" data-edit-label="Part 3: text">Everyone sees the same stories in the same order. Choosing your country only changes the money forecast at the top of the page, never which stories you see.</p></section>
     <section><h2 data-edit="about.t4" data-edit-label="Part 4: title">Staying fair</h2><p data-edit="about.x4" data-edit-label="Part 4: text">We describe what happened, not people's motives. When people disagree about a policy, we show the strongest case on each side, with the same rules for every country and party. We do not invent quotes.</p></section>
     <section><h2 data-edit="about.t5" data-edit-label="Part 5: title">The numbers on the front page</h2><p data-edit="about.x5" data-edit-label="Part 5: text">Every number is counted from the stories themselves: how many stories there are, how many countries they mention and how many are still developing. We do not show "most read" or "trending", because we do not track what people read.</p></section>
     <section><h2 data-edit="about.t6" data-edit-label="Part 6: title">What the colours mean</h2><p data-edit="about.x6" data-edit-label="Part 6: text">Topic colours (World, Politics, Economy and so on) only label the subject. Orange marks a story that is still developing. On the globe, dots mark countries in this edition's stories, bigger dots mean more stories, and lines join countries that appear in the same story. On a country page, the good, bad or mixed label shows whether that country's main money story is good or bad for household budgets there. It is not a verdict on the country or its government.</p></section>
@@ -1960,12 +1975,23 @@ function startGlobe() {
 }
 
 /* ================= pay check + glossary ================= */
+/* "2500", "2,500", "2.500,50" and "2,5" all read the way the person meant */
+function num(v) {
+  let s = String(v || '').replace(/[^\d.,-]/g, '');
+  const c = s.lastIndexOf(','), d = s.lastIndexOf('.');
+  if (c > -1 && d > -1) s = c > d ? s.replace(/\./g, '').replace(',', '.') : s.replace(/,/g, '');
+  else if (c > -1) s = /^-?\d{1,3}(,\d{3})+$/.test(s) ? s.replace(/,/g, '') : s.replace(',', '.');
+  else if (/^-?\d{1,3}(\.\d{3}){2,}$/.test(s)) s = s.replace(/\./g, '');
+  return parseFloat(s);
+}
 function calc() {
   if (!me) return;
-  const pay = parseFloat($('#pay').value), raise = parseFloat($('#raise').value) || 0, inf = me.stats.inflation;
+  const pay = num($('#pay').value), raise = num($('#raise').value) || 0, inf = me.stats.inflation;
+  const im = (me.stats_meta || {}).inflation;
+  if (!im || im.sample) { $('#note').textContent = `We have no recent official figure for prices in ${where(me)} yet, so we can't work this out.`; $('#ans').textContent = ''; $('#bars2').innerHTML = ''; return; }
   const cur = (n) => { try { return n.toLocaleString(undefined, { style: 'currency', currency: me.currency, maximumFractionDigits: 0 }); } catch { return fmt(n, 0) + ' ' + me.currency; } };
   const a = $('#ans');
-  $('#note').textContent = `Prices in ${where(me)} rose about ${fmt(inf)}% in a year (sample figure). To keep up, your pay needs to rise by at least that much.`;
+  $('#note').textContent = `Prices in ${where(me)} rose about ${fmt(inf)}% in a year (${im.source || 'official figure'}${im.period ? ', ' + im.period : ''}). To keep up, your pay needs to rise by at least that much.`;
   if (!(pay > 0) || raise <= -100) { a.textContent = 'Type your pay to see.'; a.className = 'answer'; $('#bars2').innerHTML = ''; return; }
   const before = pay / (1 + raise / 100), real = pay / (1 + inf / 100), diff = real - before;
   if (Math.abs(diff) < 0.5) { a.textContent = 'Yes, just about.'; a.className = 'answer'; }
