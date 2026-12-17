@@ -8,11 +8,19 @@
 /* theme before first paint: dark is the default, light is saved in localStorage */
 (function () { var t = 'dark'; try { t = localStorage.getItem('ripple-theme') === 'light' ? 'light' : 'dark'; } catch (e) {} document.documentElement.dataset.theme = t; document.documentElement.classList.add('loading', 'has-dev'); try { if (localStorage.getItem('ripple-motion') === 'off') document.documentElement.dataset.motion = 'off'; } catch (e) {} })();
 </script>
-<meta name="claude:search" content="A prototype news website for everyday people. The homepage has a big lead story with a map of where it happened, a numbered list of the latest stories, real counts of stories and countries, top stories, the latest updates, what the news means for your money, topics, regions, a pay calculator and a jargon decoder. Each story page says what it means for you, shows different views and lists its sources.">
 <meta name="description" content="The day's news in plain English, with what each story means for you. Economy, world, politics, tech, climate and health.">
 <meta property="og:title" content="Ripple: the news, explained for you">
 <meta property="og:description" content="The day's news in plain English, with what each story means for you.">
 <meta property="og:type" content="website">
+<meta property="og:site_name" content="Ripple">
+<meta property="og:url" content="https://william-lindberg.github.io/ripple/">
+<meta property="og:image" content="https://william-lindberg.github.io/ripple/share/ripple.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Ripple: the news, explained for you">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://william-lindberg.github.io/ripple/">
+<link rel="alternate" type="application/rss+xml" title="Ripple" href="feed.xml">
 <meta name="theme-color" content="#060a0e" id="theme-color">
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
@@ -20,12 +28,10 @@
 <meta name="mobile-web-app-capable" content="yes">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='15' fill='%232fd6c9'/%3E%3Ccircle cx='16' cy='16' r='9.5' fill='none' stroke='%23060a0e' stroke-width='2'/%3E%3Ccircle cx='16' cy='16' r='4' fill='%23060a0e'/%3E%3C/svg%3E">
 <link rel="preload" href="data/news.json" as="fetch" crossorigin>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin>
-<link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" onload="this.onload=null;this.rel='stylesheet'">
-<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"></noscript>
+<link rel="preload" href="lib/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
 <style>
+@font-face{font-family:Inter;font-style:normal;font-weight:400 700;font-display:swap;src:url(lib/inter-latin.woff2) format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:Inter;font-style:normal;font-weight:400 700;font-display:swap;src:url(lib/inter-latin-ext.woff2) format("woff2");unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C4,U+2113,U+2C60-2C7F,U+A720-A7FF}
 /* ===== tokens (dark first; light via light-dark) ===== */
 :root{color-scheme:dark;
 --bg:light-dark(#f4f7f8,#060a0e);--bg-2:light-dark(#eaf0f2,#0a1016);
@@ -116,7 +122,9 @@ a.chip:hover{border-color:var(--accent-line);color:var(--ink)}
 .cats2{display:none;border-top:1px solid var(--glass-border)}
 .catsrow{display:flex;gap:2px;overflow-x:auto;scrollbar-width:none;height:44px;align-items:center;-webkit-mask-image:linear-gradient(90deg,transparent,#000 24px,#000 calc(100% - 24px),transparent);mask-image:linear-gradient(90deg,transparent,#000 24px,#000 calc(100% - 24px),transparent)}
 .catsrow::-webkit-scrollbar{display:none}
-.mcats{display:flex;gap:8px;overflow-x:auto;scrollbar-width:none;padding:10px var(--pad);border-bottom:1px solid var(--line)}
+.cmp{width:100%;border-collapse:collapse;font-size:15px}.cmp th,.cmp td{padding:10px 8px;border-bottom:1px solid var(--line);text-align:right;font-weight:400}.cmp th:first-child{text-align:left;color:var(--soft)}.cmp thead th{color:var(--soft);font-size:13px}.cmp td:nth-child(2){color:var(--ink);font-weight:600}
+.cred{font-size:13px;margin-top:6px}
+.mcats{min-height:57px;display:flex;gap:8px;overflow-x:auto;scrollbar-width:none;padding:10px var(--pad);border-bottom:1px solid var(--line)}
 .mcats::-webkit-scrollbar{display:none}
 .cat{flex:none}
 .mcats .cat{min-height:36px;border:1px solid var(--line-2);border-radius:999px;padding:0 14px;font-size:14px}
@@ -798,11 +806,13 @@ body{background:var(--bg)}
 </header>
 
 <div class="ticker" id="ticker" hidden><div class="wrap" id="ticker-in" aria-label="Money markets"></div></div>
+<span hidden data-edit="contact.name" data-edit-label="Name of the person or company that publishes Ripple (shown on the About page; leave empty to hide it)"></span><span hidden data-edit="contact.email" data-edit-label="Email address readers can write to (shown to everyone; leave empty to hide it)"></span>
 <div class="sitenote" id="sitenote" role="note" hidden><p class="wrap" data-edit="notice.text"></p></div>
 <div class="devbar" id="devbar" hidden><div class="wrap"><div class="line"><span class="skel ph" aria-hidden="true"></span></div></div></div>
 <nav class="mcats" id="cats3" aria-label="Topics"></nav>
 
 <main id="main">
+ <noscript><div class="wrap" style="padding-top:24px;padding-bottom:24px"><p><b>This page needs JavaScript.</b> You can <a href="a/">read every story without it</a>.</p></div></noscript>
  <!-- ===== HOME ===== -->
  <div class="view" id="v-home">
   <h1 class="vh" id="home-h" tabindex="-1">Ripple: the news, explained for you</h1>
@@ -898,7 +908,7 @@ body{background:var(--bg)}
    <div class="wrap"><div class="in"><svg aria-hidden="true"><use href="#i-mail"/></svg><h2 id="em-h" data-edit="home.email" data-edit-label="Email box: title">A daily email is coming soon</h2><p data-edit="home.emailText" data-edit-label="Email box: text">We're not collecting sign-ups yet. Bookmark Ripple to check back.</p></div></div>
   </section>
   <section class="end" id="end" aria-label="End of this edition">
-   <div class="wrap"><h2 id="end-h">That's this edition's essentials.</h2><p data-edit="home.end" data-edit-label="Last line of the front page">Ripple updates through the day.</p></div>
+   <div class="wrap"><h2 id="end-h">That's this edition's essentials.</h2><p data-edit="home.end" data-edit-label="Last line of the front page">Ripple updates every day.</p></div>
   </section>
  </div>
 
@@ -914,15 +924,15 @@ body{background:var(--bg)}
  <div class="wrap">
   <a class="logo" href="#top"><svg aria-hidden="true"><use href="#logo"/></svg><span>Ripple</span></a>
   <div class="fgrid">
-   <div><b data-edit="foot.t1" data-edit-label="Box 1: title">Facts first</b><span data-edit="foot.x1" data-edit-label="Box 1: text">Our stories link to the official sources they rely on, such as central banks, statistics offices and the UN.</span></div>
+   <div><b data-edit="foot.t1" data-edit-label="Box 1: title">Facts first</b><span data-edit="foot.x1" data-edit-label="Box 1: text">Every story links to the sources it relies on: official ones such as central banks, statistics offices and the UN, and the news outlets it names.</span></div>
    <div><b data-edit="foot.t2" data-edit-label="Box 2: title">Both sides</b><span data-edit="foot.x2" data-edit-label="Box 2: text">When people disagree about a policy, we show the strongest case on each side.</span></div>
-   <div><b data-edit="foot.t3" data-edit-label="Box 3: title">AI-assisted, fact-checked</b><span data-edit="foot.x3" data-edit-label="Box 3: text">AI drafts each story from its sources, then a separate check compares every sentence with those sources. Only stories that pass go live, and each one says whether an editor also checked it.</span></div>
+   <div><b data-edit="foot.t3" data-edit-label="Box 3: title">AI-assisted, fact-checked</b><span data-edit="foot.x3" data-edit-label="Box 3: text">AI drafts each story from its sources, then a separate check compares every sentence with those sources. What it can't confirm is taken out, only stories that pass go live, and each one says whether an editor also checked it.</span></div>
    <div><b data-edit="foot.t4" data-edit-label="Box 4: title">Corrections</b><span data-edit="foot.x4" data-edit-label="Box 4: text">Mistakes are fixed openly with a dated note at the top of the story.</span></div>
   </div>
-  <div class="flinks"><a href="#about">How Ripple works</a><a href="#about" data-sec="corrections">Corrections</a><a href="#search">Search</a></div>
+  <div class="flinks"><a href="#about">How Ripple works</a><a href="#about" data-sec="corrections">Corrections</a><a href="a/">All stories</a><a href="#search">Search</a><a href="#about" data-sec="contact">Contact</a><a href="privacy.html">Privacy</a><a href="feed.xml">RSS feed</a></div>
   <div class="nl" id="nl" hidden><div><b data-edit="nl.title" data-edit-label="Email sign-up: title">Get the morning briefing</b><span data-edit="nl.text" data-edit-label="Email sign-up: text">The day's top stories in your inbox each morning, explained in plain English.</span></div><a class="btn" id="nl-go" href="#" target="_blank" rel="noopener" data-edit="nl.button" data-edit-label="Email sign-up: button">Sign up by email</a></div>
   <div class="nl" id="app-install" hidden><div><b>Get Ripple as an app</b><span>Add it to your home screen. It opens like an app and works without a connection.</span></div><button class="btn ghost" type="button" id="app-go">Install</button></div>
-  <div class="fine"><span><b style="color:var(--ink)">Ripple</b> · <span data-edit="foot.tag" data-edit-label="Short line after the name Ripple">the news, explained for you</span></span><span id="fine-note">Prototype: all stories and figures are samples, not live news</span></div>
+  <div class="fine"><span><b style="color:var(--ink)">Ripple</b> · <span data-edit="foot.tag" data-edit-label="Short line after the name Ripple">the news, explained for you</span></span><span id="fine-note">Stories written with AI from official and public sources, then checked.</span></div>
  </div>
 </footer>
 
@@ -937,8 +947,8 @@ body{background:var(--bg)}
 <dialog class="dlg sheet" id="fsheet" aria-label="Filters"><div class="in"><div class="top"><h2>Filters</h2><button class="x" type="button" data-close aria-label="Close filters"><svg class="ico" aria-hidden="true"><use href="#i-x"/></svg></button></div><div id="fsheet-in"></div><button class="btn" type="button" data-close>Show results</button></div></dialog>
 <div class="toast" id="toast" role="status"></div>
 
-<script src="https://cdnjs.cloudflare.com/ajax/libs/d3/7.9.0/d3.min.js" integrity="sha512-vc58qvvBdrDR4etbxMdlTt4GBQk1qjvyORR2nrsPsFPyrs+/u5c3+1Ct6upOgdZoIl7eq6k3a1UPDSNAQi/32A==" crossorigin="anonymous" referrerpolicy="no-referrer" defer></script>
-<script src="https://cdnjs.cloudflare.com/ajax/libs/topojson/3.0.2/topojson.min.js" integrity="sha512-4UKI/XKm3xrvJ6pZS5oTRvIQGIzZFoXR71rRBb1y2N+PbwAsKa5tPl2J6WvbEvwN3TxQCm8hMzsl/pO+82iRlg==" crossorigin="anonymous" referrerpolicy="no-referrer" defer></script>
+<script src="lib/d3.min.js" defer></script>
+<script src="lib/topojson.min.js" defer></script>
 <script>
 (() => {
 'use strict';
@@ -997,16 +1007,23 @@ function wIcon(k) {
   return `<svg viewBox="0 0 72 72" aria-hidden="true">${DEFS}${I[k]}</svg>`;
 }
 const MEASURE = {
-  Prices: { term: 'Inflation', what: 'How much prices rose over the last year, on average.', normal: 'Most central banks aim for about 2% a year.' },
-  Borrowing: { term: 'Interest rate', what: 'The rate the central bank charges banks. Rates on loans, mortgages and savings follow it.', normal: 'In calm times it is often between 2% and 5%.' },
-  Jobs: { term: 'Unemployment rate', what: 'The share of people who want a job but cannot find one.', normal: 'Under about 5% usually means jobs are easy to find.' },
-  'Your currency': { term: 'Exchange rate', what: 'How much your money gained or lost against the US dollar over a year.', normal: 'A move of a few percent either way is normal.' },
+  Prices: { term: 'Inflation', what: 'How much prices rose over the last year, on average.', normal: 'Most central banks aim for about 2% a year. We call up to 3% calm.' },
+  Borrowing: { term: 'Interest rate', what: 'The rate the central bank charges banks. Rates on loans, mortgages and savings follow it.', normal: 'We call up to 3% cheap, up to 7% normal, and more than that expensive.' },
+  Jobs: { term: 'Unemployment rate', what: 'The share of people who want a job but cannot find one.', normal: 'Up to about 4% usually means jobs are easy to find. Above about 7%, finding one is harder.' },
+  'Your currency': { term: 'Exchange rate', what: 'How much your money gained or lost against the US dollar over a year.', normal: 'A move of up to 3% either way is small, so we call it steady.' },
 };
+/* "2026-11" -> "Nov 2026", "2025" -> "2025", "2026-12-16" -> "16 Dec 2026" */
+function period(p) {
+  const m = /^(\d{4})(?:-(\d\d))?(?:-(\d\d))?$/.exec(String(p || '')); if (!m) return '';
+  return m[2] ? new Date(Date.UTC(+m[1], +m[2] - 1, +(m[3] || 1))).toLocaleDateString('en-GB', { timeZone: 'UTC', year: 'numeric', month: 'short', ...(m[3] ? { day: 'numeric' } : {}) }) : m[1];
+}
+/* the US sets a range a quarter point wide and the statistics give its middle: show the range people hear about */
+const rateText = (c, r) => c.currency === 'USD' && Math.abs(r * 8 % 2 - 1) < 1e-6 ? `${(r - 0.125).toFixed(2)}% to ${(r + 0.125).toFixed(2)}%` : `${fmt(r, 2)}%`;
 function forecast(c) {
-  const s = c.stats, f = [], i = s.inflation, r = s.policyRate, u = s.unemployment, x = s.fxYoY, usd = c.currency === 'USD';
-  f.push(['Prices', ...(i <= 3 ? ['sun', 'Calm', 'Rising slowly, close to normal.', 'Your shopping costs about what you are used to.'] : i <= 6 ? ['part', 'Rising', 'Things cost a bit more than last year.', 'Check your budget for the bills that grew most.'] : i <= 15 ? ['rain', 'Rising fast', 'Your money buys noticeably less.', 'Pay that does not rise as fast buys less each month.'] : ['storm', 'Very high', 'Prices are jumping quickly.', 'Cash savings lose value fast while prices climb this quickly.']), `${fmt(i)}% a year`]);
-  f.push(['Borrowing', ...(r <= 3 ? ['sun', 'Cheap', 'Loans are cheap. Savings earn little.', 'Borrowing costs are low; savings accounts pay little.'] : r <= 7 ? ['part', 'Normal', 'Loans cost a normal amount.', 'Loan and savings rates are around their usual levels.'] : r <= 15 ? ['rain', 'Expensive', 'Loans and credit cards cost a lot.', 'Paying off card debt first saves the most money.'] : ['storm', 'Very expensive', 'Borrowing is very costly.', 'New debt is very costly; savings rates are high.']), `Central bank rate ${fmt(r)}%`]);
-  f.push(['Jobs', ...(u <= 4 ? ['sun', 'Plenty', 'Most people who want work find it.', 'Employers are competing for staff, which helps when asking for a raise.'] : u <= 7 ? ['part', 'Okay', 'Jobs are there, but searches take time.', 'Job searches may take a few months.'] : u <= 12 ? ['rain', 'Harder', 'Finding work is harder than usual.', 'Job searches are taking longer than usual.'] : ['storm', 'Very hard', 'Many people cannot find work.', 'Many people are competing for each opening.']), `${fmt(u)}% out of work`]);
+  const s = c.stats, f = [], mt = c.stats_meta || {}, year = (k) => /^\d{4}$/.test((mt[k] || {}).period || '') ? mt[k].period : '', i = s.inflation, r = s.policyRate, u = s.unemployment, x = s.fxYoY, usd = c.currency === 'USD';
+  f.push(['Prices', ...(i < 0 ? ['sun', 'Falling', 'Things cost a little less than last year.', 'Your shopping costs about the same or a bit less.'] : i <= 3 ? ['sun', 'Calm', 'Rising slowly, close to normal.', 'Your shopping costs about what you are used to.'] : i <= 6 ? ['part', 'Rising', 'Things cost a bit more than last year.', 'Check your budget for the bills that grew most.'] : i <= 15 ? ['rain', 'Rising fast', 'Your money buys noticeably less.', 'Pay that does not rise as fast buys less each month.'] : ['storm', 'Very high', 'Prices are jumping quickly.', 'Cash savings lose value fast while prices climb this quickly.']), year('inflation') ? `${fmt(i)}% on average in ${year('inflation')}` : `${fmt(i)}% in a year`]);
+  f.push(['Borrowing', ...(r <= 3 ? ['sun', 'Cheap', 'Loans are cheap. Savings earn little.', 'Borrowing costs are low; savings accounts pay little.'] : r <= 7 ? ['part', 'Normal', 'Loans cost a normal amount.', 'Loan and savings rates are around their usual levels.'] : r <= 15 ? ['rain', 'Expensive', 'Loans and credit cards cost a lot.', 'Paying off card debt first saves the most money.'] : ['storm', 'Very expensive', 'Borrowing is very costly.', 'New debt is very costly; savings rates are high.']), `Central bank rate ${rateText(c, r)}`]);
+  f.push(['Jobs', ...(u <= 4 ? ['sun', 'Plenty', 'Most people who want work find it.', 'Employers are competing for staff, which helps when asking for a raise.'] : u <= 7 ? ['part', 'Okay', 'Jobs are there, but searches take time.', 'Job searches may take a few months.'] : u <= 12 ? ['rain', 'Harder', 'Finding work is harder than usual.', 'Job searches are taking longer than usual.'] : ['storm', 'Very hard', 'Many people cannot find work.', 'Many people are competing for each opening.']), `${fmt(u)}% out of work${year('unemployment') ? ` in ${year('unemployment')}` : ''}`]);
   f.push(['Your currency', ...(usd ? ['sun', 'Steady', 'Other currencies are measured against it.', 'How far your dollars go abroad depends on each country.'] : x >= 3 ? ['sun', 'Stronger', 'Imports and trips abroad got cheaper.', 'Imported goods and holidays abroad cost a little less.'] : x >= -3 ? ['part', 'Steady', 'About the same as a year ago.', 'Import prices are not being pushed up by the currency.'] : x >= -12 ? ['rain', 'Weaker', 'Imports and travel cost more.', 'Imported food, fuel and phones may cost more.'] : ['storm', 'Much weaker', 'Imports cost a lot more.', 'Imported goods cost much more; prices may keep rising.']), usd ? 'The yardstick for others' : `${sign(x)}% vs US dollar`]);
   // only official, up-to-date figures: a missing or sample figure is never turned into a forecast
   const meta = c.stats_meta || {}, field = { Prices: 'inflation', Borrowing: 'policyRate', Jobs: 'unemployment', 'Your currency': 'fxYoY' };
@@ -1031,6 +1048,8 @@ let read = new Set();
 try { read = new Set(JSON.parse(store.get('ripple-read') || '[]')); } catch {}
 const where = (c) => c.nameIn || c.name;
 const countryName = (iso) => (byId.get(iso) || {}).name || ((worldById.get(iso) || {}).properties || {}).name || iso;
+const pageOf = (id) => `a/${encodeURIComponent(id)}.html`;
+const idOfPage = (href) => { const m = /^a\/([^/]+)\.html$/.exec(href || ''); return m ? decodeURIComponent(m[1]) : ''; };
 const artById = (id) => ARTS.find((a) => a.id === id);
 
 function derive() {
@@ -1164,7 +1183,7 @@ function renderDevBar() {
   const key = devs.map((a) => a.id).sort().join('|');
   if (!devs.length || sstore.get('ripple-dev-dismissed') === key) { bar.hidden = true; bar.innerHTML = ''; document.documentElement.classList.remove('has-dev', 'loading'); return; }
   const a = devs[0], more = devs.length - 1;
-  bar.innerHTML = `<div class="wrap"><div class="line"><span class="pulse" aria-hidden="true"></span><span class="kick">Developing</span><a class="h" href="#${esc(a.id)}">${esc(a.headline)}</a><span class="meta upd">Updated ${timeEl(a.updatedAt || a.publishedAt, ago(a.updatedAt || a.publishedAt))}</span>${more ? `<a class="more" href="#search" data-devonly>· ${more} more developing</a>` : ''}</div><button class="x" type="button" aria-label="Hide developing banner">${use('i-x')}</button></div>`;
+  bar.innerHTML = `<div class="wrap"><div class="line"><span class="pulse" aria-hidden="true"></span><span class="kick">Developing</span><a class="h" href="${pageOf(a.id)}">${esc(a.headline)}</a><span class="meta upd">Updated ${timeEl(a.updatedAt || a.publishedAt, ago(a.updatedAt || a.publishedAt))}</span>${more ? `<a class="more" href="#search" data-devonly>· ${more} more developing</a>` : ''}</div><button class="x" type="button" aria-label="Hide developing banner">${use('i-x')}</button></div>`;
   bar.hidden = false; document.documentElement.classList.add('has-dev'); document.documentElement.classList.remove('loading');
   bar.querySelector('.x').onclick = () => { sstore.set('ripple-dev-dismissed', key); bar.hidden = true; document.documentElement.classList.remove('has-dev'); };
 }
@@ -1176,11 +1195,11 @@ function renderLead() {
   const [lbl, line] = forLine(a);
   const art = $('#hx-art'); art.innerHTML = ''; art.dataset.art = a.id; art.dataset.kind = 'hero'; delete art.dataset.cap;
   $('#lead').innerHTML = `<div class="krow"><span class="kick" style="--c:${cvar(a.topic)}">${esc(a.topic)}</span><span class="sep" aria-hidden="true">·</span><span class="kick" style="--c:var(--hsoft)">Lead story</span>${a.developing ? DEV : ''}</div>
-    <h2><a href="#${esc(a.id)}">${esc(a.headline)}</a></h2>
+    <h2><a href="${pageOf(a.id)}">${esc(a.headline)}</a></h2>
     <p class="dek">${esc(a.dek)}</p>
     ${line ? `<p class="foryou"><b>${lbl}:</b> ${esc(line)}</p>` : ''}
     <div class="mrow">${timeEl(a.publishedAt, ago(a.publishedAt))}<span aria-hidden="true">·</span><span>${esc(a.readMin)} min read</span>${NEWS.sample && !a.byHand ? '<span class="chip">Sample stories</span>' : ''}</div>
-    <div class="btns"><a class="btn" href="#${esc(a.id)}">Read the story</a>${FRONT.length > 1 ? '<a class="btn ghost" href="#top-stories">All top stories</a>' : ''}</div>`;
+    <div class="btns"><a class="btn" href="${pageOf(a.id)}">Read the story</a>${FRONT.length > 1 ? '<a class="btn ghost" href="#top-stories">All top stories</a>' : ''}</div>`;
 }
 function sameLocalDay(iso) { const d = new Date(iso), n = new Date(); return d.getFullYear() === n.getFullYear() && d.getMonth() === n.getMonth() && d.getDate() === n.getDate(); }
 /* "today" is only said when the edition really is from today; otherwise the page says "this edition" */
@@ -1275,13 +1294,13 @@ function card(a, h = 'h3') {
   return `<article class="card" style="--c:${cvar(a.topic)}">
     <div class="art skel" data-art="${esc(a.id)}"></div>
     <div class="cb"><span class="kick">${esc(a.topic)} · ${esc(a.sub)}</span>
-    <${h}><a class="stretch" href="#${esc(a.id)}">${esc(a.headline)}</a></${h}>
+    <${h}><a class="stretch" href="${pageOf(a.id)}">${esc(a.headline)}</a></${h}>
     ${line ? `<p class="fy"><b>${lbl === 'Why it matters' ? 'Why it matters' : 'For you'}:</b> ${esc(line)}</p>` : ''}
     <div class="mr meta">${metaRow(a)}</div></div></article>`;
 }
 function compact(a, h = 'h3') {
   return `<article class="card compact" style="--c:${cvar(a.topic)}"><div class="cb"><span class="kick">${esc(a.topic)} · ${esc(a.sub)}</span>
-    <${h}><a class="stretch" href="#${esc(a.id)}">${esc(a.headline)}</a></${h}>
+    <${h}><a class="stretch" href="${pageOf(a.id)}">${esc(a.headline)}</a></${h}>
     <p class="one">${esc(forLine(a)[1] || a.dek)}</p><div class="mr meta">${metaRow(a)}</div></div></article>`;
 }
 function renderTop() {
@@ -1298,7 +1317,7 @@ function renderTop() {
 function refreshReadMarks() {
   $$('#v-home .card').forEach((c) => {
     const l = c.querySelector('a.stretch'), mr = c.querySelector('.mr');
-    const a = l && artById((l.getAttribute('href') || '').slice(1));
+    const a = l && artById(idOfPage(l.getAttribute('href')));
     if (a && mr) mr.innerHTML = metaRow(a);
   });
 }
@@ -1310,7 +1329,7 @@ function renderProgress() {
 }
 function latestRow(a) {
   const t = a.updatedAt || a.publishedAt;
-  return `<li class="lrow"><time datetime="${esc(t)}" title="${esc(absTime(t))}">${esc(sameLocalDay(t) ? clock(t) : dateShort(t))}</time><div><span class="kick" style="--c:${cvar(a.topic)}">${esc(a.topic)}</span><a href="#${esc(a.id)}">${esc(a.headline)}</a>${a.updatedAt ? '<span class="upd">Updated</span>' : ''}</div></li>`;
+  return `<li class="lrow"><time datetime="${esc(t)}" title="${esc(absTime(t))}">${esc(sameLocalDay(t) ? clock(t) : dateShort(t))}</time><div><span class="kick" style="--c:${cvar(a.topic)}">${esc(a.topic)}</span><a href="${pageOf(a.id)}">${esc(a.headline)}</a>${a.updatedAt ? '<span class="upd">Updated</span>' : ''}</div></li>`;
 }
 let latestAll = false;
 function renderLatest() {
@@ -1323,7 +1342,7 @@ function renderHighlights() {
   const mine = me ? me.iso_n3 : null;
   const withImp = FRONT.filter((a) => a.impacts && a.impacts.length);
   const ordered = [...withImp.filter((a) => mine && (a.countries || []).includes(mine)), ...withImp.filter((a) => !(mine && (a.countries || []).includes(mine)))];
-  $('#hi3').innerHTML = ordered.slice(0, 3).map((a) => `<div class="hitile"><p>${esc(a.impacts[0])}</p><p class="from">From: <a href="#${esc(a.id)}">${esc(a.headline)}</a></p></div>`).join('');
+  $('#hi3').innerHTML = ordered.slice(0, 3).map((a) => `<div class="hitile"><p>${esc(a.impacts[0])}</p><p class="from">From: <a href="${pageOf(a.id)}">${esc(a.headline)}</a></p></div>`).join('');
 }
 let topicSel = 'All';
 function renderTopics() {
@@ -1358,7 +1377,7 @@ function renderWide() {
   sec.hidden = multi.length < 3; sec.parentElement.classList.toggle('solo', sec.hidden);
   if (sec.hidden) return;
   const top = [...multi].sort((a, b) => b.countries.length - a.countries.length || stamp(b) - stamp(a)).slice(0, 5), max = top[0].countries.length;
-  $('#wide-box').innerHTML = `<ol>${top.map((a, i) => `<li><span class="no" aria-hidden="true">${i + 1}</span><div><a href="#${esc(a.id)}">${esc(a.headline)}</a><p class="meta">${plural(a.countries.length, 'country', 'countries')}</p><div class="bar" aria-hidden="true"><i style="width:${(a.countries.length / max) * 100}%"></i></div></div></li>`).join('')}</ol>`;
+  $('#wide-box').innerHTML = `<ol>${top.map((a, i) => `<li><span class="no" aria-hidden="true">${i + 1}</span><div><a href="${pageOf(a.id)}">${esc(a.headline)}</a><p class="meta">${plural(a.countries.length, 'country', 'countries')}</p><div class="bar" aria-hidden="true"><i style="width:${(a.countries.length / max) * 100}%"></i></div></div></li>`).join('')}</ol>`;
 }
 
 /* ================= your country ================= */
@@ -1375,11 +1394,13 @@ function guessCountry() {
 }
 /* Where a country's figures came from (data/countries.json stats_meta, filled by the figures updater). */
 function figSample() { return false; } // sample figures are no longer shown at all (see forecast)
-function figSources(c) {
-  const m = c.stats_meta || {}, src = new Map();
-  for (const f of ['inflation', 'policyRate', 'unemployment', 'fxYoY']) { const x = m[f]; if (x && !x.sample && x.source) src.set(x.source, x.period || x.asOf || ''); }
-  if (!src.size) return 'no official figures yet';
-  return [...src].map(([s, p]) => p ? `${s} (${p})` : s).join(', ') + (figSample(c) ? ' · some figures are samples' : '');
+function figSources(c) { // HTML: which source each figure came from, and for when
+  const m = c.stats_meta || {};
+  const out = [['Prices', 'inflation'], ['Borrowing', 'policyRate'], ['Jobs', 'unemployment'], ['Currency', 'fxYoY']].map(([k, f]) => {
+    const x = m[f]; if (!x || x.sample || !x.source || !x.url) return '';
+    return `${k}: <a href="${esc(x.url)}" target="_blank" rel="noopener">${esc(x.source)}</a>${x.period ? `, ${esc(period(x.period))}` : ''}`;
+  }).filter(Boolean);
+  return out.length ? `Official figures. ${out.join(' · ')}` : 'No official figures yet.';
 }
 function setCountry(id, auto = false) {
   const c = byId.get(id); if (!c) return;
@@ -1389,7 +1410,7 @@ function setCountry(id, auto = false) {
   $('#fy-meta').innerHTML = guessed ? `We guessed ${esc(c.name)} · <button class="link" type="button" data-ok>That's right</button> · <button class="link" type="button" data-chg>Change</button>` : `Showing ${esc(c.name)} · <button class="link" type="button" data-chg>Change</button>`;
   $('#fc-h').textContent = `Your money forecast for ${where(c)}`;
   $('#fc').innerHTML = forecast(c).map((f) => `<button class="wx" type="button" data-measure="${f.k}">${wIcon(f.ic)}<span class="k">${f.k}</span><span class="w">${f.w}</span><span class="m">${f.m}</span><span class="n">${esc(f.n)}</span><span class="lm">What this means ›</span></button>`).join('');
-  $('#based').textContent = `Based on: ${figSources(c)}`;
+  $('#based').innerHTML = figSources(c);
   $('#paylbl').textContent = `Monthly take-home pay (${c.currency})`;
   renderMarkets(); calc();
   if (ARTS.length) renderHighlights();
@@ -1404,8 +1425,8 @@ let MK = [];
 function renderTicker() {
   const m = (NEWS.markets || []).filter((x) => !x.sample && x.value);
   $('#ticker').hidden = !m.length;
-  const per = { day: 'today', week: 'this week', month: 'this month', year: 'this year' };
-  $('#ticker-in').innerHTML = m.map((x) => `<a class="tk" href="#for-you">${esc(x.label)} <b>${esc(x.value)}</b>${typeof x.change === 'number' ? ` <span class="${x.change > 0 ? 'up' : x.change < 0 ? 'dn' : ''}">${x.change > 0 ? '▲' : x.change < 0 ? '▼' : ''} ${esc(Math.abs(x.change))}%</span> <span class="src">${esc(per[x.changePeriod] || '')}</span>` : ''}</a>`).join('');
+  const per = { day: 'in a day', week: 'in a week', month: 'in a month', year: 'in a year' };
+  $('#ticker-in').innerHTML = m.map((x) => `<a class="tk" href="#for-you">${esc(x.label)} <b>${esc(x.value)}</b>${typeof x.change === 'number' ? ` <span class="${x.change > 0 ? 'up' : x.change < 0 ? 'dn' : ''}">${x.change > 0 ? '▲' : x.change < 0 ? '▼' : ''} ${x.changePoints != null ? `${esc(Math.abs(x.changePoints).toFixed(2))} points` : `${esc(Math.abs(x.change))}%`}</span> <span class="src">${esc(per[x.changePeriod] || '')}</span>` : ''}</a>`).join('');
 }
 function renderMarkets() {
   if (!NEWS) return;
@@ -1414,7 +1435,7 @@ function renderMarkets() {
   MK = (NEWS.markets || []).slice(0, 4).map((m) => ({ ...m, sample: m.sample ?? mkSample }));
   if (me && me.currency !== 'USD' && MK.length === 4) {
     const fm = (me.stats_meta || {}).fxYoY;
-    MK[3] = { label: `${me.currency} vs US dollar`, value: `${sign(me.stats.fxYoY)}%`, change: null, note: 'Your currency over the last year', term: 'Exchange rate',
+    if (fm && !fm.sample && fm.source) MK[3] = { label: `${me.currency} vs US dollar`, value: `${sign(me.stats.fxYoY)}%`, change: null, note: 'Your currency over the last year', term: 'Exchange rate',
       sample: !fm || fm.sample !== false, source: fm && !fm.sample ? fm.source : null, url: fm?.url || null, asOf: fm?.period || fm?.asOf || null };
   }
   $('#mk-sample').hidden = !MK.some((m) => m.sample);
@@ -1423,14 +1444,14 @@ function renderMarkets() {
     const pts = m.changePoints != null, ch = pts ? m.changePoints : m.change;
     const arrow = ch == null ? '' : ch > 0.05 ? '▲' : ch < -0.05 ? '▼' : '■';
     const chg = ch == null ? (m.changePeriod ? '' : 'Over 12 months') : `<b aria-hidden="true">${arrow}</b> ${pts ? (ch > 0 ? '+' : ch < 0 ? '−' : '') + Math.abs(ch).toFixed(2) + ' pts' : sign(ch) + '%'} ${per(m)}`;
-    return `<button class="mkt" type="button" data-mk="${i}"><span class="t">${esc(m.note)}</span><span class="l">${esc(m.label)}</span><span class="v">${esc(m.value)}</span><span class="c">${chg}${m.stale ? ' <span class="chip">Not updated</span>' : ''}</span></button>`;
+    return `<button class="mkt" type="button" data-mk="${i}"><span class="t">${esc(m.note)}</span><span class="l">${esc(m.label)}${m.changePeriod === 'month' && m.asOf ? `, ${esc(period(m.asOf))} average` : ''}</span><span class="v">${esc(m.value)}</span><span class="c">${chg}${m.stale ? ' <span class="chip">Not updated</span>' : ''}</span></button>`;
   }).join('');
-  const cred = MK.filter((m) => m.source && !m.sample).map((m) => `${m.url ? `<a href="${esc(m.url)}" rel="noopener" target="_blank">${esc(m.source)}</a>` : esc(m.source)}${m.asOf ? `, as of ${esc(m.asOf)}` : ''}${m.licenseUrl ? ` (<a href="${esc(m.licenseUrl)}" rel="noopener" target="_blank">licence</a>)` : ''}`);
+  const cred = MK.filter((m) => m.source && !m.sample).map((m) => `${m.url ? `<a href="${esc(m.url)}" rel="noopener" target="_blank">${esc(m.source)}</a>` : esc(m.source)}${m.asOf ? `, ${esc(period(m.asOf) || m.asOf)}` : ''}${m.licenseUrl ? ` (<a href="${esc(m.licenseUrl)}" rel="noopener" target="_blank">licence</a>)` : ''}`);
   let mc = $('#mk-credit');
   if (!mc) { $('#mk').insertAdjacentHTML('afterend', '<p class="meta" id="mk-credit" style="font-size:13px;margin-top:6px"></p>'); mc = $('#mk-credit'); }
   mc.innerHTML = cred.length ? `Sources: ${[...new Set(cred)].join(' · ')}` : '';
 }
-$('#mk').addEventListener('click', (e) => { const b = e.target.closest('[data-mk]'); if (!b) return; const m = MK[+b.dataset.mk]; openTerm(m.term || 'Stock index', `<p><b>${esc(m.label)}: ${esc(m.value)}</b><br><span class="meta">${esc(m.note)}${m.sample ? ' · sample figure' : ''}${m.source && !m.sample ? ` · ${esc(m.source)}${m.asOf ? `, as of ${esc(m.asOf)}` : ''}` : ''}${m.stale ? ' · not updated recently' : ''}</span></p>`); });
+$('#mk').addEventListener('click', (e) => { const b = e.target.closest('[data-mk]'); if (!b) return; const m = MK[+b.dataset.mk]; openTerm(m.term || 'Stock index', `<p><b>${esc(m.label)}: ${esc(m.value)}</b><br><span class="meta">${esc(m.note)}${m.sample ? ' · sample figure' : ''}${m.source && !m.sample ? ` · ${esc(m.source)}${m.asOf ? `, ${esc(period(m.asOf) || m.asOf)}` : ''}` : ''}${m.stale ? ' · not updated recently' : ''}</span></p>`); });
 
 /* ================= glossary links ================= */
 const reEsc = (s) => s.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
@@ -1500,7 +1521,7 @@ function renderArticle(a) {
   const corr = Array.isArray(a.corrections) ? a.corrections.filter((c) => c && c.text) : [];
   const rel = related(a);
   const chips = ctry.map((c) => `<a class="cchip" href="#country-${esc(c)}">${esc(countryName(c))} <b>· ${D.countryCount.get(c) || 1}</b></a>`).join('');
-  const relItem = (b) => `<div class="relit"><span class="kick" style="--c:${cvar(b.topic)}">${esc(b.topic)}</span><a href="#${esc(b.id)}">${esc(b.headline)}</a><span class="meta">${metaRow(b)}</span></div>`;
+  const relItem = (b) => `<div class="relit"><span class="kick" style="--c:${cvar(b.topic)}">${esc(b.topic)}</span><a href="${pageOf(b.id)}">${esc(b.headline)}</a><span class="meta">${metaRow(b)}</span></div>`;
   const copyBtn = (cls = '') => `<button class="btn ghost ${cls}" type="button" data-copy>${use('i-link')}<span>Copy link</span></button>`;
   $('#v-article').innerHTML = `<div class="apage">
    <article class="amain" style="--c:${cvar(a.topic)}">
@@ -1517,12 +1538,12 @@ function renderArticle(a) {
     ${a.whyItMatters ? `<p class="why"><b>Why it matters:</b> ${esc(a.whyItMatters)}</p>` : ''}
     <h2>What happened</h2>
     <div class="body">${(a.body || []).map((p) => `<p>${linkTerms(p, used)}</p>`).join('')}</div>
-    ${a.contested && a.views ? `<h2>How different sides see it</h2><div class="views"><div><b>Supporters say</b>${esc(viewText(a.views.supporters))}</div><div><b>Critics say</b>${esc(viewText(a.views.critics))}</div></div>` : '<p class="meta">These are mostly agreed facts, not a matter of political debate.</p>'}
-    ${srcs.length ? `<h2>Sources</h2><ol class="srcs">${srcs.map((s) => `<li><a href="${esc(s.url)}" target="_blank" rel="noopener">${esc(s.name)}${use('i-ext')}<span class="vh">(opens in a new tab)</span></a><span class="host">${esc(hostOf(s.url))}</span></li>`).join('')}</ol>` : ''}
-    <p class="small">How we reported this: ${a.byHand ? 'written by our editor.' : `drafted with AI from the sources above, then checked by an editor.${NEWS.sample ? ' Sample story for this prototype.' : ''}`}</p>
-    <p class="small">${corr.length ? '' : 'No corrections to this story. '}Spot a mistake? <a href="${esc(reportUrl(a))}" target="_blank" rel="noopener">Tell us</a> (a free GitHub account is needed) · <a href="#about" data-sec="corrections">How we fix mistakes</a></p>
+    ${a.contested && a.views ? `<h2>How different sides see it</h2><div class="views"><div><b>Supporters say</b>${esc(viewText(a.views.supporters))}</div><div><b>Critics say</b>${esc(viewText(a.views.critics))}</div></div>` : ''}
+    ${srcs.length ? `<h2>Sources</h2><ol class="srcs">${srcs.map((s) => `<li><a href="${esc(s.url)}" target="_blank" rel="noopener">${esc(s.name)}${use('i-ext')}<span class="vh">(opens in a new tab)</span></a><span class="host">${esc(hostOf(s.url))}</span></li>`).join('')}</ol>${srcs.length === 1 && !a.byHand ? '<p class="small">This story relies on one source.</p>' : ''}` : ''}
+    <p class="small">How we reported this: ${a.byHand ? 'written by our editor.' : `drafted with AI from the sources above${a.checkedBy === 'person' ? ', then checked by an editor' : '. A separate check compared every sentence with those sources'}.${NEWS.sample ? ' Sample story for this prototype.' : ''}`}</p>
+    <p class="small">${corr.length ? '' : 'No corrections to this story. '}Spot a mistake? <a href="${esc(reportUrl(a))}" target="_blank" rel="noopener">Tell us</a>${contactEmail() ? '' : ' (a free GitHub account is needed)'} · <a href="#about" data-sec="corrections">How we fix mistakes</a></p>
     <div class="share">${copyBtn()}${navigator.share ? `<button class="btn" type="button" data-share>${use('i-share')}Share…</button>` : ''}</div>
-    ${prev || next ? `<nav class="pn" aria-label="More stories">${prev ? `<article class="card compact" style="--c:${cvar(prev.topic)}"><div class="cb"><span class="kick" style="--c:var(--soft)">‹ Previous</span><span class="kick">${esc(prev.topic)}</span><h3><a class="stretch" href="#${esc(prev.id)}">${esc(prev.headline)}</a></h3></div></article>` : '<span></span>'}${next ? `<article class="card compact nx" style="--c:${cvar(next.topic)}"><div class="cb"><span class="kick" style="--c:var(--soft)">Next ›</span><span class="kick">${esc(next.topic)}</span><h3><a class="stretch" href="#${esc(next.id)}">${esc(next.headline)}</a></h3></div></article>` : ''}</nav>` : ''}
+    ${prev || next ? `<nav class="pn" aria-label="More stories">${prev ? `<article class="card compact" style="--c:${cvar(prev.topic)}"><div class="cb"><span class="kick" style="--c:var(--soft)">‹ Previous</span><span class="kick">${esc(prev.topic)}</span><h3><a class="stretch" href="${pageOf(prev.id)}">${esc(prev.headline)}</a></h3></div></article>` : '<span></span>'}${next ? `<article class="card compact nx" style="--c:${cvar(next.topic)}"><div class="cb"><span class="kick" style="--c:var(--soft)">Next ›</span><span class="kick">${esc(next.topic)}</span><h3><a class="stretch" href="${pageOf(next.id)}">${esc(next.headline)}</a></h3></div></article>` : ''}</nav>` : ''}
    </article>
    <aside class="aside" aria-label="More on this story">
     <section class="blk b-rel" aria-labelledby="rel-h"><h2 id="rel-h">Related</h2>${rel.map(relItem).join('')}</section>
@@ -1535,7 +1556,8 @@ function renderArticle(a) {
 }
 /* a story's own page (a/<id>.html) has the right title, summary and picture when shared, and stays up */
 const REPORT = 'https://github.com/William-Lindberg/ripple/issues/new';
-const reportUrl = (a) => `${REPORT}?labels=correction&title=${encodeURIComponent('Mistake in: ' + (a ? a.headline : 'Ripple'))}&body=${encodeURIComponent(`Story: ${a ? shareUrlFor(a.id) : location.href}\n\nWhat is wrong:\n\nWhere you found the right information (a link helps):\n`)}`;
+const contactEmail = () => { const m = String(TEXTS['contact.email'] || '').trim(); return /^[A-Za-z0-9._%+-]+@[A-Za-z0-9-]+(\.[A-Za-z0-9-]+)+$/.test(m) ? m : ''; };
+const reportUrl = (a) => contactEmail() ? `mailto:${contactEmail()}?subject=${encodeURIComponent('Mistake in: ' + (a ? a.headline : 'Ripple'))}&body=${encodeURIComponent(`Story: ${a ? shareUrlFor(a.id) : location.href}\n\nWhat is wrong:\n`)}` : `${REPORT}?labels=correction&title=${encodeURIComponent('Mistake in: ' + (a ? a.headline : 'Ripple'))}&body=${encodeURIComponent(`Story: ${a ? shareUrlFor(a.id) : location.href}\n\nWhat is wrong:\n\nWhere you found the right information (a link helps):\n`)}`;
 const shareUrlFor = (id) => new URL(`a/${encodeURIComponent(id)}.html`, location.href.split('#')[0]).href;
 function shareUrl() {
   const r = currentRoute;
@@ -1616,7 +1638,7 @@ function snippet(a, toks) {
 }
 function resultRow(a, toks) {
   const cs = (a.countries || []).map(countryName);
-  return `<li class="rrow"><span class="kick" style="--c:${cvar(a.topic)}">${esc(a.topic)} · ${esc(a.sub)}</span><h3><a href="#${esc(a.id)}">${hilite(a.headline, toks)}</a></h3><p class="snip">${snippet(a, toks)}</p><div class="mr meta">${metaRow(a)}<span>${esc(cs.length ? (cs.length > 3 ? `${cs.slice(0, 3).join(', ')} +${cs.length - 3}` : cs.join(', ')) : 'Worldwide')}</span></div></li>`;
+  return `<li class="rrow"><span class="kick" style="--c:${cvar(a.topic)}">${esc(a.topic)} · ${esc(a.sub)}</span><h3><a href="${pageOf(a.id)}">${hilite(a.headline, toks)}</a></h3><p class="snip">${snippet(a, toks)}</p><div class="mr meta">${metaRow(a)}<span>${esc(cs.length ? (cs.length > 3 ? `${cs.slice(0, 3).join(', ')} +${cs.length - 3}` : cs.join(', ')) : 'Worldwide')}</span></div></li>`;
 }
 let searchCtx = { title: 'Search', sub: '', save: true };
 function renderSearchView(r) {
@@ -1734,6 +1756,27 @@ let pendingDevOnly = false;
 document.addEventListener('click', (e) => { if (e.target.closest('[data-devonly]')) pendingDevOnly = true; }, true);
 
 /* ================= country view ================= */
+const FIGS = [['inflation', 'Price rises in a year'], ['policyRate', 'Central bank interest rate'], ['unemployment', 'People out of work'], ['fxYoY', 'Currency against the US dollar']];
+const figOf = (c, k) => { const x = (c.stats_meta || {})[k], v = (c.stats || {})[k]; return x && !x.sample && x.source && typeof v === 'number' ? v : null; };
+const figText = (c, k) => { const v = figOf(c, k); return v == null ? '–' : k === 'policyRate' ? rateText(c, v) : k === 'fxYoY' ? (c.currency === 'USD' ? '–' : `${sign(v)}%`) : `${fmt(v)}%`; };
+/* what the official figures say, in sentences. Nothing here is written by AI: it only puts the numbers into words. */
+function moneyWords(c) {
+  const L = [], m = c.stats_meta || {}, when = (k) => period((m[k] || {}).period), yr = (k) => /^\d{4}$/.test((m[k] || {}).period || ''), name = where(c);
+  const rank = (k) => { const v = figOf(c, k), all = COUNTRIES.filter((x) => figOf(x, k) != null); return all.length < 20 ? '' : [all.filter((x) => figOf(x, k) > v).length, all.length - 1]; };
+  const i = figOf(c, 'inflation'), r = figOf(c, 'policyRate'), u = figOf(c, 'unemployment'), x = figOf(c, 'fxYoY');
+  if (i != null) { const k = rank('inflation');
+    L.push(`Prices in ${name} ${i < 0 ? `fell ${fmt(-i)}%` : `rose ${fmt(i)}%`} ${yr('inflation') ? `on average in ${when('inflation')}` : `in the year to ${when('inflation')}`}.${k ? ` They are rising faster in ${k[0]} of the ${k[1]} other countries we follow.` : ''}`); }
+  if (r != null) L.push(`The central bank's main interest rate is ${rateText(c, r)}, which shapes what loans cost and savings earn.${c.currency === 'EUR' ? ' The European Central Bank sets it for every country that uses the euro.' : ''}`);
+  if (u != null) L.push(`About ${fmt(u)}% of people who want a job don't have one (${when('unemployment')}).`);
+  if (x != null && c.currency !== 'USD') L.push(Math.abs(x) < 0.5 ? `The currency (${c.currency}) is worth about the same in US dollars as a year earlier.` : `The currency (${c.currency}) buys ${fmt(Math.abs(x))}% ${x > 0 ? 'more' : 'fewer'} US dollars than a year earlier${Math.abs(x) <= 3 ? ', a small change' : x > 0 ? ', which makes imports cheaper' : ', which makes imports dearer'}.`);
+  return L;
+}
+function countryMoney(c, mine) {
+  const words = moneyWords(c); if (!words.length) return '';
+  const other = !mine && me ? me : null, mid = (k) => { const v = COUNTRIES.map((x) => k === 'fxYoY' && x.currency === 'USD' ? null : figOf(x, k)).filter((y) => y != null).sort((p, q) => p - q); return v.length < 20 ? '–' : `${k === 'fxYoY' ? sign(v[v.length >> 1]) : fmt(v[v.length >> 1])}%`; };
+  return `<section><h2 class="subh">Money in ${esc(where(c))}, in short</h2>${words.map((w) => `<p style="margin-top:8px">${esc(w)}</p>`).join('')}</section>
+    <section><h2 class="subh">How it compares</h2><div style="overflow-x:auto"><table class="cmp"><thead><tr><th scope="col"><span class="vh">Figure</span></th><th scope="col">${esc(c.name)}</th>${other ? `<th scope="col">${esc(other.name)}</th>` : ''}<th scope="col">Middle of all</th></tr></thead><tbody>${FIGS.map(([k, t]) => `<tr><th scope="row">${t}</th><td>${figText(c, k)}</td>${other ? `<td>${figText(other, k)}</td>` : ''}<td>${mid(k)}</td></tr>`).join('')}</tbody></table></div><p class="meta cred">“Middle of all” is the country in the middle when all countries we have figures for are put in order.</p></section>`;
+}
 function renderCountry(iso) {
   const c = byId.get(iso), name = countryName(iso), mine = me && me.iso_n3 === iso;
   const list = ARTS.filter((a) => (a.countries || []).includes(iso)).sort((a, b) => stamp(b) - stamp(a));
@@ -1742,11 +1785,13 @@ function renderCountry(iso) {
   $('#v-country').innerHTML = `<div class="cpage">
     <a class="back" href="#top" data-back>${use('i-chev')}Back</a>
     <div><span class="kick">Country</span><h1 tabindex="-1" id="view-h">${esc(name)}</h1><p class="meta" style="margin-top:6px">${plural(list.length, 'story', 'stories')} in this edition</p></div>
-    ${c ? `${c.briefAsOf ? `<div class="moodcard"><span class="kick">Main money story · ${esc(c.topic)}</span><h2>${esc(c.headline)}</h2><p>${linkTerms(c.summary, used)}</p><span class="mood ${moodKey(c.mood)}"><i aria-hidden="true"></i>${esc(moodOf(c.mood)[0])}</span>${c.moodReason ? `<p class="meta" style="font-size:15px">${esc(c.moodReason)}</p>` : ''}${c.briefAsOf ? `<p class="meta" style="font-size:13px">Briefing updated ${esc(String(c.briefAsOf).slice(0, 10))}${c.briefStale ? ' · may be out of date' : ''}${(c.briefSources || []).length ? ` · Sources: ${[...new Set(c.briefSources.map((x) => x.type === 'story' ? `<a href="#${esc(x.id)}">${esc(x.headline || 'our story')}</a>` : x.url ? `<a href="${esc(x.url)}" rel="noopener" target="_blank">${esc(x.source || 'source')}</a>` : esc(x.source || '')))].filter(Boolean).slice(0, 6).join(', ')}` : ''}</p>` : ''}</div>` : ''}
+    ${c ? `${c.briefAsOf ? `<div class="moodcard"><span class="kick">Main money story · ${esc(c.topic)}</span><h2>${esc(c.headline)}</h2><p>${linkTerms(c.summary, used)}</p><span class="mood ${moodKey(c.mood)}"><i aria-hidden="true"></i>${esc(moodOf(c.mood)[0])}</span>${c.moodReason ? `<p class="meta" style="font-size:15px">${esc(c.moodReason)}</p>` : ''}${c.briefAsOf ? `<p class="meta" style="font-size:13px">Briefing updated ${esc(String(c.briefAsOf).slice(0, 10))}${c.briefStale ? ' · may be out of date' : ''}${(c.briefSources || []).length ? ` · Sources: ${[...new Set(c.briefSources.map((x) => x.type === 'story' ? `<a href="${pageOf(x.id)}">${esc(x.headline || 'our story')}</a>` : x.url ? `<a href="${esc(x.url)}" rel="noopener" target="_blank">${esc(x.source || 'source')}</a>` : esc(x.source || '')))].filter(Boolean).slice(0, 6).join(', ')}` : ''}</p>` : ''}</div>` : ''}
       ${c.briefAsOf && c.impacts && c.impacts.length ? `<div class="you"><span class="t">${mine ? 'What it means for you' : `What it means for people in ${esc(where(c))}`}</span><ul>${c.impacts.map((x) => `<li>${esc(x)}</li>`).join('')}</ul></div>` : ''}
-      <div><h2 class="subh" style="margin-top:8px">${esc(c.name)} at a glance${figSample(c) ? ' <span class="chip">Some sample figures</span>' : ''}</h2><div class="fc">${forecast(c).map((f) => `<div class="wx">${wIcon(f.ic)}<span class="k">${f.k}</span><span class="w">${f.w}</span><span class="m">${f.m}</span><span class="n">${esc(f.n)}</span></div>`).join('')}</div><p class="meta" style="font-size:13px;margin-top:6px">Based on: ${esc(figSources(c))}</p></div>
-      <div>${mine ? '<p class="meta">This is your country.</p>' : `<button class="btn ghost" type="button" data-setme="${esc(iso)}">I live in ${esc(c.name)}</button>`}</div>` : ''}
+      <div><h2 class="subh" style="margin-top:8px">${esc(c.name)} at a glance${figSample(c) ? ' <span class="chip">Some sample figures</span>' : ''}</h2><div class="fc">${forecast(c).map((f) => `<div class="wx">${wIcon(f.ic)}<span class="k">${f.k}</span><span class="w">${f.w}</span><span class="m">${f.m}</span><span class="n">${esc(f.n)}</span></div>`).join('')}</div><p class="meta cred">${figSources(c)}</p></div>
+      ${countryMoney(c, mine)}
+      <div>${mine ? '<p class="meta">This is your country.</p>' : `<button class="btn ghost" type="button" data-setme="${esc(iso)}">I live in ${esc(where(c))}</button>`}</div>` : ''}
     ${list.length ? `<section><h2 class="subh">Stories about ${esc(c ? where(c) : name)}</h2><ol class="res">${list.map((a) => resultRow(a, [])).join('')}</ol></section>` : '<p class="meta">No stories about this country in this edition.</p>'}
+    ${c && COUNTRIES.some((x) => x !== c && x.region === c.region) ? `<section><h2 class="subh">More countries in ${esc(rname(c.region))}</h2><div class="cchips">${COUNTRIES.filter((x) => x !== c && x.region === c.region).map((x) => `<a class="cchip" href="#country-${esc(x.iso_n3)}">${esc(x.name)}</a>`).join('')}</div></section>` : ''}
     ${relC.size ? `<section><h2 class="subh">Countries in the same stories</h2><div class="cchips">${[...relC.entries()].sort((a, b) => b[1] - a[1] || countryName(a[0]).localeCompare(countryName(b[0]))).map(([x, n]) => `<a class="cchip" href="#country-${esc(x)}">${esc(countryName(x))} <b>· ${n}</b></a>`).join('')}</div></section>` : ''}
   </div>`;
 }
@@ -1773,12 +1818,13 @@ function renderAbout() {
     <a class="back" href="#top" data-back>${use('i-chev')}Back</a>
     <div><span class="kick">About</span><h1 tabindex="-1" id="view-h" data-edit="about.title" data-edit-label="Page title">How Ripple works</h1></div>
     <section><h2 data-edit="about.t1" data-edit-label="Part 1: title">What this is</h2><p data-edit="about.x1" data-edit-label="Part 1: text">Ripple explains the day's news in plain English, with what each story means for you.</p>${NEWS && NEWS.sample ? '<p>This is a prototype: every story and figure is a sample.</p>' : ''}</section>
-    <section><h2 data-edit="about.t2" data-edit-label="Part 2: title">How stories are made</h2><p data-edit="about.x2" data-edit-label="Part 2: text">Our system checks official sources several times a day, such as central banks, statistics offices, governments and the UN. AI drafts a short summary with links to those sources. A separate check then compares every sentence with the sources, and only stories that pass go live. Each story says whether an editor also checked it.</p></section>
+    <section><h2 data-edit="about.t2" data-edit-label="Part 2: title">How stories are made</h2><p data-edit="about.x2" data-edit-label="Part 2: text">Every day our system reads official sources, such as central banks, statistics offices, governments and the UN, and news outlets from many countries. AI drafts a short summary with links to those sources. A separate check then compares every sentence with the sources. What it can't confirm is taken out, and only stories that pass go live. Each story says whether an editor also checked it, and whether it relies on a single source.</p></section>
     <section><h2 data-edit="about.t3" data-edit-label="Part 3: title">Same front page for everyone</h2><p data-edit="about.x3" data-edit-label="Part 3: text">Everyone sees the same stories in the same order. Choosing your country only changes the money forecast at the top of the page, never which stories you see.</p></section>
     <section><h2 data-edit="about.t4" data-edit-label="Part 4: title">Staying fair</h2><p data-edit="about.x4" data-edit-label="Part 4: text">We describe what happened, not people's motives. When people disagree about a policy, we show the strongest case on each side, with the same rules for every country and party. We do not invent quotes.</p></section>
     <section><h2 data-edit="about.t5" data-edit-label="Part 5: title">The numbers on the front page</h2><p data-edit="about.x5" data-edit-label="Part 5: text">Every number is counted from the stories themselves: how many stories there are, how many countries they mention and how many are still developing. We do not show "most read" or "trending", because we do not track what people read.</p></section>
     <section><h2 data-edit="about.t6" data-edit-label="Part 6: title">What the colours mean</h2><p data-edit="about.x6" data-edit-label="Part 6: text">Topic colours (World, Politics, Economy and so on) only label the subject. Orange marks a story that is still developing. On the map of where today's stories are, a pin marks each country in the news, and dotted lines join countries that appear in the same story. On a country page, the good, bad or mixed label shows whether that country's main money story is good or bad for household budgets there. It is not a verdict on the country or its government.</p></section>
-    <section id="corrections" tabindex="-1"><h2 data-edit="about.t7" data-edit-label="Part 7: title">Corrections</h2><p data-edit="about.x7" data-edit-label="Part 7: text">When we get something wrong, we fix it and add a dated note at the top of the story. To tell us about a mistake, use the "Tell us" link at the bottom of any story. No corrections yet.</p></section>
+    <section id="corrections" tabindex="-1"><h2 data-edit="about.t7" data-edit-label="Part 7: title">Corrections</h2><p data-edit="about.x7" data-edit-label="Part 7: text">When we get something wrong, we fix it and add a dated note at the top of the story. To tell us about a mistake, use the "Tell us" link at the bottom of any story.</p></section>
+    <section id="contact" tabindex="-1"><h2>Contact and privacy</h2><p>${String(TEXTS['contact.name'] || '').trim() ? `Ripple is published by ${esc(TEXTS['contact.name'])}. ` : ''}${contactEmail() ? `Write to <a href="mailto:${esc(contactEmail())}">${esc(contactEmail())}</a>.` : `To reach us, use our <a href="${REPORT}" target="_blank" rel="noopener">public form on GitHub</a> (a free account is needed).`}</p><p>Ripple has no accounts, no ads and no tracking. <a href="privacy.html">Read the privacy page</a>.</p></section>
   </div>`;
   applyTexts($('#v-about'));
 }
@@ -1871,6 +1917,11 @@ addEventListener('hashchange', () => {
   lastD = history.state.d;
   route();
 });
+document.addEventListener('click', (e) => { // a story's link is its own page; inside the app it opens in place
+  const a = e.target.closest('a[href^="a/"]'); if (!a || e.defaultPrevented || e.metaKey || e.ctrlKey || e.shiftKey || e.button) return;
+  const id = idOfPage(a.getAttribute('href')); if (!id || !artById(id)) return;
+  e.preventDefault(); if (location.hash === '#' + id) route(); else location.hash = id;
+});
 document.addEventListener('click', (e) => {
   const a = e.target.closest('a[href^="#"]'); if (!a || e.defaultPrevented || e.metaKey || e.ctrlKey || e.shiftKey || e.button) return;
   const href = a.getAttribute('href');
@@ -1906,7 +1957,7 @@ function calc() {
   if (!im || im.sample) { $('#note').textContent = `We have no recent official figure for prices in ${where(me)} yet, so we can't work this out.`; $('#ans').textContent = ''; $('#bars2').innerHTML = ''; return; }
   const cur = (n) => { try { return n.toLocaleString(undefined, { style: 'currency', currency: me.currency, maximumFractionDigits: 0 }); } catch { return fmt(n, 0) + ' ' + me.currency; } };
   const a = $('#ans');
-  $('#note').textContent = `Prices in ${where(me)} rose about ${fmt(inf)}% in a year (${im.source || 'official figure'}${im.period ? ', ' + im.period : ''}). To keep up, your pay needs to rise by at least that much.`;
+  $('#note').textContent = `Prices in ${where(me)} rose about ${fmt(inf)}% in a year (${im.source || 'official figure'}${im.period ? ', ' + period(im.period) : ''}). To keep up, your pay needs to rise by at least that much.`;
   if (!(pay > 0) || raise <= -100) { a.textContent = 'Type your pay to see.'; a.className = 'answer'; $('#bars2').innerHTML = ''; return; }
   const before = pay / (1 + raise / 100), real = pay / (1 + inf / 100), diff = real - before;
   if (Math.abs(diff) < 0.5) { a.textContent = 'Yes, just about.'; a.className = 'answer'; }
@@ -1948,6 +1999,15 @@ function loadNews() {
     renderAll(); countriesDone.then(() => { route(); });
   }).catch((e) => { console.error(e); document.documentElement.classList.remove('loading', 'has-dev'); $('#v-home').hidden = false; $$('.vskel').forEach((x) => x.remove()); fail($('#lead'), "Couldn't load the stories.", loadNews); fail($('#tgrid'), "Couldn't load the stories.", loadNews); });
 }
+/* a page left open for a while: when the reader comes back and there is a newer edition, show it on the front page */
+const opened = Date.now(); let newer = false, asked = opened;
+const toNewer = () => { if (newer && currentRoute.v === 'home') location.reload(); };
+document.addEventListener('visibilitychange', () => {
+  if (document.hidden || !NEWS || Date.now() - asked < 30 * 60e3) return;
+  asked = Date.now();
+  get('data/news.json').then((n) => { newer = n.updatedAt !== NEWS.updatedAt; toNewer(); }).catch(() => {});
+});
+addEventListener('hashchange', () => setTimeout(toNewer, 0));
 function loadCountries() {
   return get('data/countries.json').then((cs) => {
     COUNTRIES = cs.sort((a, b) => a.name.localeCompare(b.name));

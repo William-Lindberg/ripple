@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; img-src https: data:; base-uri 'none'; form-action 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; img-src 'self' https: data:; base-uri 'none'; form-action 'none'">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <title>All stories · Ripple</title>
 <meta name="description" content="The day&#x27;s news in plain English, with what each story means for you.">
@@ -16,25 +16,30 @@
 <meta property="og:description" content="The day&#x27;s news in plain English, with what each story means for you.">
 <meta property="og:locale" content="en">
 <meta property="og:url" content="https://william-lindberg.github.io/ripple/a/">
-<meta name="twitter:card" content="summary">
+<meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="All stories · Ripple">
 <meta name="twitter:description" content="The day&#x27;s news in plain English, with what each story means for you.">
-<meta name="theme-color" content="#060a0e" media="(prefers-color-scheme: dark)">
-<meta name="theme-color" content="#f4f7f8" media="(prefers-color-scheme: light)">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='15' fill='%232fd6c9'/%3E%3Ccircle cx='16' cy='16' r='9.5' fill='none' stroke='%23060a0e' stroke-width='2'/%3E%3Ccircle cx='16' cy='16' r='4' fill='%23060a0e'/%3E%3C/svg%3E">
+<meta property="og:image" content="https://william-lindberg.github.io/ripple/share/ripple.png">
+<meta property="og:image:alt" content="Ripple">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:image" content="https://william-lindberg.github.io/ripple/share/ripple.png">
+<meta name="theme-color" content="#0a0a0b" media="(prefers-color-scheme: dark)">
+<meta name="theme-color" content="#f3f3f1" media="(prefers-color-scheme: light)">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='15' fill='%23f5c21b'/%3E%3Ccircle cx='16' cy='16' r='9.5' fill='none' stroke='%23060a0e' stroke-width='2'/%3E%3Ccircle cx='16' cy='16' r='4' fill='%23060a0e'/%3E%3C/svg%3E">
 <style>
 /* Static article page for search engines and no-JavaScript readers. Calm reading surface:
    no glow, blur or animation behind text. Tokens follow SITE-SPEC.md section 2 (dark first). */
 :root{color-scheme:dark;
---bg:#060a0e;--bg-2:#0a1016;--surface:#0e161d;--surface-2:#131e27;--line:#1f2c36;--line-2:#2c3d4a;
---ink:#e6eef2;--body:#d3dee4;--soft:#9db0bc;--faint:#72889a;
---accent:#2fd6c9;--accent-text:#5fe3d8;--accent-soft:rgba(47,214,201,.10);--focus:#7ff0e6;
+--bg:#0a0a0b;--bg-2:#101011;--surface:#141415;--surface-2:#1b1b1d;--line:#262628;--line-2:#38383b;
+--ink:#f3f3f1;--body:#dadad6;--soft:#a6a6a2;--faint:#8c8c88;
+--accent:#f5c21b;--accent-text:#f5c21b;--accent-soft:rgba(245,194,27,.10);--focus:#ffd84d;
 --alert:#ff9a52;--alert-soft:rgba(255,154,82,.10);
 --sans:Inter,-apple-system,BlinkMacSystemFont,"Segoe UI",system-ui,sans-serif}
 @media (prefers-color-scheme: light){:root{color-scheme:light;
---bg:#f4f7f8;--bg-2:#eaf0f2;--surface:#ffffff;--surface-2:#eaf0f2;--line:#d5dee3;--line-2:#b9c6cd;
---ink:#0d1a21;--body:#1b2a32;--soft:#465862;--faint:#566974;
---accent:#0b7a80;--accent-text:#0a6a70;--accent-soft:rgba(11,122,128,.08);--focus:#0a6a70;
+--bg:#f3f3f1;--bg-2:#ebebe8;--surface:#ffffff;--surface-2:#f6f6f4;--line:#e1e1dd;--line-2:#cbcbc6;
+--ink:#121212;--body:#252525;--soft:#555553;--faint:#686865;
+--accent:#f5c21b;--accent-text:#7d5a00;--accent-soft:rgba(245,194,27,.16);--focus:#7d5a00;
 --alert:#b04a06;--alert-soft:rgba(176,74,6,.08)}}
 *{box-sizing:border-box}
 html{-webkit-text-size-adjust:100%}
@@ -85,7 +90,7 @@ figcaption small{display:block;color:var(--faint);font-size:13px}
 .list a:hover{text-decoration:underline}
 .list p{margin:4px 0 0;color:var(--soft);font-size:15px}
 footer{border-top:1px solid var(--line);background:var(--bg-2);color:var(--faint);font-size:13px}
-footer .in{max-width:760px;margin:0 auto;padding:24px 20px}
+footer .in{max-width:760px;margin:0 auto;padding:24px 20px;line-height:1.9}
 @media (forced-colors: active){.logo i{forced-color-adjust:none}}
 </style>
 <script type="application/ld+json">
@@ -99,10 +104,10 @@ footer .in{max-width:760px;margin:0 auto;padding:24px 20px}
 </script>
 </head>
 <body>
-<header class="top"><div class="in"><a class="logo" href="../"><i aria-hidden="true"></i>Ripple</a><a class="app" href="../">Read on Ripple ›</a></div></header>
+<header class="top"><div class="in"><a class="logo" href="../"><i aria-hidden="true"></i>Ripple</a><a class="app" href="../">Open Ripple ›</a></div></header>
 <main id="main">
 <h1>All stories</h1><p class="dek">The day&#x27;s news in plain English, with what each story means for you.</p><ul class="list"><li><a href="20261216-around-seven-million-households-in-england-need.html">Around seven million households in England need to act to get £100 energy payment promptly</a><p>Economy · <time datetime="2026-12-16T19:41:15Z">16 Dec 2026, 19:41 UTC</time></p><p>Around 20 million households will get £100, mostly paid automatically in January. Letters explain how those not paying Council Tax by Direct Debit can get it paid into their bank account.</p></li></ul>
 </main>
-<footer><div class="in">Ripple: The day&#x27;s news in plain English, with what each story means for you. Summaries in our own words, with links to the original reporting. <a href="../">Open the full site</a>.</div></footer>
+<footer><div class="in">Ripple: The day&#x27;s news in plain English, with what each story means for you. Summaries in our own words, with links to the original reporting.<br><a href="../">Front page</a> · <a href="../a/">All stories</a> · <a href="../about.html">About</a> · <a href="../privacy.html">Privacy</a> · <a href="../feed.xml">RSS feed</a></div></footer>
 </body>
 </html>

@@ -1,8 +1,11 @@
 /* Ripple's service worker: lets people install the site as an app and read the last edition offline.
    News must be fresh, so pages and data are always fetched from the network first; the saved copy is only
-   used when there is no connection. Files from other sites (the map library, fonts) are left to the browser. */
-const CACHE = 'ripple-v4';
+   used when there is no connection or a very slow one. The font and map library (lib/) never change, so they come from
+   the saved copy. */
+const CACHE = 'ripple-v5';
+const SLOW = 4000; // after this many milliseconds on a bad connection, the saved copy is shown
 const SHELL = ['./', './index.html', './manifest.webmanifest', './icons/icon-192.png',
+  './lib/inter-latin.woff2', './lib/d3.min.js', './lib/topojson.min.js',
   './data/news.json', './data/countries.json', './data/site.json', './data/world-110m.json'];
 
 self.addEventListener('install', (e) => {
@@ -17,10 +20,14 @@ self.addEventListener('activate', (e) => {
 self.addEventListener('fetch', (e) => {
   const req = e.request;
   if (req.method !== 'GET' || new URL(req.url).origin !== self.location.origin) return;
-  e.respondWith(
-    fetch(req).then((res) => {
+  e.respondWith((async () => {
+    const hit = await caches.match(req);
+    if (hit && new URL(req.url).pathname.includes('/lib/')) return hit;
+    const net = fetch(req).then((res) => {
       if (res.ok) { const copy = res.clone(); caches.open(CACHE).then((c) => c.put(req, copy)).catch(() => {}); }
       return res;
-    }).catch(() => caches.match(req).then((hit) => hit || (req.mode === 'navigate' ? caches.match('./index.html') : Response.error())))
-  );
+    });
+    if (!hit) return net.catch(async () => (req.mode === 'navigate' && await caches.match('./index.html')) || Response.error());
+    return Promise.race([net, new Promise((r) => setTimeout(() => r(hit), SLOW))]).catch(() => hit);
+  })());
 });
