@@ -8,7 +8,7 @@
 /* theme before first paint: dark is the default, light is saved in localStorage */
 (function () { var t = 'dark'; try { t = localStorage.getItem('ripple-theme') === 'light' ? 'light' : 'dark'; } catch (e) {} document.documentElement.dataset.theme = t; document.documentElement.classList.add('loading', 'has-dev'); try { if (localStorage.getItem('ripple-motion') === 'off') document.documentElement.dataset.motion = 'off'; } catch (e) {} })();
 </script>
-<meta name="claude:search" content="A prototype news website for everyday people. The homepage has a dark globe of today's stories, a lead story, real counts of stories and countries, top stories, the latest updates, what the news means for your money, topics, regions, a pay calculator and a jargon decoder. Each story page says what it means for you, shows different views and lists its sources.">
+<meta name="claude:search" content="A prototype news website for everyday people. The homepage has a big lead story with a map of where it happened, a numbered list of the latest stories, real counts of stories and countries, top stories, the latest updates, what the news means for your money, topics, regions, a pay calculator and a jargon decoder. Each story page says what it means for you, shows different views and lists its sources.">
 <meta name="description" content="The day's news in plain English, with what each story means for you. Economy, world, politics, tech, climate and health.">
 <meta property="og:title" content="Ripple: the news, explained for you">
 <meta property="og:description" content="The day's news in plain English, with what each story means for you.">
@@ -25,17 +25,6 @@
 <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin>
 <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" onload="this.onload=null;this.rel='stylesheet'">
 <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"></noscript>
-<!-- three.js 0.187.0 (MIT). three.module.min.js imports "./three.core.js"; that URL is remapped to the minified core so the 1.4 MB unminified file is never fetched. -->
-<script type="importmap">{
-  "imports": {
-    "three": "https://cdnjs.cloudflare.com/ajax/libs/three.js/0.187.0/three.module.min.js",
-    "https://cdnjs.cloudflare.com/ajax/libs/three.js/0.187.0/three.core.js": "https://cdnjs.cloudflare.com/ajax/libs/three.js/0.187.0/three.core.min.js"
-  },
-  "integrity": {
-    "https://cdnjs.cloudflare.com/ajax/libs/three.js/0.187.0/three.module.min.js": "sha512-F6gJHU01wmqHJCSeajo30HX2Rt2CHvPCaONRYovudSEky46Sr2xqM9YUm4gcrJn0sOLrs3HUb3Y6GTMXK5lMtQ==",
-    "https://cdnjs.cloudflare.com/ajax/libs/three.js/0.187.0/three.core.min.js": "sha512-hpTczJBHkiQPaMCKS4tghJ3t0ILToAA5sQLnNKk8yT9HHQnYoRODoyJTq6mSPGx1ONaJHxBKAiX3qARH+rqTng=="
-  }
-}</script>
 <style>
 /* ===== tokens (dark first; light via light-dark) ===== */
 :root{color-scheme:dark;
@@ -171,15 +160,7 @@ main{display:block;min-height:70vh}
 /* ===== hero (always a dark night panel) ===== */
 .hero-wrap{margin-top:0;padding:0}
 .hero{--hink:#e6eef2;--hsoft:#9db0bc;position:relative;isolation:isolate;color-scheme:dark;color:var(--hink);background:radial-gradient(60% 70% at 64% 46%,#0c2a30 0%,#071419 42%,#05090c 78%);overflow:hidden;display:grid;grid-template-columns:minmax(0,1fr)}
-.stage{position:relative;grid-row:1;grid-column:1;height:300px;overflow:hidden}
-.stage>svg,.stage>canvas{position:absolute;inset:0;width:100%;height:100%;display:block}
-.stage .rings{pointer-events:none}
-#g2d{touch-action:pan-y;cursor:grab}
-#g2d .hot{cursor:pointer}
 #g3d{opacity:0;transition:opacity .4s var(--ease);touch-action:pan-y}
-.gmsg{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);max-width:300px;text-align:center;font:500 15px/1.45 var(--sans);color:var(--hsoft)}
-.zhint{position:absolute;left:50%;top:18px;transform:translateX(-50%);z-index:3;padding:8px 14px;border-radius:999px;background:rgba(9,16,22,.84);border:1px solid rgba(255,255,255,.18);font:600 13px/1 var(--sans);color:var(--hink);opacity:0;transition:opacity .2s;pointer-events:none}
-.zhint.on{opacity:1}
 .hlead{position:relative;z-index:2;grid-row:2;grid-column:1;background:#0b1319;padding:20px 16px;display:grid;gap:12px;align-content:start}
 .hlead .krow{display:flex;flex-wrap:wrap;align-items:center;gap:6px 10px}
 .hlead .krow .sep{color:var(--hsoft);font-size:12px}
@@ -203,52 +184,16 @@ main{display:block;min-height:70vh}
 .stat .s{font:500 13px/1.4 var(--sans);color:var(--hsoft)}
 .stat .s .stale{color:var(--alert)}
 .stat .spark{display:block;height:20px;margin-top:2px}
-.gstrip{position:relative;z-index:3;grid-row:1;grid-column:1;align-self:end;justify-self:end;display:flex;align-items:center;gap:16px;margin:10px;font:500 11px/1.3 var(--sans);color:var(--hsoft)}
-.gstrip .ghint,.gstrip .legend{display:none}
-.legend{display:flex;flex-wrap:wrap;align-items:center;gap:4px 14px}
-.legend span{display:inline-flex;align-items:center;gap:6px}
-.legend i{width:8px;height:8px;border-radius:50%;background:#f5c21b;box-shadow:0 0 0 3px rgba(245,194,27,.35)}
-.legend i.d{background:#ff9a52;box-shadow:0 0 0 3px rgba(255,154,82,.3)}
-.legend i.l{width:16px;height:1px;border-radius:0;background:rgba(245,194,27,.8);box-shadow:none}
-.gctl{display:flex;gap:6px}
-.gbtn{position:relative;width:36px;height:36px;border-radius:50%;border:1px solid rgba(255,255,255,.16);background:rgba(9,16,22,.72);-webkit-backdrop-filter:var(--glass-blur);backdrop-filter:var(--glass-blur);color:var(--hink);display:grid;place-items:center;padding:0}
-.gbtn::before{content:"";position:absolute;inset:-4px}
-.gbtn:hover{border-color:rgba(255,255,255,.4);color:#fff}
-.gbtn svg{width:16px;height:16px}
-.gbtn[hidden]{display:none}
-.gtip{position:absolute;z-index:40;left:0;top:0;width:max-content;max-width:min(320px,calc(100% - 24px));padding:14px 16px;border-radius:var(--r-md);background:rgba(9,16,22,.84);-webkit-backdrop-filter:var(--glass-blur);backdrop-filter:var(--glass-blur);border:1px solid rgba(255,255,255,.18);box-shadow:0 12px 40px rgba(0,0,0,.45);color:var(--hink);opacity:0;visibility:hidden;transition:opacity .12s,visibility 0s .12s}
-.gtip.on{opacity:1;visibility:visible;transition:opacity .12s}
-.gtip .tt{display:flex;align-items:center;justify-content:space-between;gap:12px;font:600 15px/1.2 var(--sans);padding-right:4px}
-.gtip .cnt{font:600 12px/1 var(--sans);padding:4px 8px;border-radius:999px;background:var(--accent-soft);color:var(--accent-text);white-space:nowrap}
-.gtip ul{list-style:none;margin:10px 0 0;padding:0;display:grid;gap:8px}
-.gtip li a{font:500 15px/1.35 var(--sans);color:var(--hink);text-decoration:none}
-.gtip li a:hover{text-decoration:underline;text-underline-offset:3px}
-.gtip li .dev{margin-left:6px;vertical-align:1px}
-.gtip .all{display:inline-block;margin-top:10px;font:600 13px/1.3 var(--sans);color:var(--accent-text);text-decoration:none}
-.gtip .all:hover{text-decoration:underline}
-.gtip .close{position:absolute;top:2px;right:2px;width:44px;height:44px;border:0;background:none;color:var(--hsoft);display:none;place-items:center}
-.gtip.pinned .close{display:grid}
-.gtip.pinned .tt{padding-right:36px}
 @media(min-width:768px){
  .hero-wrap{padding:24px var(--pad) 0}
  .hero{border-radius:var(--r-xl);border:1px solid rgba(255,255,255,.10)}
- .stage{height:480px}
  .stats{grid-row:1;align-self:end;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;padding:12px;background:none}
- .gstrip{grid-row:2;align-self:center;justify-self:stretch;justify-content:space-between;margin:0;padding:12px 24px;background:#0b1319;border-top:1px solid rgba(255,255,255,.08)}
- .gstrip .legend{display:flex}
  .hlead{grid-row:3;padding:24px;border-radius:0 0 var(--r-xl) var(--r-xl)}
 }
 @media(min-width:1280px){
- /* lead on the left, globe on the right, and one bottom strip: four stat chips plus the globe key and controls.
-    Nothing sits on top of the globe, so every marker can be seen and clicked. */
  .hero{min-height:clamp(600px,78vh,760px);grid-template-columns:repeat(12,minmax(0,1fr));grid-template-rows:minmax(min-content,1fr) auto;gap:16px 24px;padding:40px 40px 20px}
- .stage{position:absolute;inset:0;height:auto;z-index:0;grid-row:auto;grid-column:auto}
  .hlead{grid-row:1;grid-column:1/7;align-self:center;max-width:540px;padding:28px;border-radius:var(--r-lg);background:rgba(9,16,22,.84);-webkit-backdrop-filter:var(--glass-blur);backdrop-filter:var(--glass-blur);border:1px solid rgba(255,255,255,.12);box-shadow:0 1px 0 rgba(255,255,255,.07) inset,0 12px 40px rgba(0,0,0,.45)}
  .stats{grid-row:2;grid-column:1/9;align-self:end;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;padding:0;background:none}
- .gstrip{grid-row:2;grid-column:9/13;align-self:stretch;justify-self:stretch;margin:0;display:grid;grid-template-columns:minmax(0,1fr) auto;grid-template-areas:"lg lg" "hint ctl";align-content:space-between;gap:10px 12px;padding:14px 16px;border-radius:var(--r-md);background:rgba(9,16,22,.84);-webkit-backdrop-filter:var(--glass-blur);backdrop-filter:var(--glass-blur);border:1px solid rgba(255,255,255,.12);box-shadow:0 1px 0 rgba(255,255,255,.07) inset}
- .gstrip .legend{grid-area:lg}
- .gstrip .ghint{display:block;grid-area:hint;align-self:center;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
- .gstrip .gctl{grid-area:ctl}
 }
 .countries{margin-top:12px}
 @media(max-width:767px){.countries{padding:0 var(--pad)}}
@@ -635,7 +580,6 @@ dialog.sheet .in>.btn{position:sticky;bottom:calc(12px + env(safe-area-inset-bot
 .dev{letter-spacing:0;font-weight:600;font-size:12px}
 .pulse::after{animation:none!important;display:none}
 .cat:hover::after,.cat[aria-current=page]::after{box-shadow:none!important}
-.legend i,.legend i.d{box-shadow:none!important}
 .card::before{height:0}
 .card:hover,.rtile:hover{transform:none!important}
 .hero{background:#0a161b!important}
@@ -645,7 +589,6 @@ dialog.sheet .in>.btn{position:sticky;bottom:calc(12px + env(safe-area-inset-bot
 .tagline{margin:0;padding:14px var(--pad) 12px;font:400 16px/1.45 var(--sans);color:var(--soft)}
 .tagline b{font-family:var(--serif);font-weight:600;font-size:17px;color:var(--ink)}
 @media(max-width:767.98px){.hlead{grid-row:1!important}.stage{grid-row:2!important;height:250px!important}.gstrip{grid-row:2!important}.stats{grid-row:3!important;padding-top:4px}}
-#g2d .atm{display:none}
 .duo:has(>section[hidden]){grid-template-columns:minmax(0,1fr)!important}
 
 /* ===== home page, mixed look (2026-12-17): fixed menu, market ticker, big headline, numbered latest list, story tiles ===== */
@@ -738,7 +681,56 @@ body{background:var(--bg)}
 .tgrid .card{background:#0e0e10;border-color:#232325}
 .tgrid .card .cb{background:linear-gradient(to top,rgba(8,8,9,.97) 55%,rgba(8,8,9,0))}
 .tgrid .card .kick{color:#f5c21b!important}
-.lrow::after{color:var(--line-2)}
+.lrow::after{color:var(--line-2)}
+/* ===== top of the homepage: the lead story big, with a map of where it happened as its picture,
+   and the latest stories as a numbered list beside it. No globe. Dark in both themes, like a photo. ===== */
+.hx{--hink:#f3f3f1;--hsoft:#a9adb3;position:relative;color-scheme:dark;color:var(--hink);background:#070708;display:grid;grid-template-columns:minmax(0,1fr);grid-template-areas:"main" "side" "stats";border-bottom:1px solid #1d1d1f}
+.hx-main{grid-area:main;position:relative;display:flex;flex-direction:column;overflow:hidden;isolation:isolate}
+.hx-art{position:relative;aspect-ratio:16/9;background:#0b0b0c;--art-bg:#0b0b0c;--art-land:#2a2b2f;--c:#f5c21b}
+.hx-art svg{filter:drop-shadow(0 0 22px rgba(245,194,27,.28))}
+.hx-art .cap{background:rgba(7,7,8,.8);color:#f3f3f1;border:1px solid #2a2a2d}
+.hx .hlead{grid-row:auto!important;grid-column:auto!important;align-self:auto!important;background:transparent!important;border:0!important;border-radius:0!important;box-shadow:none!important;max-width:none!important;padding:20px 16px 24px!important;-webkit-backdrop-filter:none!important;backdrop-filter:none!important}
+.hx-side{grid-area:side;padding:4px 16px 20px;border-top:1px solid #1d1d1f}
+.hx-side[hidden]{display:none}
+.hx-sh{display:flex;align-items:baseline;justify-content:space-between;gap:12px;padding:16px 0 12px;border-bottom:1px solid #2a2a2d}
+.hx-sh h2{margin:0;font:600 13px/1.2 var(--sans)!important;letter-spacing:.14em!important;text-transform:uppercase;color:#f5c21b}
+.hx-sh .meta{font:500 12px/1.3 var(--sans);color:var(--hsoft)}
+.hx .latest{background:transparent!important;border:0!important;padding:0!important}
+.hx .lrow{border-top-color:#232326!important}
+.hx .lrow:first-child{border-top:0!important}
+.hx .lrow a{color:#f3f3f1!important;font-size:16px!important}
+.hx .lrow::after{color:#3a3b3f!important;font-size:30px!important}
+.hx .latest .more{border-top-color:#232326}
+.hx>.stats{grid-area:stats!important;grid-row:auto!important;grid-column:auto!important;align-self:auto!important;background:transparent!important;padding:0 16px 20px!important;border-top:1px solid #1d1d1f;padding-top:16px!important}
+.hx>.stats[hidden]{display:none}
+@media(min-width:768px){
+ .hx{border:1px solid #1d1d1f;border-radius:var(--r-xl);overflow:hidden}
+ .hx .hlead{padding:28px 32px 32px!important}
+ .hx-side{padding:4px 32px 24px}
+ .hx>.stats{grid-template-columns:repeat(4,minmax(0,1fr))!important;gap:12px!important;padding:20px 32px 28px!important}
+}
+@media(min-width:1024px){
+ .hx{grid-template-columns:minmax(0,8fr) minmax(0,4fr);grid-template-areas:"main side" "stats stats"}
+ .hx.solo{grid-template-areas:"main main" "stats stats"}
+ .hx-main{min-height:clamp(520px,72vh,680px);justify-content:center}
+ .hx-art{position:absolute;inset:0 0 0 28%;aspect-ratio:auto;background:transparent}
+ .hx.solo .hx-art{left:40%}
+ .hx-art::after{content:"";position:absolute;inset:0;z-index:1;pointer-events:none;background:linear-gradient(90deg,#070708 0%,rgba(7,7,8,.88) 20%,rgba(7,7,8,0) 62%),linear-gradient(0deg,#070708 0%,rgba(7,7,8,0) 28%)}
+ .hx-art .cap{left:auto;right:20px;bottom:20px;z-index:2}
+ .hx .hlead{position:relative;z-index:2;max-width:640px!important;padding:44px 40px!important}
+ .hx-side{border-top:0;border-left:1px solid #1d1d1f;padding:12px 28px 24px}
+ .hx>.stats{padding:20px 40px 28px!important}
+}
+/* story tiles below the hero: the layout follows how many there are, so there is never an empty gap */
+.duo.solo{grid-template-columns:minmax(0,1fr)!important}
+@media(min-width:768px){
+ .tgrid[data-n="1"]{grid-template-columns:minmax(0,1fr)!important;grid-auto-rows:minmax(320px,auto)}
+ .tgrid[data-n="2"] .card:first-child,.tgrid[data-n="4"] .card:first-child{grid-row:auto}
+}
+@media(min-width:1024px){
+ .tgrid[data-n="3"]{grid-template-columns:minmax(0,2fr) minmax(0,1fr)!important}
+ .tgrid[data-n="5"]{grid-template-columns:minmax(0,2fr) repeat(2,minmax(0,1fr))!important}
+}
 .ticker{background:var(--surface)}
 .cat[aria-current=page]::after{background:var(--accent)!important}
 /* the map of where today's stories are */
@@ -813,29 +805,20 @@ body{background:var(--bg)}
   <h1 class="vh" id="home-h" tabindex="-1">Ripple: the news, explained for you</h1>
   <div class="wrap hero-wrap">
    <p class="tagline"><b>The world's news in plain English,</b> and what it means for your money. Updated every day.</p>
-   <section class="hero" id="top" aria-label="Globe of the countries in this edition's stories. Use the country list below to browse by country.">
-    <div class="stage" id="stage">
-     <svg class="rings" id="rings" aria-hidden="true"></svg>
-     <svg id="g2d" aria-hidden="true"></svg>
-     <div class="gmsg" id="gmsg" hidden></div>
-     <div class="zhint" id="zhint" aria-hidden="true">Hold Ctrl to zoom</div>
-    </div>
-    <div class="hlead" id="lead">
-     <div class="skel" style="height:14px;width:40%;background:#131e27"></div>
-     <div class="skel" style="height:96px;background:#131e27"></div>
-     <div class="skel" style="height:64px;background:#131e27"></div>
-    </div>
-    <div class="stats" id="stats"></div>
-    <div class="gstrip" id="gstrip">
-     <span class="ghint" id="ghint">Drag to turn · Tap a dot</span>
-     <span class="legend" aria-hidden="true"><span><i></i><span id="lg-c">Countries in this edition's stories</span> (bigger = more stories)</span><span><i class="d"></i>Developing</span><span><i class="l"></i>Lines join countries in the same story</span></span>
-     <div class="gctl">
-      <button class="gbtn" type="button" id="zout" aria-label="Zoom out"><svg aria-hidden="true"><use href="#i-minus"/></svg></button>
-      <button class="gbtn" type="button" id="zin" aria-label="Zoom in"><svg aria-hidden="true"><use href="#i-plus"/></svg></button>
-      <button class="gbtn" type="button" id="gpause" aria-label="Pause globe rotation" aria-pressed="false" hidden><svg aria-hidden="true"><use href="#i-pause"/></svg></button>
+   <section class="hx" id="top" aria-label="Lead story and the latest news">
+    <div class="hx-main">
+     <div class="hx-art art" id="hx-art" aria-hidden="true"></div>
+     <div class="hlead" id="lead">
+      <div class="skel" style="height:14px;width:40%;background:#161618"></div>
+      <div class="skel" style="height:96px;background:#161618"></div>
+      <div class="skel" style="height:64px;background:#161618"></div>
      </div>
     </div>
-    <div class="gtip" id="gtip" aria-hidden="true"></div>
+    <aside class="hx-side" id="latest" aria-labelledby="lt-h">
+     <div class="hx-sh"><h2 id="lt-h" tabindex="-1" data-edit="home.latest" data-edit-label="Title of this part">Latest</h2><span class="meta" id="lt-meta"></span></div>
+     <div class="latest" id="latest-box"></div>
+    </aside>
+    <div class="stats" id="stats"></div>
    </section>
    <details class="countries wrap-in" id="countries">
     <summary><svg aria-hidden="true"><use href="#i-chev"/></svg><span id="ctitle">Countries in this edition's stories</span></summary>
@@ -844,14 +827,10 @@ body{background:var(--bg)}
   </div>
 
   <div class="wrap">
-   <div class="duo sec">
+   <div class="duo solo sec">
     <section id="top-stories" aria-labelledby="ts-h">
      <div class="sh"><h2 id="ts-h" tabindex="-1" data-edit="home.top" data-edit-label="Title of this part">Top stories</h2><span class="meta" id="prog"></span></div>
      <div class="tgrid" id="tgrid"><div class="skel" style="height:360px"></div><div class="skel" style="height:360px"></div></div>
-    </section>
-    <section id="latest" aria-labelledby="lt-h">
-     <div class="sh"><h2 id="lt-h" tabindex="-1" data-edit="home.latest" data-edit-label="Title of this part">Latest</h2><span class="meta" id="lt-meta"></span></div>
-     <div class="latest" id="latest-box"><div class="skel" style="height:420px;margin:10px 0"></div></div>
     </section>
    </div>
 
@@ -1192,6 +1171,7 @@ const forLine = (a) => (a.impacts && a.impacts.length ? ['What it means for you'
 function renderLead() {
   const a = FRONT[0]; if (!a) return;
   const [lbl, line] = forLine(a);
+  const art = $('#hx-art'); art.innerHTML = ''; art.dataset.art = a.id; art.dataset.cap = capFor(a);
   $('#lead').innerHTML = `<div class="krow"><span class="kick" style="--c:${cvar(a.topic)}">${esc(a.topic)}</span><span class="sep" aria-hidden="true">·</span><span class="kick" style="--c:var(--hsoft)">Lead story</span>${a.developing ? DEV : ''}</div>
     <h2><a href="#${esc(a.id)}">${esc(a.headline)}</a></h2>
     <p class="dek">${esc(a.dek)}</p>
@@ -1204,7 +1184,6 @@ function sameLocalDay(iso) { const d = new Date(iso), n = new Date(); return d.g
 const fresh = () => !!(NEWS && NEWS.updatedAt && sameLocalDay(NEWS.updatedAt));
 function renderEditionWords() {
   const t = fresh();
-  $('#lg-c').textContent = t ? "Countries in today's stories" : "Countries in this edition's stories";
   $('#wd-sub').textContent = `Stories that reach the most places ${t ? 'today' : 'in this edition'}`;
   $('#mk-h').textContent = t ? 'Money markets today' : 'Money markets in this edition';
   $('#end').setAttribute('aria-label', t ? "End of today's news" : 'End of this edition');
@@ -1303,10 +1282,12 @@ function compact(a, h = 'h3') {
     <p class="one">${esc(forLine(a)[1] || a.dek)}</p><div class="mr meta">${metaRow(a)}</div></div></article>`;
 }
 function renderTop() {
-  $('#tgrid').innerHTML = FRONT.slice(1, 5).map((a) => card(a)).join('');
+  $('#tgrid').innerHTML = FRONT.slice(1, 6).map((a) => card(a)).join('');
+  $('#tgrid').dataset.n = String(Math.min(5, Math.max(0, FRONT.length - 1)));
   // with only a few stories, don't show empty boxes or the same story three times
   $('#top-stories').hidden = FRONT.length < 2;
-  $('#latest').hidden = FRONT.length < 4;
+  $('#latest').hidden = FRONT.length < 2;
+  $('#top').classList.toggle('solo', FRONT.length < 2);
   $('#stats').hidden = FRONT.length < 3;
   renderProgress();
 }
@@ -1330,9 +1311,9 @@ function latestRow(a) {
 }
 let latestAll = false;
 function renderLatest() {
-  const list = latestAll ? D.latest.filter((a) => !a.offFront) : D.latest.filter((a) => !a.offFront).slice(0, 8);
+  const list = latestAll ? D.latest.filter((a) => !a.offFront) : D.latest.filter((a) => !a.offFront).slice(0, 6);
   $('#lt-meta').textContent = `All ${FRONT.length} in time order`;
-  $('#latest-box').innerHTML = `<ol>${list.map(latestRow).join('')}</ol>${FRONT.length > 8 ? `<div class="more"><button class="btn ghost sm" type="button" id="lt-more" aria-expanded="${latestAll}">${latestAll ? 'Show fewer' : `Show all ${FRONT.length}`}</button></div>` : ''}`;
+  $('#latest-box').innerHTML = `<ol>${list.map(latestRow).join('')}</ol>${FRONT.length > 6 ? `<div class="more"><button class="btn ghost sm" type="button" id="lt-more" aria-expanded="${latestAll}">${latestAll ? 'Show fewer' : `Show all ${FRONT.length}`}</button></div>` : ''}`;
   const b = $('#lt-more'); if (b) b.onclick = () => { latestAll = !latestAll; renderLatest(); $('#lt-more').focus(); };
 }
 function renderHighlights() {
@@ -1793,7 +1774,7 @@ function renderAbout() {
     <section><h2 data-edit="about.t3" data-edit-label="Part 3: title">Same front page for everyone</h2><p data-edit="about.x3" data-edit-label="Part 3: text">Everyone sees the same stories in the same order. Choosing your country only changes the money forecast at the top of the page, never which stories you see.</p></section>
     <section><h2 data-edit="about.t4" data-edit-label="Part 4: title">Staying fair</h2><p data-edit="about.x4" data-edit-label="Part 4: text">We describe what happened, not people's motives. When people disagree about a policy, we show the strongest case on each side, with the same rules for every country and party. We do not invent quotes.</p></section>
     <section><h2 data-edit="about.t5" data-edit-label="Part 5: title">The numbers on the front page</h2><p data-edit="about.x5" data-edit-label="Part 5: text">Every number is counted from the stories themselves: how many stories there are, how many countries they mention and how many are still developing. We do not show "most read" or "trending", because we do not track what people read.</p></section>
-    <section><h2 data-edit="about.t6" data-edit-label="Part 6: title">What the colours mean</h2><p data-edit="about.x6" data-edit-label="Part 6: text">Topic colours (World, Politics, Economy and so on) only label the subject. Orange marks a story that is still developing. On the globe, dots mark countries in this edition's stories, bigger dots mean more stories, and lines join countries that appear in the same story. On a country page, the good, bad or mixed label shows whether that country's main money story is good or bad for household budgets there. It is not a verdict on the country or its government.</p></section>
+    <section><h2 data-edit="about.t6" data-edit-label="Part 6: title">What the colours mean</h2><p data-edit="about.x6" data-edit-label="Part 6: text">Topic colours (World, Politics, Economy and so on) only label the subject. Orange marks a story that is still developing. On the map of where today's stories are, a pin marks each country in the news, and dotted lines join countries that appear in the same story. On a country page, the good, bad or mixed label shows whether that country's main money story is good or bad for household budgets there. It is not a verdict on the country or its government.</p></section>
     <section id="corrections" tabindex="-1"><h2 data-edit="about.t7" data-edit-label="Part 7: title">Corrections</h2><p data-edit="about.x7" data-edit-label="Part 7: text">When we get something wrong, we fix it and add a dated note at the top of the story. To tell us about a mistake, use the "Tell us" link at the bottom of any story. No corrections yet.</p></section>
   </div>`;
   applyTexts($('#v-about'));
@@ -1900,241 +1881,10 @@ document.addEventListener('keydown', (e) => {
   e.preventDefault(); if (location.hash === '#search') { const q = $('#q'); if (q) q.focus(); } else location.hash = 'search';
 });
 
-/* ================= globe: shared layout, tooltip, 2D fallback, WebGL loader ================= */
-const stage = $('#stage'), hero = $('#top'), gtip = $('#gtip');
-let G3 = null, g3Tried = false, heroNear = false, homeOn = false, markers = [], arcsLL = [], hotFeatures = [];
-let rot = [-15, -20], zoomK = 1, g2 = null;
-const pausedSaved = () => store.get('ripple-globe-paused') === '1';
-function layoutGlobe() {
-  const w = stage.clientWidth || 1, h = stage.clientHeight || 1;
-  if (innerWidth >= 1280) {
-    // the globe sits right of the lead panel and above the bottom strip (stat chips + key): nothing covers it
-    const lead = $('#lead').getBoundingClientRect(), st = stage.getBoundingClientRect();
-    const leadRight = lead.width ? lead.right - st.left : 0;
-    const sb = $('#stats').getBoundingClientRect(), gb = $('#gstrip').getBoundingClientRect();
-    const stripTop = Math.min(sb.height ? sb.top : Infinity, gb.height ? gb.top : Infinity);
-    const bottom = Number.isFinite(stripTop) ? stripTop - st.top - 14 : h - 24;
-    const top = 22, right = w - 40;
-    const r = Math.max(160, Math.min(0.62 * h, (w - leadRight - 24) / 1.55));
-    return { w, h, cx: w - 0.78 * r, cy: Math.max(top + r * 0.5, (top + bottom) / 2 + 0.06 * h), r };
-  }
-  if (innerWidth >= 768) {
-    const sh = $('#stats').getBoundingClientRect().height || 96;
-    const r = Math.min(200, (h - sh - 40) / 2);
-    return { w, h, cx: w / 2, cy: r + 18, r };
-  }
-  return { w, h, cx: w / 2, cy: h / 2, r: Math.min(130, (h - 40) / 2) };
-}
-function drawRings() {
-  const L = layoutGlobe();
-  $('#rings').innerHTML = ''; // no decorative rings (calm design)
-}
-function computeGlobeData() {
-  if (!world || !D) return;
-  markers = [...D.countryCount.entries()].map(([iso, count]) => {
-    const f = worldById.get(iso); if (!f) return null;
-    const [lon, lat] = d3.geoCentroid(mainland(f));
-    return { iso, lon, lat, count, dev: !!D.countryDev.get(iso) };
-  }).filter(Boolean);
-  const mk = new Map(markers.map((m) => [m.iso, m]));
-  arcsLL = D.pairs.map(([a, b]) => [mk.get(a), mk.get(b)]).filter(([a, b]) => a && b);
-  hotFeatures = [...D.countryCount.keys()].map((iso) => worldById.get(iso)).filter(Boolean);
-  const lead = FRONT[0], first = lead && (lead.countries || [])[0];
-  const startIso = first && mk.has(first) ? first : me && worldById.has(me.iso_n3) ? me.iso_n3 : null;
-  const sf = startIso && worldById.get(startIso);
-  const lon0 = sf ? d3.geoCentroid(mainland(sf))[0] : 15;
-  rot = [-lon0, -20];
-  return lon0;
-}
-/* tooltip */
-let tipHideT = 0, tipPinned = false, tipIso = null, tipShowT = 0;
-function tipHTML(iso) {
-  const list = ARTS.filter((a) => (a.countries || []).includes(iso)), name = countryName(iso);
-  return `<div class="tt"><span>${esc(name)}</span><span class="cnt">${plural(list.length, 'story', 'stories')}</span></div>
-    <ul>${list.slice(0, 3).map((a) => `<li><a href="#${esc(a.id)}" tabindex="-1">${esc(a.headline)}</a>${a.developing ? DEV : ''}</li>`).join('')}</ul>
-    <a class="all" href="#country-${esc(iso)}" tabindex="-1">All stories about ${esc(name)} ›</a>
-    <button class="close" type="button" tabindex="-1" aria-label="Close">${use('i-x')}</button>`;
-}
-function placeTip(x, y, above) {
-  const hb = hero.getBoundingClientRect(), tw = gtip.offsetWidth, th = gtip.offsetHeight;
-  let left = x - hb.left + 16, top = y - hb.top + 16;
-  if (above) { left = x - hb.left - tw / 2; top = y - hb.top - th - 18; }
-  if (left + tw > hb.width - 12) left = x - hb.left - tw - 16;
-  if (top + th > hb.height - 12) top = y - hb.top - th - 16;
-  gtip.style.transform = `translate(${Math.max(12, Math.min(left, hb.width - tw - 12))}px,${Math.max(12, top)}px)`;
-}
-function showTip(iso, x, y, pinned) {
-  clearTimeout(tipHideT); clearTimeout(tipShowT);
-  if (!iso) { if (!tipPinned) tipHideT = setTimeout(hideTip, 250); return; }
-  if (tipPinned && !pinned) return;
-  const go = () => {
-    if (tipIso !== iso || pinned !== tipPinned) { gtip.innerHTML = tipHTML(iso); tipIso = iso; }
-    tipPinned = !!pinned; gtip.classList.toggle('pinned', tipPinned);
-    placeTip(x, y, pinned); gtip.classList.add('on');
-  };
-  if (gtip.classList.contains('on') || pinned) go(); else tipShowT = setTimeout(go, 80);
-}
-function hideTip() { clearTimeout(tipShowT); gtip.classList.remove('on', 'pinned'); tipPinned = false; tipIso = null; if (G3) G3.highlight(null); }
-gtip.addEventListener('pointerenter', () => clearTimeout(tipHideT));
-gtip.addEventListener('pointerleave', () => { if (!tipPinned) tipHideT = setTimeout(hideTip, 250); });
-gtip.addEventListener('click', (e) => { if (e.target.closest('.close')) { hideTip(); return; } if (e.target.closest('a')) hideTip(); });
-document.addEventListener('pointerdown', (e) => { if (tipPinned && !gtip.contains(e.target) && !stage.contains(e.target)) hideTip(); });
-function openIso(iso) {
-  const list = ARTS.filter((a) => (a.countries || []).includes(iso));
-  hideTip();
-  location.hash = list.length === 1 ? list[0].id : `country-${iso}`;
-}
-let zhT = 0;
-function wheelHint() { const z = $('#zhint'); z.classList.add('on'); clearTimeout(zhT); zhT = setTimeout(() => z.classList.remove('on'), 1500); }
-
-/* 2D globe (poster, reduced motion, no WebGL) */
-function build2D() {
-  const svg = $('#g2d');
-  svg.innerHTML = `<defs>
-    <radialGradient id="g2-sph" cx="45%" cy="40%" r="65%"><stop offset="0" stop-color="#0c2a30"/><stop offset="1" stop-color="#06141a"/></radialGradient>
-    <radialGradient id="g2-atm"><stop offset="0.86" stop-color="rgba(245,194,27,.35)"/><stop offset="0.93" stop-color="rgba(245,194,27,.12)"/><stop offset="1" stop-color="rgba(245,194,27,0)"/></radialGradient>
-    <radialGradient id="g2-rim" cx="50%" cy="50%" r="50%"><stop offset=".72" stop-color="rgba(245,194,27,0)"/><stop offset="1" stop-color="rgba(245,194,27,.35)"/></radialGradient>
-    <pattern id="g2-dot" width="4.2" height="4.2" patternUnits="userSpaceOnUse"><circle cx="2.1" cy="2.1" r=".95" fill="#c9ccd0" fill-opacity=".62"/></pattern>
-    <pattern id="g2-hot" width="4.2" height="4.2" patternUnits="userSpaceOnUse"><circle cx="2.1" cy="2.1" r="1.15" fill="#f5c21b"/></pattern>
-    <filter id="g2-glow" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="2.2"/></filter>
-  </defs>
-  <circle class="atm" fill="url(#g2-atm)"/><path class="sph" fill="url(#g2-sph)"/><path class="grat" fill="none" stroke="rgba(245,194,27,.12)" stroke-width=".6"/>
-  <path class="landf" fill="rgba(95,211,201,.05)"/><path class="land" fill="url(#g2-dot)"/><g class="hots"></g><path class="rim" fill="url(#g2-rim)" pointer-events="none"/>
-  <path class="arcs" fill="none" stroke="rgba(245,194,27,.45)" stroke-width="1"/><g class="mks"></g>`;
-  const hots = svg.querySelector('.hots');
-  hots.innerHTML = hotFeatures.map((f) => `<path class="hot" data-iso="${esc(f.id)}" fill="url(#g2-hot)" stroke="rgba(143,245,236,.35)" stroke-width=".5"/>`).join('');
-  svg.querySelector('.mks').innerHTML = markers.map((m) => `<g data-iso="${esc(m.iso)}"><circle class="halo" r="${(3 + Math.min(m.count, 5)) * 2}" fill="${m.dev ? '#ff9a52' : '#f5c21b'}" fill-opacity=".22" filter="url(#g2-glow)"/><circle r="${3 + Math.min(m.count, 5) + 4}" fill="none" stroke="${m.dev ? '#ff9a52' : '#f5c21b'}" stroke-opacity=".5"/><circle r="${3 + Math.min(m.count, 5)}" fill="#f5c21b"/></g>`).join('');
-  g2 = { svg, grat: d3.geoGraticule10(), arcs: { type: 'MultiLineString', coordinates: arcsLL.map(([a, b]) => [[a.lon, a.lat], [b.lon, b.lat]]) } };
-  draw2D();
-  // interaction: drag to turn, hover and click like the WebGL globe
-  let drag = null, raf2 = 0;
-  svg.addEventListener('pointerdown', (e) => { drag = { x: e.clientX, y: e.clientY, r: [...rot], moved: 0 }; try { svg.setPointerCapture(e.pointerId); } catch {} });
-  svg.addEventListener('pointermove', (e) => {
-    if (drag) {
-      const L = layoutGlobe(), k = 57 / (L.r * zoomK);
-      drag.moved = Math.max(drag.moved, Math.hypot(e.clientX - drag.x, e.clientY - drag.y));
-      rot = [drag.r[0] + (e.clientX - drag.x) * k, Math.max(-60, Math.min(60, drag.r[1] - (e.clientY - drag.y) * k))];
-      if (!raf2) raf2 = requestAnimationFrame(() => { raf2 = 0; draw2D(); });
-      if (drag.moved > 6) showTip(null);
-      return;
-    }
-    if (e.pointerType !== 'mouse') return;
-    const iso = pick2D(e);
-    svg.style.cursor = iso ? 'pointer' : 'grab';
-    showTip(iso, e.clientX, e.clientY, false);
-  });
-  const up = (e) => {
-    if (!drag) return; const moved = drag.moved; drag = null;
-    if (moved < 6 && e.type === 'pointerup') { const iso = pick2D(e); if (e.pointerType === 'mouse') { if (iso) openIso(iso); } else if (iso) showTip(iso, e.clientX, e.clientY, true); else hideTip(); }
-  };
-  svg.addEventListener('pointerup', up); svg.addEventListener('pointercancel', () => { drag = null; });
-  svg.addEventListener('pointerleave', (e) => { if (e.pointerType === 'mouse' && !drag) showTip(null); });
-  svg.addEventListener('wheel', (e) => { if (e.ctrlKey || e.metaKey) { e.preventDefault(); zoom2D(e.deltaY < 0 ? 1 : -1); } else wheelHint(); }, { passive: false });
-}
-let proj2 = null;
-function draw2D() {
-  if (!g2) return;
-  const L = layoutGlobe(), r = L.r * zoomK, svg = g2.svg;
-  proj2 = d3.geoOrthographic().rotate(rot).translate([L.cx, L.cy]).scale(r).clipAngle(90).precision(0.6);
-  const path = d3.geoPath(proj2);
-  svg.setAttribute('viewBox', `0 0 ${L.w} ${L.h}`);
-  const atm = svg.querySelector('.atm'); atm.setAttribute('cx', L.cx); atm.setAttribute('cy', L.cy); atm.setAttribute('r', Math.max(0, r * 1.12));
-  const sph = path({ type: 'Sphere' });
-  svg.querySelector('.sph').setAttribute('d', sph); svg.querySelector('.rim').setAttribute('d', sph);
-  svg.querySelector('.grat').setAttribute('d', path(g2.grat) || '');
-  const ld = path(landFeature) || ''; svg.querySelector('.land').setAttribute('d', ld); svg.querySelector('.landf').setAttribute('d', ld);
-  $$('.hot', svg).forEach((p) => p.setAttribute('d', path(worldById.get(p.dataset.iso)) || ''));
-  svg.querySelector('.arcs').setAttribute('d', path(g2.arcs) || '');
-  const c = [-rot[0], -rot[1]], mkScale = Math.max(0.55, Math.min(1, r / 250));
-  $$('.mks g', svg).forEach((g) => {
-    const m = markers.find((x) => x.iso === g.dataset.iso);
-    const vis = d3.geoDistance([m.lon, m.lat], c) < Math.PI / 2 - 0.08;
-    g.style.display = vis ? '' : 'none';
-    if (vis) { const [x, y] = proj2([m.lon, m.lat]); g.setAttribute('transform', `translate(${x.toFixed(1)},${y.toFixed(1)}) scale(${mkScale.toFixed(2)})`); }
-  });
-}
-function pick2D(e) {
-  if (!proj2) return null;
-  const rc = g2.svg.getBoundingClientRect(), x = e.clientX - rc.left, y = e.clientY - rc.top, c = [-rot[0], -rot[1]];
-  let best = null, bd = e.pointerType === 'mouse' ? 24 : 32;
-  for (const m of markers) {
-    if (d3.geoDistance([m.lon, m.lat], c) >= Math.PI / 2 - 0.08) continue;
-    const [mx, my] = proj2([m.lon, m.lat]), d = Math.hypot(mx - x, my - y);
-    if (d < bd) { bd = d; best = m.iso; }
-  }
-  if (best) return best;
-  const t = e.target.closest && e.target.closest('.hot');
-  if (t) return t.dataset.iso;
-  const ll = proj2.invert([x, y]);
-  if (ll && d3.geoDistance(ll, c) < Math.PI / 2) { const f = hotFeatures.find((h) => d3.geoContains(h, ll)); if (f) return f.id; }
-  return null;
-}
-function zoom2D(dir) { zoomK = Math.max(0.75, Math.min(1.45, zoomK * (dir > 0 ? 1.15 : 1 / 1.15))); draw2D(); }
-$('#zin').onclick = () => (G3 ? G3.zoom(1) : zoom2D(1));
-$('#zout').onclick = () => (G3 ? G3.zoom(-1) : zoom2D(-1));
-function setPauseUI(p) {
-  const b = $('#gpause'); b.setAttribute('aria-pressed', String(p));
-  b.setAttribute('aria-label', p ? 'Play globe rotation' : 'Pause globe rotation');
-  b.innerHTML = `<svg aria-hidden="true"><use href="#${p ? 'i-play' : 'i-pause'}"/></svg>`;
-}
-$('#gpause').onclick = () => { const p = $('#gpause').getAttribute('aria-pressed') !== 'true'; store.set('ripple-globe-paused', p ? '1' : '0'); setPauseUI(p); if (G3) G3.setPaused(p); };
-/* WebGL that runs on the CPU (SwiftShader, llvmpipe) is too slow for the globe: keep the 2D version there. ?globe=3d skips this check for testing. */
-function webglOK() {
-  try {
-    const c = document.createElement('canvas'), gl = c.getContext('webgl2') || c.getContext('webgl'); if (!gl) return false;
-    if (/[?&]globe=3d\b/.test(location.search)) return true;
-    const ext = gl.getExtension('WEBGL_debug_renderer_info'), name = ext ? String(gl.getParameter(ext.UNMASKED_RENDERER_WEBGL)) : '';
-    const lose = gl.getExtension('WEBGL_lose_context'); if (lose) lose.loseContext();
-    return !/swiftshader|llvmpipe|softpipe|software|basic render/i.test(name);
-  } catch { return false; }
-}
-function canUse3D() {
-  return !reduced() && !mq('(forced-colors: active)') && !(navigator.connection && navigator.connection.saveData) && (sstore.get('ripple-globe-lite') !== '1' || /[?&]globe=3d\b/.test(location.search)) && webglOK();
-}
-function maybeLoad3D() {
-  if (g3Tried || !heroNear || !homeOn || !world || !markers.length || !canUse3D()) return;
-  g3Tried = true;
-  idle(() => {
-    const canvas = document.createElement('canvas'); canvas.id = 'g3d'; canvas.setAttribute('aria-hidden', 'true');
-    stage.insertBefore(canvas, $('#gmsg'));
-    import('./globe.js').then((m) => m.createGlobe({
-      canvas, d3, land: landFeature, hot: hotFeatures, markers, arcs: arcsLL, lon0: -rot[0], layout: layoutGlobe, paused: pausedSaved(),
-      onHover: (iso, x, y) => showTip(iso, x, y, false),
-      onTap: (iso, x, y) => (iso ? showTip(iso, x, y, true) : hideTip()),
-      onClick: openIso, onWheelHint: wheelHint, onDragStart: () => { if (!tipPinned) showTip(null); },
-      onReady: () => { hero.dataset.globe = '3d'; const s = $('#g2d'); s.style.transition = 'opacity .4s'; s.style.opacity = '0'; setTimeout(() => { s.style.display = 'none'; }, 450); $('#gpause').hidden = false; setPauseUI(pausedSaved()); },
-      onTooSlow: () => back2D('slow'), onFail: (e) => back2D(e),
-    })).then((api) => { G3 = api; G3.setActive(homeOn); }).catch((e) => back2D(e));
-  });
-}
-function back2D(why) {
-  const reason = why ? String(why && why.message ? why.message : why) : 'unknown';
-  hero.dataset.globeFallback = reason;
-  console.info('Globe: switched to the 2D version (' + reason + ')');
-  if (why === 'slow') sstore.set('ripple-globe-lite', '1');
-  if (G3) { try { G3.destroy(); } catch {} G3 = null; }
-  const c = $('#g3d'); if (c) c.remove();
-  const s = $('#g2d'); s.style.display = ''; s.style.opacity = '1';
-  $('#gpause').hidden = true; delete hero.dataset.globe;
-}
-function homeActive(on) { homeOn = on; BG.calm(!on); if (G3) G3.setActive(on); if (!on) hideTip(); else maybeLoad3D(); }
-new IntersectionObserver((en) => { heroNear = en[0].isIntersecting; maybeLoad3D(); }, { rootMargin: '200px' }).observe(hero);
-let rsT = 0;
-new ResizeObserver(() => { clearTimeout(rsT); rsT = setTimeout(() => { drawRings(); draw2D(); }, 100); }).observe(stage);
-drawRings();
+/* ================= home page: no globe any more; the soft background calms down off the homepage ================= */
+function homeActive(on) { BG.calm(!on); }
 if (mq('(hover: none)')) $('#countries').open = true;
-if (mq('(min-width:1024px) and (pointer:fine)')) $('#ghint').textContent = 'Drag to turn · Ctrl+scroll to zoom';
-function globeFailed() {
-  mapFailed = true;
-  const m = $('#gmsg'); m.hidden = false; m.textContent = "The globe couldn't load. Browse countries below.";
-  $('#countries').open = true; drawRings(); fillArt();
-}
-let globeBuilt = false;
-function startGlobe() {
-  if (!world || !D || globeBuilt || currentRoute.v === 'boot') return;
-  globeBuilt = true;
-  computeGlobeData(); drawRings(); build2D(); maybeLoad3D();
-}
+function mapUnavailable() { mapFailed = true; $('#countries').open = true; fillArt(); }
 
 /* ================= pay check + glossary ================= */
 /* "2500", "2,500", "2.500,50" and "2,5" all read the way the person meant */
@@ -2192,7 +1942,7 @@ function renderAll() {
 function loadNews() {
   return get('data/news.json').then((n) => {
     NEWS = n; ARTS = calmDev(n.articles || []); FRONT = ARTS.filter((a) => !a.offFront); GLOSS = n.glossary || [];
-    renderAll(); countriesDone.then(() => { route(); startGlobe(); });
+    renderAll(); countriesDone.then(() => { route(); });
   }).catch((e) => { console.error(e); document.documentElement.classList.remove('loading', 'has-dev'); $('#v-home').hidden = false; $$('.vskel').forEach((x) => x.remove()); fail($('#lead'), "Couldn't load the stories.", loadNews); fail($('#tgrid'), "Couldn't load the stories.", loadNews); });
 }
 function loadCountries() {
@@ -2227,13 +1977,13 @@ function renderWhere() {
   $('#wh-meta').textContent = `${ids.length} ${ids.length === 1 ? 'country' : 'countries'} · tap one to see its stories`;
 }
 function loadMap() {
-  if (!hasMap()) return globeFailed();
+  if (!hasMap()) return mapUnavailable();
   return (worldReq || fetchWorld()).then((topo) => {
     world = topojson.feature(topo, topo.objects.countries).features.filter((f) => f.id !== '010');
     worldById = new Map(world.map((f) => [f.id, f]));
     landFeature = topojson.feature(topo, topo.objects.land);
-    fillArt(); startGlobe(); renderWhere();
-  }).catch((e) => { console.error(e); worldReq = null; globeFailed(); });
+    fillArt(); renderWhere();
+  }).catch((e) => { console.error(e); worldReq = null; mapUnavailable(); });
 }
 /* a deep link (story, search, country) shows a skeleton, not the homepage, until the data arrives */
 { const h = location.hash.replace(/^#/, ''); if (h && h !== 'top' && !HOME_SECTIONS.includes(h)) { $('#v-home').hidden = true; $('#main').insertAdjacentHTML('afterbegin', '<div class="vskel" aria-hidden="true"><div class="skel" style="height:16px;width:30%"></div><div class="skel" style="height:96px"></div><div class="skel" style="height:56px"></div><div class="skel" style="height:280px"></div></div>'); } }
