@@ -713,11 +713,11 @@ body{background:var(--bg)}
  .hx{grid-template-columns:minmax(0,8fr) minmax(0,4fr);grid-template-areas:"main side" "stats stats"}
  .hx.solo{grid-template-areas:"main main" "stats stats"}
  .hx-main{min-height:clamp(520px,72vh,680px);justify-content:center}
- .hx-art{position:absolute;inset:0 0 0 28%;aspect-ratio:auto;background:transparent}
- .hx.solo .hx-art{left:40%}
- .hx-art::after{content:"";position:absolute;inset:0;z-index:1;pointer-events:none;background:linear-gradient(90deg,#070708 0%,rgba(7,7,8,.88) 20%,rgba(7,7,8,0) 62%),linear-gradient(0deg,#070708 0%,rgba(7,7,8,0) 28%)}
+ .hx-art{position:absolute;inset:0 0 0 42%;aspect-ratio:auto;background:transparent;opacity:.75}
+ .hx.solo .hx-art{left:50%}
+ .hx-art::after{content:"";position:absolute;inset:0;z-index:1;pointer-events:none;background:linear-gradient(90deg,#070708 0%,rgba(7,7,8,.92) 22%,rgba(7,7,8,.35) 50%,rgba(7,7,8,0) 75%),linear-gradient(0deg,#070708 0%,rgba(7,7,8,0) 30%),linear-gradient(180deg,#070708 0%,rgba(7,7,8,0) 18%)}
  .hx-art .cap{left:auto;right:20px;bottom:20px;z-index:2}
- .hx .hlead{position:relative;z-index:2;max-width:640px!important;padding:44px 40px!important}
+ .hx .hlead{position:relative;z-index:2;max-width:600px!important;padding:44px 40px!important}
  .hx-side{border-top:0;border-left:1px solid #1d1d1f;padding:12px 28px 24px}
  .hx>.stats{padding:20px 40px 28px!important}
 }
@@ -1171,7 +1171,7 @@ const forLine = (a) => (a.impacts && a.impacts.length ? ['What it means for you'
 function renderLead() {
   const a = FRONT[0]; if (!a) return;
   const [lbl, line] = forLine(a);
-  const art = $('#hx-art'); art.innerHTML = ''; art.dataset.art = a.id; art.dataset.cap = capFor(a);
+  const art = $('#hx-art'); art.innerHTML = ''; art.dataset.art = a.id; art.dataset.kind = 'hero'; delete art.dataset.cap;
   $('#lead').innerHTML = `<div class="krow"><span class="kick" style="--c:${cvar(a.topic)}">${esc(a.topic)}</span><span class="sep" aria-hidden="true">·</span><span class="kick" style="--c:var(--hsoft)">Lead story</span>${a.developing ? DEV : ''}</div>
     <h2><a href="#${esc(a.id)}">${esc(a.headline)}</a></h2>
     <p class="dek">${esc(a.dek)}</p>
@@ -1223,11 +1223,11 @@ function ringsArt(w, h) {
   const cx = w / 2, cy = h / 2, m = Math.max(w, h);
   return `<svg viewBox="0 0 ${w} ${h}" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><g fill="none" stroke="var(--c)" stroke-opacity=".18">${[0.08, 0.16, 0.26, 0.38, 0.52, 0.68].map((k, i) => `<circle cx="${cx}" cy="${cy}" r="${m * k}" stroke-width="${i === 0 ? 2 : 1}"/>`).join('')}</g><circle cx="${cx}" cy="${cy}" r="${m * 0.03}" fill="var(--c)" fill-opacity=".55"/></svg>`;
 }
-function mapArt(a, w, h) {
+function mapArt(a, w, h, padK = 0.16) {
   const ids = new Set(a.countries || []);
   if (!ids.size || !world) return ringsArt(w, h);
   const sel = world.filter((f) => ids.has(f.id)); if (!sel.length) return ringsArt(w, h);
-  const pad = Math.min(w, h) * 0.16;
+  const pad = Math.min(w, h) * padK;
   const proj = d3.geoMercator().fitExtent([[pad, pad], [w - pad, h - pad * 1.3]], { type: 'FeatureCollection', features: sel.map(mainland) }).clipExtent([[-4, -4], [w + 4, h + 4]]);
   const path = d3.geoPath(proj).digits(1); // clipped to the card and rounded: small, fast SVG
   const base = world.map((f) => path(f) || '').join('');
@@ -1253,8 +1253,8 @@ function artStep() {
     const needsMap = (a.countries || []).length > 0;
     if (needsMap && !world && !mapFailed) continue; // drawn again once the map arrives
     const r = el.getBoundingClientRect(), h = r.width ? Math.round((640 * r.height) / r.width / 10) * 10 : 360;
-    const key = `${a.id}|${h}|${needsMap && world ? 1 : 0}`;
-    if (!artCache.has(key)) artCache.set(key, needsMap && world ? mapArt(a, 640, h) : ringsArt(640, h));
+    const hero = el.dataset.kind === 'hero', key = `${a.id}|${h}|${needsMap && world ? 1 : 0}|${hero ? 'h' : ''}`;
+    if (!artCache.has(key)) artCache.set(key, needsMap && world ? mapArt(a, 640, h, hero ? 0.3 : 0.16) : ringsArt(640, h));
     el.classList.remove('skel');
     el.innerHTML = artCache.get(key) + `<span class="cap">${esc(el.dataset.cap || capFor(a))}</span>`;
     delete el.dataset.art;
@@ -1311,9 +1311,9 @@ function latestRow(a) {
 }
 let latestAll = false;
 function renderLatest() {
-  const list = latestAll ? D.latest.filter((a) => !a.offFront) : D.latest.filter((a) => !a.offFront).slice(0, 6);
-  $('#lt-meta').textContent = `All ${FRONT.length} in time order`;
-  $('#latest-box').innerHTML = `<ol>${list.map(latestRow).join('')}</ol>${FRONT.length > 6 ? `<div class="more"><button class="btn ghost sm" type="button" id="lt-more" aria-expanded="${latestAll}">${latestAll ? 'Show fewer' : `Show all ${FRONT.length}`}</button></div>` : ''}`;
+  const others = D.latest.filter((a) => !a.offFront && a !== FRONT[0]), list = latestAll ? others : others.slice(0, 6);
+  $('#lt-meta').textContent = 'Newest first';
+  $('#latest-box').innerHTML = `<ol>${list.map(latestRow).join('')}</ol>${others.length > 6 ? `<div class="more"><button class="btn ghost sm" type="button" id="lt-more" aria-expanded="${latestAll}">${latestAll ? 'Show fewer' : `Show all ${others.length}`}</button></div>` : ''}`;
   const b = $('#lt-more'); if (b) b.onclick = () => { latestAll = !latestAll; renderLatest(); $('#lt-more').focus(); };
 }
 function renderHighlights() {
