@@ -1621,6 +1621,11 @@ function renderAbout() {
   applyTexts($('#v-about'));
 }
 function render404() {
+  // an older story is no longer on the front page, but its own page is kept: send the reader there
+  const id = location.hash.replace(/^#/, '');
+  if (/^[a-z0-9][a-z0-9-]{2,120}$/.test(id) && !RESERVED.has(id)) {
+    fetch(`a/${id}.html`, { method: 'HEAD' }).then((r) => { if (r.ok && location.hash === '#' + id) location.replace(`a/${id}.html`); }).catch(() => {});
+  }
   $('#v-404').innerHTML = `<div class="nf"><span class="kick">Not found</span><h1 tabindex="-1" id="view-h" style="font:700 var(--t-h1)/1.12 var(--sans)">We couldn't find that page</h1><p class="meta" style="font-size:16px">The story may have moved, or the link may be wrong.</p><div style="display:flex;gap:10px;flex-wrap:wrap"><a class="btn" href="#top">Go to the homepage</a><a class="btn ghost" href="#search">Search stories</a></div></div>`;
 }
 
