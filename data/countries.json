@@ -159,11 +159,11 @@
     "stats_meta": {
       "inflation": {
         "value": 3.8,
-        "period": "2025",
+        "period": "2026-10",
         "asOf": "2026-12-17",
-        "source": "IMF World Economic Outlook",
-        "url": "https://www.imf.org/external/datamapper/PCPIPCH@WEO",
-        "attribution": "Source: International Monetary Fund, World Economic Outlook",
+        "source": "International Monetary Fund",
+        "url": "https://data.imf.org/en/datasets/IMF.STA:CPI",
+        "attribution": "Source: International Monetary Fund, Consumer Price Index",
         "sample": false,
         "stale": false
       },
@@ -218,7 +218,7 @@
     "stats": {
       "inflation": 20,
       "policyRate": 2.5,
-      "unemployment": 1.5,
+      "unemployment": 1.7,
       "fxYoY": -15
     },
     "nameIn": "Cuba",
@@ -245,13 +245,13 @@
         "stale": false
       },
       "unemployment": {
-        "value": 1.5,
-        "period": null,
-        "asOf": null,
-        "source": null,
-        "url": null,
-        "attribution": null,
-        "sample": true,
+        "value": 1.7,
+        "period": "2025",
+        "asOf": "2026-12-17",
+        "source": "World Bank",
+        "url": "https://data.worldbank.org/indicator/SL.UEM.TOTL.ZS",
+        "attribution": "Source: World Bank, World Development Indicators (CC BY 4.0)",
+        "sample": false,
         "stale": false
       },
       "fxYoY": {
@@ -265,7 +265,7 @@
         "stale": false
       }
     },
-    "statsAsOf": null,
+    "statsAsOf": "2026-12-17",
     "statsSample": true
   },
   {
@@ -283,57 +283,57 @@
       "Your loan rates are likely to stay about the same, as the central bank held its rate at 3.75%."
     ],
     "stats": {
-      "inflation": 1.6,
-      "policyRate": 3.75,
-      "unemployment": 2.5,
-      "fxYoY": 0.3
+      "inflation": 4.7,
+      "policyRate": 3.5,
+      "unemployment": 2.6,
+      "fxYoY": 0.2
     },
     "nameIn": "Guatemala",
     "moodReason": "Record money sent home from abroad supports family spending, even with a small new US transfer fee.",
     "stats_meta": {
       "inflation": {
-        "value": 1.6,
-        "period": "2025",
+        "value": 4.7,
+        "period": "2026-09",
         "asOf": "2026-12-17",
-        "source": "IMF World Economic Outlook",
-        "url": "https://www.imf.org/external/datamapper/PCPIPCH@WEO",
-        "attribution": "Source: International Monetary Fund, World Economic Outlook",
+        "source": "International Monetary Fund",
+        "url": "https://data.imf.org/en/datasets/IMF.STA:CPI",
+        "attribution": "Source: International Monetary Fund, Consumer Price Index",
         "sample": false,
         "stale": false
       },
       "policyRate": {
-        "value": 3.75,
-        "period": null,
-        "asOf": null,
-        "source": null,
-        "url": null,
-        "attribution": null,
-        "sample": true,
+        "value": 3.5,
+        "period": "2026-10",
+        "asOf": "2026-12-17",
+        "source": "International Monetary Fund",
+        "url": "https://data.imf.org/en/datasets/IMF.STA:MFS_IR",
+        "attribution": "Source: International Monetary Fund, Monetary and Financial Statistics",
+        "sample": false,
         "stale": false
       },
       "unemployment": {
-        "value": 2.5,
-        "period": null,
-        "asOf": null,
-        "source": null,
-        "url": null,
-        "attribution": null,
-        "sample": true,
+        "value": 2.6,
+        "period": "2025",
+        "asOf": "2026-12-17",
+        "source": "World Bank",
+        "url": "https://data.worldbank.org/indicator/SL.UEM.TOTL.ZS",
+        "attribution": "Source: World Bank, World Development Indicators (CC BY 4.0)",
+        "sample": false,
         "stale": false
       },
       "fxYoY": {
-        "value": 0.3,
-        "period": null,
-        "asOf": null,
-        "source": null,
-        "url": null,
-        "attribution": null,
-        "sample": true,
+        "value": 0.2,
+        "period": "2026-10",
+        "asOf": "2026-12-17",
+        "source": "Bank for International Settlements",
+        "url": "https://data.bis.org/topics/XRU",
+        "attribution": "Source: BIS, US dollar exchange rates",
+        "sample": false,
         "stale": false
       }
     },
     "statsAsOf": "2026-12-17",
-    "statsSample": true
+    "statsSample": false
   },
   {
     "iso_n3": "214",
@@ -350,21 +350,21 @@
       "If you work in hotels or restaurants, demand for staff remains strong this season."
     ],
     "stats": {
-      "inflation": 3.9,
+      "inflation": 4.9,
       "policyRate": 5.25,
       "unemployment": 5.3,
-      "fxYoY": -3.5
+      "fxYoY": 3.1
     },
     "nameIn": "the Dominican Republic",
     "moodReason": "Minimum pay is rising and tourism jobs are growing, but some small employers may find higher wages hard.",
     "stats_meta": {
       "inflation": {
-        "value": 3.9,
-        "period": "2025",
+        "value": 4.9,
+        "period": "2026-11",
         "asOf": "2026-12-17",
-        "source": "IMF World Economic Outlook",
-        "url": "https://www.imf.org/external/datamapper/PCPIPCH@WEO",
-        "attribution": "Source: International Monetary Fund, World Economic Outlook",
+        "source": "International Monetary Fund",
+        "url": "https://data.imf.org/en/datasets/IMF.STA:CPI",
+        "attribution": "Source: International Monetary Fund, Consumer Price Index",
         "sample": false,
         "stale": false
       },
@@ -389,13 +389,13 @@
         "stale": false
       },
       "fxYoY": {
-        "value": -3.5,
-        "period": null,
-        "asOf": null,
-        "source": null,
-        "url": null,
-        "attribution": null,
-        "sample": true,
+        "value": 3.1,
+        "period": "2026-07",
+        "asOf": "2026-12-17",
+        "source": "Bank for International Settlements",
+        "url": "https://data.bis.org/topics/XRU",
+        "attribution": "Source: BIS, US dollar exchange rates",
+        "sample": false,
         "stale": false
       }
     },
@@ -484,17 +484,17 @@
       "Your savings held in pesos still lose value each month, though more slowly than in previous years."
     ],
     "stats": {
-      "inflation": 33.1,
+      "inflation": 31.9,
       "policyRate": 28,
       "unemployment": 7.4,
-      "fxYoY": -17.5
+      "fxYoY": -8.9
     },
     "nameIn": "Argentina",
     "moodReason": "Wages are rising slightly faster than prices, but monthly inflation is still high and gains remain small.",
     "stats_meta": {
       "inflation": {
-        "value": 33.1,
-        "period": "2026-10",
+        "value": 31.9,
+        "period": "2026-11",
         "asOf": "2026-12-17",
         "source": "OECD",
         "url": "https://data-explorer.oecd.org/",
@@ -523,13 +523,13 @@
         "stale": false
       },
       "fxYoY": {
-        "value": -17.5,
-        "period": null,
-        "asOf": null,
-        "source": null,
-        "url": null,
-        "attribution": null,
-        "sample": true,
+        "value": -8.9,
+        "period": "2026-11",
+        "asOf": "2026-12-17",
+        "source": "Bank for International Settlements",
+        "url": "https://data.bis.org/topics/XRU",
+        "attribution": "Source: BIS, US dollar exchange rates",
+        "sample": false,
         "stale": false
       }
     },
@@ -551,21 +551,21 @@
       "Your public services may benefit as higher copper revenue gives the government more room to spend."
     ],
     "stats": {
-      "inflation": 4.2,
+      "inflation": 4.8,
       "policyRate": 4.5,
       "unemployment": 9.9,
-      "fxYoY": 3.1
+      "fxYoY": -6.4
     },
     "nameIn": "Chile",
     "moodReason": "Strong copper sales bring money into the economy, which can support jobs and a steadier peso.",
     "stats_meta": {
       "inflation": {
-        "value": 4.2,
-        "period": "2025",
+        "value": 4.8,
+        "period": "2026-11",
         "asOf": "2026-12-17",
-        "source": "IMF World Economic Outlook",
-        "url": "https://www.imf.org/external/datamapper/PCPIPCH@WEO",
-        "attribution": "Source: International Monetary Fund, World Economic Outlook",
+        "source": "International Monetary Fund",
+        "url": "https://data.imf.org/en/datasets/IMF.STA:CPI",
+        "attribution": "Source: International Monetary Fund, Consumer Price Index",
         "sample": false,
         "stale": false
       },
@@ -590,18 +590,18 @@
         "stale": false
       },
       "fxYoY": {
-        "value": 3.1,
-        "period": null,
-        "asOf": null,
-        "source": null,
-        "url": null,
-        "attribution": null,
-        "sample": true,
+        "value": -6.4,
+        "period": "2026-11",
+        "asOf": "2026-12-17",
+        "source": "Bank for International Settlements",
+        "url": "https://data.bis.org/topics/XRU",
+        "attribution": "Source: BIS, US dollar exchange rates",
+        "sample": false,
         "stale": false
       }
     },
     "statsAsOf": "2026-12-17",
-    "statsSample": true
+    "statsSample": false
   },
   {
     "iso_n3": "170",
@@ -621,7 +621,7 @@
       "inflation": 6.6,
       "policyRate": 12.25,
       "unemployment": 9.1,
-      "fxYoY": -2.2
+      "fxYoY": 12.8
     },
     "nameIn": "Colombia",
     "moodReason": "Record money sent home from abroad gives many families extra spending power ahead of the holidays.",
@@ -657,18 +657,18 @@
         "stale": false
       },
       "fxYoY": {
-        "value": -2.2,
-        "period": null,
-        "asOf": null,
-        "source": null,
-        "url": null,
-        "attribution": null,
-        "sample": true,
+        "value": 12.8,
+        "period": "2026-11",
+        "asOf": "2026-12-17",
+        "source": "Bank for International Settlements",
+        "url": "https://data.bis.org/topics/XRU",
+        "attribution": "Source: BIS, US dollar exchange rates",
+        "sample": false,
         "stale": false
       }
     },
     "statsAsOf": "2026-12-17",
-    "statsSample": true
+    "statsSample": false
   },
   {
     "iso_n3": "604",
@@ -685,21 +685,21 @@
       "Your loan rates are unlikely to change, as the central bank sees the food price rise as temporary."
     ],
     "stats": {
-      "inflation": 1.5,
+      "inflation": 5.3,
       "policyRate": 4.5,
       "unemployment": 5.9,
-      "fxYoY": 1.5
+      "fxYoY": -2.0
     },
     "nameIn": "Peru",
     "moodReason": "Some everyday foods cost more after weather hit harvests, though the rise may ease once crops recover.",
     "stats_meta": {
       "inflation": {
-        "value": 1.5,
-        "period": "2025",
+        "value": 5.3,
+        "period": "2026-10",
         "asOf": "2026-12-17",
-        "source": "IMF World Economic Outlook",
-        "url": "https://www.imf.org/external/datamapper/PCPIPCH@WEO",
-        "attribution": "Source: International Monetary Fund, World Economic Outlook",
+        "source": "Bank for International Settlements",
+        "url": "https://data.bis.org/topics/CPI",
+        "attribution": "Source: BIS, consumer prices",
         "sample": false,
         "stale": false
       },
@@ -724,18 +724,18 @@
         "stale": false
       },
       "fxYoY": {
-        "value": 1.5,
-        "period": null,
-        "asOf": null,
-        "source": null,
-        "url": null,
-        "attribution": null,
-        "sample": true,
+        "value": -2.0,
+        "period": "2026-11",
+        "asOf": "2026-12-17",
+        "source": "Bank for International Settlements",
+        "url": "https://data.bis.org/topics/XRU",
+        "attribution": "Source: BIS, US dollar exchange rates",
+        "sample": false,
         "stale": false
       }
     },
     "statsAsOf": "2026-12-17",
-    "statsSample": true
+    "statsSample": false
   },
   {
     "iso_n3": "862",
@@ -752,21 +752,21 @@
       "If you receive dollars from family abroad, those funds will cover more of your household costs."
     ],
     "stats": {
-      "inflation": 252.0,
+      "inflation": 376.9,
       "policyRate": 55,
-      "unemployment": 7.5,
+      "unemployment": 5.3,
       "fxYoY": -60
     },
     "nameIn": "Venezuela",
     "moodReason": "A weaker bolivar makes dollar-priced goods more expensive for people paid in local currency.",
     "stats_meta": {
       "inflation": {
-        "value": 252.0,
-        "period": "2025",
+        "value": 376.9,
+        "period": "2026-10",
         "asOf": "2026-12-17",
-        "source": "IMF World Economic Outlook",
-        "url": "https://www.imf.org/external/datamapper/PCPIPCH@WEO",
-        "attribution": "Source: International Monetary Fund, World Economic Outlook",
+        "source": "International Monetary Fund",
+        "url": "https://data.imf.org/en/datasets/IMF.STA:CPI",
+        "attribution": "Source: International Monetary Fund, Consumer Price Index",
         "sample": false,
         "stale": false
       },
@@ -781,13 +781,13 @@
         "stale": false
       },
       "unemployment": {
-        "value": 7.5,
-        "period": null,
-        "asOf": null,
-        "source": null,
-        "url": null,
-        "attribution": null,
-        "sample": true,
+        "value": 5.3,
+        "period": "2025",
+        "asOf": "2026-12-17",
+        "source": "World Bank",
+        "url": "https://data.worldbank.org/indicator/SL.UEM.TOTL.ZS",
+        "attribution": "Source: World Bank, World Development Indicators (CC BY 4.0)",
+        "sample": false,
         "stale": false
       },
       "fxYoY": {
@@ -819,7 +819,7 @@
       "If you are remortgaging in 2027, fixed deals may be a little cheaper than this year."
     ],
     "stats": {
-      "inflation": 3.7,
+      "inflation": 3.6,
       "policyRate": 4.0,
       "unemployment": 4.6,
       "fxYoY": 0.8
@@ -828,8 +828,8 @@
     "moodReason": "A small rate cut may lower some loan costs, but savings earn less and service prices fall slowly.",
     "stats_meta": {
       "inflation": {
-        "value": 3.7,
-        "period": "2026-10",
+        "value": 3.6,
+        "period": "2026-11",
         "asOf": "2026-12-17",
         "source": "OECD",
         "url": "https://data-explorer.oecd.org/",
@@ -1427,21 +1427,21 @@
       "Your household energy costs may rise in winter if power supplies are disrupted."
     ],
     "stats": {
-      "inflation": 12.7,
+      "inflation": 12.0,
       "policyRate": 15,
       "unemployment": 11.6,
-      "fxYoY": -2
+      "fxYoY": -7.1
     },
     "nameIn": "Ukraine",
     "moodReason": "Money sent from abroad steadily supports household spending, but prices are still rising faster than many incomes.",
     "stats_meta": {
       "inflation": {
-        "value": 12.7,
-        "period": "2025",
+        "value": 12.0,
+        "period": "2026-11",
         "asOf": "2026-12-17",
-        "source": "IMF World Economic Outlook",
-        "url": "https://www.imf.org/external/datamapper/PCPIPCH@WEO",
-        "attribution": "Source: International Monetary Fund, World Economic Outlook",
+        "source": "International Monetary Fund",
+        "url": "https://data.imf.org/en/datasets/IMF.STA:CPI",
+        "attribution": "Source: International Monetary Fund, Consumer Price Index",
         "sample": false,
         "stale": false
       },
@@ -1466,13 +1466,13 @@
         "stale": false
       },
       "fxYoY": {
-        "value": -2,
-        "period": null,
-        "asOf": null,
-        "source": null,
-        "url": null,
-        "attribution": null,
-        "sample": true,
+        "value": -7.1,
+        "period": "2026-11",
+        "asOf": "2026-12-17",
+        "source": "Bank for International Settlements",
+        "url": "https://data.bis.org/topics/XRU",
+        "attribution": "Source: BIS, US dollar exchange rates",
+        "sample": false,
         "stale": false
       }
     },
@@ -1561,21 +1561,21 @@
       "Your loan costs remain high, as the central bank cuts rates only slowly."
     ],
     "stats": {
-      "inflation": 8.7,
+      "inflation": 6.3,
       "policyRate": 14.0,
       "unemployment": 2.2,
-      "fxYoY": -8
+      "fxYoY": -2.3
     },
     "nameIn": "Russia",
     "moodReason": "A weaker rouble raises the cost of imported goods, while borrowing costs remain high.",
     "stats_meta": {
       "inflation": {
-        "value": 8.7,
-        "period": "2025",
+        "value": 6.3,
+        "period": "2026-09",
         "asOf": "2026-12-17",
-        "source": "IMF World Economic Outlook",
-        "url": "https://www.imf.org/external/datamapper/PCPIPCH@WEO",
-        "attribution": "Source: International Monetary Fund, World Economic Outlook",
+        "source": "International Monetary Fund",
+        "url": "https://data.imf.org/en/datasets/IMF.STA:CPI",
+        "attribution": "Source: International Monetary Fund, Consumer Price Index",
         "sample": false,
         "stale": false
       },
@@ -1600,18 +1600,18 @@
         "stale": false
       },
       "fxYoY": {
-        "value": -8,
-        "period": null,
-        "asOf": null,
-        "source": null,
-        "url": null,
-        "attribution": null,
-        "sample": true,
+        "value": -2.3,
+        "period": "2026-11",
+        "asOf": "2026-12-17",
+        "source": "Bank for International Settlements",
+        "url": "https://data.bis.org/topics/XRU",
+        "attribution": "Source: BIS, US dollar exchange rates",
+        "sample": false,
         "stale": false
       }
     },
     "statsAsOf": "2026-12-17",
-    "statsSample": true
+    "statsSample": false
   },
   {
     "iso_n3": "300",
@@ -1764,21 +1764,21 @@
       "If you run a generator at home or work, steadier diesel and petrol prices make costs easier to plan."
     ],
     "stats": {
-      "inflation": 23.0,
+      "inflation": 15.4,
       "policyRate": 24.5,
-      "unemployment": 4.8,
-      "fxYoY": -3.1
+      "unemployment": 3.1,
+      "fxYoY": 9.0
     },
     "nameIn": "Nigeria",
     "moodReason": "Petrol prices eased slightly, but fuel and other living costs remain high for many households.",
     "stats_meta": {
       "inflation": {
-        "value": 23.0,
-        "period": "2025",
+        "value": 15.4,
+        "period": "2026-08",
         "asOf": "2026-12-17",
-        "source": "IMF World Economic Outlook",
-        "url": "https://www.imf.org/external/datamapper/PCPIPCH@WEO",
-        "attribution": "Source: International Monetary Fund, World Economic Outlook",
+        "source": "International Monetary Fund",
+        "url": "https://data.imf.org/en/datasets/IMF.STA:CPI",
+        "attribution": "Source: International Monetary Fund, Consumer Price Index",
         "sample": false,
         "stale": false
       },
@@ -1793,23 +1793,23 @@
         "stale": false
       },
       "unemployment": {
-        "value": 4.8,
-        "period": null,
-        "asOf": null,
-        "source": null,
-        "url": null,
-        "attribution": null,
-        "sample": true,
+        "value": 3.1,
+        "period": "2025",
+        "asOf": "2026-12-17",
+        "source": "World Bank",
+        "url": "https://data.worldbank.org/indicator/SL.UEM.TOTL.ZS",
+        "attribution": "Source: World Bank, World Development Indicators (CC BY 4.0)",
+        "sample": false,
         "stale": false
       },
       "fxYoY": {
-        "value": -3.1,
-        "period": null,
-        "asOf": null,
-        "source": null,
-        "url": null,
-        "attribution": null,
-        "sample": true,
+        "value": 9.0,
+        "period": "2026-10",
+        "asOf": "2026-12-17",
+        "source": "Bank for International Settlements",
+        "url": "https://data.bis.org/topics/XRU",
+        "attribution": "Source: BIS, US dollar exchange rates",
+        "sample": false,
         "stale": false
       }
     },
@@ -1831,7 +1831,7 @@
       "If you are paying off a car or store card, your interest costs should ease a little."
     ],
     "stats": {
-      "inflation": 3.2,
+      "inflation": 5.2,
       "policyRate": 7.25,
       "unemployment": 32.4,
       "fxYoY": 1.4
@@ -1840,12 +1840,12 @@
     "moodReason": "Inflation is near target and a rate cut can lower loan repayments for borrowers.",
     "stats_meta": {
       "inflation": {
-        "value": 3.2,
-        "period": "2025",
+        "value": 5.2,
+        "period": "2026-10",
         "asOf": "2026-12-17",
-        "source": "IMF World Economic Outlook",
-        "url": "https://www.imf.org/external/datamapper/PCPIPCH@WEO",
-        "attribution": "Source: International Monetary Fund, World Economic Outlook",
+        "source": "International Monetary Fund",
+        "url": "https://data.imf.org/en/datasets/IMF.STA:CPI",
+        "attribution": "Source: International Monetary Fund, Consumer Price Index",
         "sample": false,
         "stale": false
       },
@@ -1898,21 +1898,21 @@
       "If you hold savings certificates paying above 11%, your money is now growing faster than prices."
     ],
     "stats": {
-      "inflation": 20.4,
+      "inflation": 12.7,
       "policyRate": 19,
       "unemployment": 7.3,
-      "fxYoY": -4.2
+      "fxYoY": -3.7
     },
     "nameIn": "Egypt",
     "moodReason": "Inflation is slowing, but bread and fuel stay expensive after earlier subsidy cuts.",
     "stats_meta": {
       "inflation": {
-        "value": 20.4,
-        "period": "2025",
+        "value": 12.7,
+        "period": "2026-10",
         "asOf": "2026-12-17",
-        "source": "IMF World Economic Outlook",
-        "url": "https://www.imf.org/external/datamapper/PCPIPCH@WEO",
-        "attribution": "Source: International Monetary Fund, World Economic Outlook",
+        "source": "International Monetary Fund",
+        "url": "https://data.imf.org/en/datasets/IMF.STA:CPI",
+        "attribution": "Source: International Monetary Fund, Consumer Price Index",
         "sample": false,
         "stale": false
       },
@@ -1937,13 +1937,13 @@
         "stale": false
       },
       "fxYoY": {
-        "value": -4.2,
-        "period": null,
-        "asOf": null,
-        "source": null,
-        "url": null,
-        "attribution": null,
-        "sample": true,
+        "value": -3.7,
+        "period": "2026-08",
+        "asOf": "2026-12-17",
+        "source": "Bank for International Settlements",
+        "url": "https://data.bis.org/topics/XRU",
+        "attribution": "Source: BIS, US dollar exchange rates",
+        "sample": false,
         "stale": false
       }
     },
@@ -1965,21 +1965,21 @@
       "If you rely on remittances for school fees, transfer costs through mobile money are now generally lower."
     ],
     "stats": {
-      "inflation": 4.1,
+      "inflation": 6.8,
       "policyRate": 8.75,
-      "unemployment": 5.6,
-      "fxYoY": 0.3
+      "unemployment": 5.4,
+      "fxYoY": -0.5
     },
     "nameIn": "Kenya",
     "moodReason": "Record money sent home from abroad supports family budgets, school fees and spending across the country.",
     "stats_meta": {
       "inflation": {
-        "value": 4.1,
-        "period": "2025",
+        "value": 6.8,
+        "period": "2026-09",
         "asOf": "2026-12-17",
-        "source": "IMF World Economic Outlook",
-        "url": "https://www.imf.org/external/datamapper/PCPIPCH@WEO",
-        "attribution": "Source: International Monetary Fund, World Economic Outlook",
+        "source": "International Monetary Fund",
+        "url": "https://data.imf.org/en/datasets/IMF.STA:CPI",
+        "attribution": "Source: International Monetary Fund, Consumer Price Index",
         "sample": false,
         "stale": false
       },
@@ -1994,23 +1994,23 @@
         "stale": false
       },
       "unemployment": {
-        "value": 5.6,
-        "period": null,
-        "asOf": null,
-        "source": null,
-        "url": null,
-        "attribution": null,
-        "sample": true,
+        "value": 5.4,
+        "period": "2025",
+        "asOf": "2026-12-17",
+        "source": "World Bank",
+        "url": "https://data.worldbank.org/indicator/SL.UEM.TOTL.ZS",
+        "attribution": "Source: World Bank, World Development Indicators (CC BY 4.0)",
+        "sample": false,
         "stale": false
       },
       "fxYoY": {
-        "value": 0.3,
-        "period": null,
-        "asOf": null,
-        "source": null,
-        "url": null,
-        "attribution": null,
-        "sample": true,
+        "value": -0.5,
+        "period": "2026-10",
+        "asOf": "2026-12-17",
+        "source": "Bank for International Settlements",
+        "url": "https://data.bis.org/topics/XRU",
+        "attribution": "Source: BIS, US dollar exchange rates",
+        "sample": false,
         "stale": false
       }
     },
@@ -2032,21 +2032,21 @@
       "If you run a small business, getting dollars for imports should be easier and faster than before."
     ],
     "stats": {
-      "inflation": 16.0,
+      "inflation": 15.1,
       "policyRate": 15,
-      "unemployment": 3.6,
+      "unemployment": 3.3,
       "fxYoY": -9
     },
     "nameIn": "Ethiopia",
     "moodReason": "Foreign currency is easier to get, but a weaker birr makes imported goods cost more.",
     "stats_meta": {
       "inflation": {
-        "value": 16.0,
-        "period": "2025",
+        "value": 15.1,
+        "period": "2026-08",
         "asOf": "2026-12-17",
-        "source": "IMF World Economic Outlook",
-        "url": "https://www.imf.org/external/datamapper/PCPIPCH@WEO",
-        "attribution": "Source: International Monetary Fund, World Economic Outlook",
+        "source": "International Monetary Fund",
+        "url": "https://data.imf.org/en/datasets/IMF.STA:CPI",
+        "attribution": "Source: International Monetary Fund, Consumer Price Index",
         "sample": false,
         "stale": false
       },
@@ -2061,13 +2061,13 @@
         "stale": false
       },
       "unemployment": {
-        "value": 3.6,
-        "period": null,
-        "asOf": null,
-        "source": null,
-        "url": null,
-        "attribution": null,
-        "sample": true,
+        "value": 3.3,
+        "period": "2025",
+        "asOf": "2026-12-17",
+        "source": "World Bank",
+        "url": "https://data.worldbank.org/indicator/SL.UEM.TOTL.ZS",
+        "attribution": "Source: World Bank, World Development Indicators (CC BY 4.0)",
+        "sample": false,
         "stale": false
       },
       "fxYoY": {
@@ -2099,42 +2099,42 @@
       "If you are a farmer, lower selling prices may squeeze your income even with a bigger harvest."
     ],
     "stats": {
-      "inflation": 14.2,
-      "policyRate": 18,
-      "unemployment": 13.1,
+      "inflation": 5.4,
+      "policyRate": 14.0,
+      "unemployment": 3.0,
       "fxYoY": -5.8
     },
     "nameIn": "Ghana",
     "moodReason": "A good harvest has slowed food price rises, easing pressure on household grocery bills.",
     "stats_meta": {
       "inflation": {
-        "value": 14.2,
-        "period": "2025",
+        "value": 5.4,
+        "period": "2026-11",
         "asOf": "2026-12-17",
-        "source": "IMF World Economic Outlook",
-        "url": "https://www.imf.org/external/datamapper/PCPIPCH@WEO",
-        "attribution": "Source: International Monetary Fund, World Economic Outlook",
+        "source": "International Monetary Fund",
+        "url": "https://data.imf.org/en/datasets/IMF.STA:CPI",
+        "attribution": "Source: International Monetary Fund, Consumer Price Index",
         "sample": false,
         "stale": false
       },
       "policyRate": {
-        "value": 18,
-        "period": null,
-        "asOf": null,
-        "source": null,
-        "url": null,
-        "attribution": null,
-        "sample": true,
+        "value": 14.0,
+        "period": "2026-10",
+        "asOf": "2026-12-17",
+        "source": "International Monetary Fund",
+        "url": "https://data.imf.org/en/datasets/IMF.STA:MFS_IR",
+        "attribution": "Source: International Monetary Fund, Monetary and Financial Statistics",
+        "sample": false,
         "stale": false
       },
       "unemployment": {
-        "value": 13.1,
-        "period": null,
-        "asOf": null,
-        "source": null,
-        "url": null,
-        "attribution": null,
-        "sample": true,
+        "value": 3.0,
+        "period": "2025",
+        "asOf": "2026-12-17",
+        "source": "World Bank",
+        "url": "https://data.worldbank.org/indicator/SL.UEM.TOTL.ZS",
+        "attribution": "Source: World Bank, World Development Indicators (CC BY 4.0)",
+        "sample": false,
         "stale": false
       },
       "fxYoY": {
@@ -2166,21 +2166,21 @@
       "If you are under 25, competition stays tough, with about one in three young people out of work."
     ],
     "stats": {
-      "inflation": 0.8,
+      "inflation": 0.5,
       "policyRate": 2.25,
       "unemployment": 13.0,
-      "fxYoY": 1.4
+      "fxYoY": -2.7
     },
     "nameIn": "Morocco",
     "moodReason": "Unemployment dipped with new building and factory jobs, but work in drought-hit rural areas remains scarce.",
     "stats_meta": {
       "inflation": {
-        "value": 0.8,
-        "period": "2025",
+        "value": 0.5,
+        "period": "2026-09",
         "asOf": "2026-12-17",
-        "source": "IMF World Economic Outlook",
-        "url": "https://www.imf.org/external/datamapper/PCPIPCH@WEO",
-        "attribution": "Source: International Monetary Fund, World Economic Outlook",
+        "source": "International Monetary Fund",
+        "url": "https://data.imf.org/en/datasets/IMF.STA:CPI",
+        "attribution": "Source: International Monetary Fund, Consumer Price Index",
         "sample": false,
         "stale": false
       },
@@ -2205,18 +2205,18 @@
         "stale": false
       },
       "fxYoY": {
-        "value": 1.4,
-        "period": null,
-        "asOf": null,
-        "source": null,
-        "url": null,
-        "attribution": null,
-        "sample": true,
+        "value": -2.7,
+        "period": "2026-08",
+        "asOf": "2026-12-17",
+        "source": "Bank for International Settlements",
+        "url": "https://data.bis.org/topics/XRU",
+        "attribution": "Source: BIS, US dollar exchange rates",
+        "sample": false,
         "stale": false
       }
     },
     "statsAsOf": "2026-12-17",
-    "statsSample": true
+    "statsSample": false
   },
   {
     "iso_n3": "012",
@@ -2233,21 +2233,21 @@
       "If you work in the public sector, smaller energy revenues may slow future pay rises."
     ],
     "stats": {
-      "inflation": 1.4,
+      "inflation": 10.1,
       "policyRate": 2.75,
-      "unemployment": 9.6,
-      "fxYoY": -1.6
+      "unemployment": 11.6,
+      "fxYoY": -4.5
     },
     "nameIn": "Algeria",
     "moodReason": "Lower gas income shrinks the money available for public spending, which many households rely on.",
     "stats_meta": {
       "inflation": {
-        "value": 1.4,
-        "period": "2025",
+        "value": 10.1,
+        "period": "2026-09",
         "asOf": "2026-12-17",
-        "source": "IMF World Economic Outlook",
-        "url": "https://www.imf.org/external/datamapper/PCPIPCH@WEO",
-        "attribution": "Source: International Monetary Fund, World Economic Outlook",
+        "source": "International Monetary Fund",
+        "url": "https://data.imf.org/en/datasets/IMF.STA:CPI",
+        "attribution": "Source: International Monetary Fund, Consumer Price Index",
         "sample": false,
         "stale": false
       },
@@ -2262,23 +2262,23 @@
         "stale": false
       },
       "unemployment": {
-        "value": 9.6,
-        "period": null,
-        "asOf": null,
-        "source": null,
-        "url": null,
-        "attribution": null,
-        "sample": true,
+        "value": 11.6,
+        "period": "2025",
+        "asOf": "2026-12-17",
+        "source": "World Bank",
+        "url": "https://data.worldbank.org/indicator/SL.UEM.TOTL.ZS",
+        "attribution": "Source: World Bank, World Development Indicators (CC BY 4.0)",
+        "sample": false,
         "stale": false
       },
       "fxYoY": {
-        "value": -1.6,
-        "period": null,
-        "asOf": null,
-        "source": null,
-        "url": null,
-        "attribution": null,
-        "sample": true,
+        "value": -4.5,
+        "period": "2026-11",
+        "asOf": "2026-12-17",
+        "source": "Bank for International Settlements",
+        "url": "https://data.bis.org/topics/XRU",
+        "attribution": "Source: BIS, US dollar exchange rates",
+        "sample": false,
         "stale": false
       }
     },
@@ -2300,57 +2300,57 @@
       "If you work for a small business, your employer may delay hiring or cut hours to cover costs."
     ],
     "stats": {
-      "inflation": 20.2,
-      "policyRate": 17.5,
-      "unemployment": 29.2,
-      "fxYoY": -2.2
+      "inflation": 8.2,
+      "policyRate": 14.75,
+      "unemployment": 14.1,
+      "fxYoY": -0.1
     },
     "nameIn": "Angola",
     "moodReason": "A higher minimum wage brings some relief, but rising prices may eat into the gain.",
     "stats_meta": {
       "inflation": {
-        "value": 20.2,
-        "period": "2025",
+        "value": 8.2,
+        "period": "2026-10",
         "asOf": "2026-12-17",
-        "source": "IMF World Economic Outlook",
-        "url": "https://www.imf.org/external/datamapper/PCPIPCH@WEO",
-        "attribution": "Source: International Monetary Fund, World Economic Outlook",
+        "source": "International Monetary Fund",
+        "url": "https://data.imf.org/en/datasets/IMF.STA:CPI",
+        "attribution": "Source: International Monetary Fund, Consumer Price Index",
         "sample": false,
         "stale": false
       },
       "policyRate": {
-        "value": 17.5,
-        "period": null,
-        "asOf": null,
-        "source": null,
-        "url": null,
-        "attribution": null,
-        "sample": true,
+        "value": 14.75,
+        "period": "2026-10",
+        "asOf": "2026-12-17",
+        "source": "International Monetary Fund",
+        "url": "https://data.imf.org/en/datasets/IMF.STA:MFS_IR",
+        "attribution": "Source: International Monetary Fund, Monetary and Financial Statistics",
+        "sample": false,
         "stale": false
       },
       "unemployment": {
-        "value": 29.2,
-        "period": null,
-        "asOf": null,
-        "source": null,
-        "url": null,
-        "attribution": null,
-        "sample": true,
+        "value": 14.1,
+        "period": "2025",
+        "asOf": "2026-12-17",
+        "source": "World Bank",
+        "url": "https://data.worldbank.org/indicator/SL.UEM.TOTL.ZS",
+        "attribution": "Source: World Bank, World Development Indicators (CC BY 4.0)",
+        "sample": false,
         "stale": false
       },
       "fxYoY": {
-        "value": -2.2,
-        "period": null,
-        "asOf": null,
-        "source": null,
-        "url": null,
-        "attribution": null,
-        "sample": true,
+        "value": -0.1,
+        "period": "2026-09",
+        "asOf": "2026-12-17",
+        "source": "Bank for International Settlements",
+        "url": "https://data.bis.org/topics/XRU",
+        "attribution": "Source: BIS, US dollar exchange rates",
+        "sample": false,
         "stale": false
       }
     },
     "statsAsOf": "2026-12-17",
-    "statsSample": true
+    "statsSample": false
   },
   {
     "iso_n3": "834",
@@ -2367,21 +2367,21 @@
       "Everyday prices are rising slowly, about 3 shillings more for every 100 spent, so even modest pay rises can keep up."
     ],
     "stats": {
-      "inflation": 3.3,
+      "inflation": 4.2,
       "policyRate": 5.75,
-      "unemployment": 8.6,
+      "unemployment": 1.6,
       "fxYoY": 2.1
     },
     "nameIn": "Tanzania",
     "moodReason": "Strong gold and tourism earnings have steadied the shilling, helping keep imported goods affordable.",
     "stats_meta": {
       "inflation": {
-        "value": 3.3,
-        "period": "2025",
+        "value": 4.2,
+        "period": "2026-10",
         "asOf": "2026-12-17",
-        "source": "IMF World Economic Outlook",
-        "url": "https://www.imf.org/external/datamapper/PCPIPCH@WEO",
-        "attribution": "Source: International Monetary Fund, World Economic Outlook",
+        "source": "International Monetary Fund",
+        "url": "https://data.imf.org/en/datasets/IMF.STA:CPI",
+        "attribution": "Source: International Monetary Fund, Consumer Price Index",
         "sample": false,
         "stale": false
       },
@@ -2396,13 +2396,13 @@
         "stale": false
       },
       "unemployment": {
-        "value": 8.6,
-        "period": null,
-        "asOf": null,
-        "source": null,
-        "url": null,
-        "attribution": null,
-        "sample": true,
+        "value": 1.6,
+        "period": "2025",
+        "asOf": "2026-12-17",
+        "source": "World Bank",
+        "url": "https://data.worldbank.org/indicator/SL.UEM.TOTL.ZS",
+        "attribution": "Source: World Bank, World Development Indicators (CC BY 4.0)",
+        "sample": false,
         "stale": false
       },
       "fxYoY": {
@@ -2434,21 +2434,21 @@
       "Your savings in riyals keep their value against the dollar because the currency is pegged."
     ],
     "stats": {
-      "inflation": 2.0,
+      "inflation": 1.7,
       "policyRate": 4.5,
       "unemployment": 3.2,
-      "fxYoY": 0
+      "fxYoY": 0.0
     },
     "nameIn": "Saudi Arabia",
     "moodReason": "Oil income is flat despite higher output, and a planned deficit may limit growth in public spending.",
     "stats_meta": {
       "inflation": {
-        "value": 2.0,
-        "period": "2025",
+        "value": 1.7,
+        "period": "2026-10",
         "asOf": "2026-12-17",
-        "source": "IMF World Economic Outlook",
-        "url": "https://www.imf.org/external/datamapper/PCPIPCH@WEO",
-        "attribution": "Source: International Monetary Fund, World Economic Outlook",
+        "source": "International Monetary Fund",
+        "url": "https://data.imf.org/en/datasets/IMF.STA:CPI",
+        "attribution": "Source: International Monetary Fund, Consumer Price Index",
         "sample": false,
         "stale": false
       },
@@ -2473,18 +2473,18 @@
         "stale": false
       },
       "fxYoY": {
-        "value": 0,
-        "period": null,
-        "asOf": null,
-        "source": null,
-        "url": null,
-        "attribution": null,
-        "sample": true,
+        "value": 0.0,
+        "period": "2026-11",
+        "asOf": "2026-12-17",
+        "source": "Bank for International Settlements",
+        "url": "https://data.bis.org/topics/XRU",
+        "attribution": "Source: BIS, US dollar exchange rates",
+        "sample": false,
         "stale": false
       }
     },
     "statsAsOf": "2026-12-17",
-    "statsSample": true
+    "statsSample": false
   },
   {
     "iso_n3": "784",
@@ -2503,8 +2503,8 @@
     "stats": {
       "inflation": 1.3,
       "policyRate": 3.65,
-      "unemployment": 2.1,
-      "fxYoY": 0
+      "unemployment": 2.2,
+      "fxYoY": 0.0
     },
     "nameIn": "the United Arab Emirates",
     "moodReason": "Many new apartments have slowed rent rises, giving tenants more choice and bargaining power.",
@@ -2530,23 +2530,23 @@
         "stale": false
       },
       "unemployment": {
-        "value": 2.1,
-        "period": null,
-        "asOf": null,
-        "source": null,
-        "url": null,
-        "attribution": null,
-        "sample": true,
+        "value": 2.2,
+        "period": "2025",
+        "asOf": "2026-12-17",
+        "source": "World Bank",
+        "url": "https://data.worldbank.org/indicator/SL.UEM.TOTL.ZS",
+        "attribution": "Source: World Bank, World Development Indicators (CC BY 4.0)",
+        "sample": false,
         "stale": false
       },
       "fxYoY": {
-        "value": 0,
-        "period": null,
-        "asOf": null,
-        "source": null,
-        "url": null,
-        "attribution": null,
-        "sample": true,
+        "value": 0.0,
+        "period": "2026-11",
+        "asOf": "2026-12-17",
+        "source": "Bank for International Settlements",
+        "url": "https://data.bis.org/topics/XRU",
+        "attribution": "Source: BIS, US dollar exchange rates",
+        "sample": false,
         "stale": false
       }
     },
@@ -2568,7 +2568,7 @@
       "Imported goods such as electronics and cars may cost you a little less thanks to the stronger shekel."
     ],
     "stats": {
-      "inflation": 1.1,
+      "inflation": 1.4,
       "policyRate": 3.25,
       "unemployment": 3.1,
       "fxYoY": 0.3
@@ -2577,8 +2577,8 @@
     "moodReason": "A rate cut can lower loan costs, and a stronger shekel makes imported goods cheaper.",
     "stats_meta": {
       "inflation": {
-        "value": 1.1,
-        "period": "2026-10",
+        "value": 1.4,
+        "period": "2026-11",
         "asOf": "2026-12-17",
         "source": "OECD",
         "url": "https://data-explorer.oecd.org/",
@@ -2635,7 +2635,7 @@
       "If your wage is not raised in line with prices, your real income falls."
     ],
     "stats": {
-      "inflation": 50.6,
+      "inflation": 88.7,
       "policyRate": 23,
       "unemployment": 7.5,
       "fxYoY": -28
@@ -2644,12 +2644,12 @@
     "moodReason": "A weaker rial pushes up the cost of food and imported goods, stretching household budgets.",
     "stats_meta": {
       "inflation": {
-        "value": 50.6,
-        "period": "2025",
+        "value": 88.7,
+        "period": "2026-10",
         "asOf": "2026-12-17",
-        "source": "IMF World Economic Outlook",
-        "url": "https://www.imf.org/external/datamapper/PCPIPCH@WEO",
-        "attribution": "Source: International Monetary Fund, World Economic Outlook",
+        "source": "International Monetary Fund",
+        "url": "https://data.imf.org/en/datasets/IMF.STA:CPI",
+        "attribution": "Source: International Monetary Fund, Consumer Price Index",
         "sample": false,
         "stale": false
       },
@@ -2702,7 +2702,7 @@
       "Your hopes of a new public-sector job may face a longer wait as hiring slows."
     ],
     "stats": {
-      "inflation": 0.3,
+      "inflation": 6.2,
       "policyRate": 5.5,
       "unemployment": 15.5,
       "fxYoY": 0
@@ -2711,12 +2711,12 @@
     "moodReason": "Lower oil income tightens money for public salaries, which millions of workers and families depend on.",
     "stats_meta": {
       "inflation": {
-        "value": 0.3,
-        "period": "2025",
+        "value": 6.2,
+        "period": "2026-10",
         "asOf": "2026-12-17",
-        "source": "IMF World Economic Outlook",
-        "url": "https://www.imf.org/external/datamapper/PCPIPCH@WEO",
-        "attribution": "Source: International Monetary Fund, World Economic Outlook",
+        "source": "International Monetary Fund",
+        "url": "https://data.imf.org/en/datasets/IMF.STA:CPI",
+        "attribution": "Source: International Monetary Fund, Consumer Price Index",
         "sample": false,
         "stale": false
       },
@@ -2732,12 +2732,12 @@
       },
       "unemployment": {
         "value": 15.5,
-        "period": null,
-        "asOf": null,
-        "source": null,
-        "url": null,
-        "attribution": null,
-        "sample": true,
+        "period": "2025",
+        "asOf": "2026-12-17",
+        "source": "World Bank",
+        "url": "https://data.worldbank.org/indicator/SL.UEM.TOTL.ZS",
+        "attribution": "Source: World Bank, World Development Indicators (CC BY 4.0)",
+        "sample": false,
         "stale": false
       },
       "fxYoY": {
@@ -2769,21 +2769,21 @@
       "If you borrow, loan rates may keep easing as the central bank gains room to cut."
     ],
     "stats": {
-      "inflation": 4.5,
+      "inflation": 9.7,
       "policyRate": 10.5,
       "unemployment": 7.1,
-      "fxYoY": -2.5
+      "fxYoY": 1.6
     },
     "nameIn": "Pakistan",
     "moodReason": "Record money sent home from abroad supports family spending and the country's supply of foreign currency.",
     "stats_meta": {
       "inflation": {
-        "value": 4.5,
-        "period": "2025",
+        "value": 9.7,
+        "period": "2026-11",
         "asOf": "2026-12-17",
-        "source": "IMF World Economic Outlook",
-        "url": "https://www.imf.org/external/datamapper/PCPIPCH@WEO",
-        "attribution": "Source: International Monetary Fund, World Economic Outlook",
+        "source": "International Monetary Fund",
+        "url": "https://data.imf.org/en/datasets/IMF.STA:CPI",
+        "attribution": "Source: International Monetary Fund, Consumer Price Index",
         "sample": false,
         "stale": false
       },
@@ -2808,13 +2808,13 @@
         "stale": false
       },
       "fxYoY": {
-        "value": -2.5,
-        "period": null,
-        "asOf": null,
-        "source": null,
-        "url": null,
-        "attribution": null,
-        "sample": true,
+        "value": 1.6,
+        "period": "2026-09",
+        "asOf": "2026-12-17",
+        "source": "Bank for International Settlements",
+        "url": "https://data.bis.org/topics/XRU",
+        "attribution": "Source: BIS, US dollar exchange rates",
+        "sample": false,
         "stale": false
       }
     },
@@ -2836,21 +2836,21 @@
       "Your tenge deposits earn high interest, which may help savings keep pace with prices."
     ],
     "stats": {
-      "inflation": 11.4,
+      "inflation": 9.2,
       "policyRate": 17,
       "unemployment": 4.6,
-      "fxYoY": -6
+      "fxYoY": 19.8
     },
     "nameIn": "Kazakhstan",
     "moodReason": "Higher heating, power and fuel bills keep inflation above 11%, raising household costs.",
     "stats_meta": {
       "inflation": {
-        "value": 11.4,
-        "period": "2025",
+        "value": 9.2,
+        "period": "2026-11",
         "asOf": "2026-12-17",
-        "source": "IMF World Economic Outlook",
-        "url": "https://www.imf.org/external/datamapper/PCPIPCH@WEO",
-        "attribution": "Source: International Monetary Fund, World Economic Outlook",
+        "source": "International Monetary Fund",
+        "url": "https://data.imf.org/en/datasets/IMF.STA:CPI",
+        "attribution": "Source: International Monetary Fund, Consumer Price Index",
         "sample": false,
         "stale": false
       },
@@ -2875,13 +2875,13 @@
         "stale": false
       },
       "fxYoY": {
-        "value": -6,
-        "period": null,
-        "asOf": null,
-        "source": null,
-        "url": null,
-        "attribution": null,
-        "sample": true,
+        "value": 19.8,
+        "period": "2026-10",
+        "asOf": "2026-12-17",
+        "source": "Bank for International Settlements",
+        "url": "https://data.bis.org/topics/XRU",
+        "attribution": "Source: BIS, US dollar exchange rates",
+        "sample": false,
         "stale": false
       }
     },
@@ -3037,7 +3037,7 @@
       "If you hold yen savings, slightly higher interest rates help a little, though they still fall well short of price rises."
     ],
     "stats": {
-      "inflation": 3.2,
+      "inflation": 2.2,
       "policyRate": 1.25,
       "unemployment": 2.4,
       "fxYoY": -2.4
@@ -3046,12 +3046,12 @@
     "moodReason": "Pay rises are only matching price rises, so most workers' buying power is roughly unchanged.",
     "stats_meta": {
       "inflation": {
-        "value": 3.2,
-        "period": "2025",
+        "value": 2.2,
+        "period": "2026-09",
         "asOf": "2026-12-17",
-        "source": "IMF World Economic Outlook",
-        "url": "https://www.imf.org/external/datamapper/PCPIPCH@WEO",
-        "attribution": "Source: International Monetary Fund, World Economic Outlook",
+        "source": "International Monetary Fund",
+        "url": "https://data.imf.org/en/datasets/IMF.STA:CPI",
+        "attribution": "Source: International Monetary Fund, Consumer Price Index",
         "sample": false,
         "stale": false
       },
@@ -3238,7 +3238,7 @@
       "If you send money home, compare transfer fees, as costs vary widely between services."
     ],
     "stats": {
-      "inflation": 1.7,
+      "inflation": 7.8,
       "policyRate": 5.5,
       "unemployment": 4.2,
       "fxYoY": -7.4
@@ -3247,12 +3247,12 @@
     "moodReason": "More money sent home by workers abroad boosts family spending ahead of Christmas.",
     "stats_meta": {
       "inflation": {
-        "value": 1.7,
-        "period": "2025",
+        "value": 7.8,
+        "period": "2026-10",
         "asOf": "2026-12-17",
-        "source": "IMF World Economic Outlook",
-        "url": "https://www.imf.org/external/datamapper/PCPIPCH@WEO",
-        "attribution": "Source: International Monetary Fund, World Economic Outlook",
+        "source": "Bank for International Settlements",
+        "url": "https://data.bis.org/topics/CPI",
+        "attribution": "Source: BIS, consumer prices",
         "sample": false,
         "stale": false
       },
@@ -3305,21 +3305,21 @@
       "If you are looking for work, electronics plants in the north are still hiring most actively."
     ],
     "stats": {
-      "inflation": 3.3,
+      "inflation": 3.1,
       "policyRate": 4.5,
       "unemployment": 2.2,
-      "fxYoY": -2.5
+      "fxYoY": -0.4
     },
     "nameIn": "Vietnam",
     "moodReason": "Exports and factory jobs are growing, but higher US tariffs put some of those jobs under pressure.",
     "stats_meta": {
       "inflation": {
-        "value": 3.3,
-        "period": "2025",
+        "value": 3.1,
+        "period": "2026-11",
         "asOf": "2026-12-17",
-        "source": "IMF World Economic Outlook",
-        "url": "https://www.imf.org/external/datamapper/PCPIPCH@WEO",
-        "attribution": "Source: International Monetary Fund, World Economic Outlook",
+        "source": "International Monetary Fund",
+        "url": "https://data.imf.org/en/datasets/IMF.STA:CPI",
+        "attribution": "Source: International Monetary Fund, Consumer Price Index",
         "sample": false,
         "stale": false
       },
@@ -3344,13 +3344,13 @@
         "stale": false
       },
       "fxYoY": {
-        "value": -2.5,
-        "period": null,
-        "asOf": null,
-        "source": null,
-        "url": null,
-        "attribution": null,
-        "sample": true,
+        "value": -0.4,
+        "period": "2026-07",
+        "asOf": "2026-12-17",
+        "source": "Bank for International Settlements",
+        "url": "https://data.bis.org/topics/XRU",
+        "attribution": "Source: BIS, US dollar exchange rates",
+        "sample": false,
         "stale": false
       }
     },
@@ -3372,7 +3372,7 @@
       "Your everyday prices are nearly flat, with inflation close to zero this year."
     ],
     "stats": {
-      "inflation": -0.1,
+      "inflation": 3.9,
       "policyRate": 1.0,
       "unemployment": 1.0,
       "fxYoY": -4.2
@@ -3381,12 +3381,12 @@
     "moodReason": "Extended loan help eases payments for struggling borrowers, but household debt remains very high.",
     "stats_meta": {
       "inflation": {
-        "value": -0.1,
-        "period": "2025",
+        "value": 3.9,
+        "period": "2026-10",
         "asOf": "2026-12-17",
-        "source": "IMF World Economic Outlook",
-        "url": "https://www.imf.org/external/datamapper/PCPIPCH@WEO",
-        "attribution": "Source: International Monetary Fund, World Economic Outlook",
+        "source": "Bank for International Settlements",
+        "url": "https://data.bis.org/topics/CPI",
+        "attribution": "Source: BIS, consumer prices",
         "sample": false,
         "stale": false
       },
@@ -3439,21 +3439,21 @@
       "Your savings certificates and bank deposits now pay rates closer to inflation."
     ],
     "stats": {
-      "inflation": 10.0,
+      "inflation": 8.3,
       "policyRate": 10,
-      "unemployment": 4.6,
-      "fxYoY": -1
+      "unemployment": 3.8,
+      "fxYoY": -1.2
     },
     "nameIn": "Bangladesh",
     "moodReason": "Inflation is slowing, but food remains expensive and high interest rates keep borrowing costly.",
     "stats_meta": {
       "inflation": {
-        "value": 10.0,
-        "period": "2025",
+        "value": 8.3,
+        "period": "2026-09",
         "asOf": "2026-12-17",
-        "source": "IMF World Economic Outlook",
-        "url": "https://www.imf.org/external/datamapper/PCPIPCH@WEO",
-        "attribution": "Source: International Monetary Fund, World Economic Outlook",
+        "source": "International Monetary Fund",
+        "url": "https://data.imf.org/en/datasets/IMF.STA:CPI",
+        "attribution": "Source: International Monetary Fund, Consumer Price Index",
         "sample": false,
         "stale": false
       },
@@ -3468,23 +3468,23 @@
         "stale": false
       },
       "unemployment": {
-        "value": 4.6,
-        "period": null,
-        "asOf": null,
-        "source": null,
-        "url": null,
-        "attribution": null,
-        "sample": true,
+        "value": 3.8,
+        "period": "2025",
+        "asOf": "2026-12-17",
+        "source": "World Bank",
+        "url": "https://data.worldbank.org/indicator/SL.UEM.TOTL.ZS",
+        "attribution": "Source: World Bank, World Development Indicators (CC BY 4.0)",
+        "sample": false,
         "stale": false
       },
       "fxYoY": {
-        "value": -1,
-        "period": null,
-        "asOf": null,
-        "source": null,
-        "url": null,
-        "attribution": null,
-        "sample": true,
+        "value": -1.2,
+        "period": "2026-10",
+        "asOf": "2026-12-17",
+        "source": "Bank for International Settlements",
+        "url": "https://data.bis.org/topics/XRU",
+        "attribution": "Source: BIS, US dollar exchange rates",
+        "sample": false,
         "stale": false
       }
     },
@@ -3573,7 +3573,7 @@
       "Your pay rise this year may be smaller as employers have less pressure to compete."
     ],
     "stats": {
-      "inflation": 2.8,
+      "inflation": 3.7,
       "policyRate": 2.75,
       "unemployment": 5.3,
       "fxYoY": -2.1
@@ -3582,12 +3582,12 @@
     "moodReason": "Unemployment is at a nine-year high, making jobs harder to find for many workers.",
     "stats_meta": {
       "inflation": {
-        "value": 2.8,
-        "period": "2025",
+        "value": 3.7,
+        "period": "2026-09",
         "asOf": "2026-12-17",
-        "source": "IMF World Economic Outlook",
-        "url": "https://www.imf.org/external/datamapper/PCPIPCH@WEO",
-        "attribution": "Source: International Monetary Fund, World Economic Outlook",
+        "source": "Bank for International Settlements",
+        "url": "https://data.bis.org/topics/CPI",
+        "attribution": "Source: BIS, consumer prices",
         "sample": false,
         "stale": false
       },
@@ -3640,7 +3640,7 @@
       "Your delivery and transport fares could rise slightly if operators pass on fuel costs."
     ],
     "stats": {
-      "inflation": 1.4,
+      "inflation": 1.9,
       "policyRate": 2.75,
       "unemployment": 3.0,
       "fxYoY": 1.5
@@ -3649,12 +3649,12 @@
     "moodReason": "Lower-income drivers keep cheaper petrol, but others now pay more at the pump.",
     "stats_meta": {
       "inflation": {
-        "value": 1.4,
-        "period": "2025",
+        "value": 1.9,
+        "period": "2026-10",
         "asOf": "2026-12-17",
-        "source": "IMF World Economic Outlook",
-        "url": "https://www.imf.org/external/datamapper/PCPIPCH@WEO",
-        "attribution": "Source: International Monetary Fund, World Economic Outlook",
+        "source": "International Monetary Fund",
+        "url": "https://data.imf.org/en/datasets/IMF.STA:CPI",
+        "attribution": "Source: International Monetary Fund, Consumer Price Index",
         "sample": false,
         "stale": false
       },
