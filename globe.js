@@ -58,7 +58,7 @@ export async function createGlobe(o) {
     vertexShader: `varying vec3 vN; varying vec3 vV;
       void main(){ vec4 mv = modelViewMatrix*vec4(position,1.0); vN = normalize(normalMatrix*normal); vV = normalize(-mv.xyz); gl_Position = projectionMatrix*mv; }`,
     fragmentShader: `varying vec3 vN; varying vec3 vV;
-      void main(){ float f = pow(1.0 - max(dot(vN, vV), 0.0), 2.5) * 0.55; gl_FragColor = vec4(vec3(0.0235,0.0784,0.102) + vec3(0.184,0.839,0.788) * f, 1.0); }`,
+      void main(){ float f = pow(1.0 - max(dot(vN, vV), 0.0), 2.5) * 0.12; gl_FragColor = vec4(vec3(0.0235,0.0784,0.102) + vec3(0.184,0.839,0.788) * f, 1.0); }`,
   }));
   sphere.renderOrder = 0;
   globe.add(sphere);
@@ -71,7 +71,7 @@ export async function createGlobe(o) {
     side: THREE.BackSide, blending: THREE.AdditiveBlending, transparent: true, depthWrite: false,
   }));
   atmo.renderOrder = 1;
-  scene.add(atmo); // not in the tilted group: it is symmetric
+  // no glowing halo (calm design): the atmosphere is built but not shown
 
   /* ---------- graticule (every 15°) ---------- */
   {
@@ -192,7 +192,7 @@ export async function createGlobe(o) {
       void main(){
         float d = length(vUv - 0.5) * 2.0;
         float core = 1.0 - smoothstep(0.4 - 2.0 / vPx, 0.4, d);
-        float halo = 0.35 * pow(max(0.0, 1.0 - d), 2.0);
+        float halo = 0.12 * pow(max(0.0, 1.0 - d), 2.0);
         vec3 c = mix(vec3(0.184,0.839,0.788), vec3(0.788,1.0,0.976), core);
         float a = max(core, halo) * smoothstep(0.05, 0.2, vFace);
         if (a < 0.003) discard;
@@ -220,7 +220,7 @@ export async function createGlobe(o) {
 
   /* ---------- stars (768 and up, static) ---------- */
   let stars = null;
-  if (!small()) {
+  if (false) { // no stars (calm design)
     const v = [];
     for (let i = 0; i < 300; i++) { const u = Math.random() * 2 - 1, t = Math.random() * Math.PI * 2, r = Math.sqrt(1 - u * u); v.push(30 * r * Math.cos(t), 30 * u, 30 * r * Math.sin(t) - 10); }
     const g = new THREE.BufferGeometry(); g.setAttribute('position', new THREE.Float32BufferAttribute(v, 3));
