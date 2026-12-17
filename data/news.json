@@ -97,32 +97,74 @@
   ],
   "markets": [
     {
-      "label": "Shares worldwide",
-      "value": "4,460",
-      "change": 0.3,
-      "note": "Big company shares up a little; good for pensions",
-      "term": "Stock index"
-    },
-    {
+      "id": "oil",
       "label": "Oil (a barrel)",
-      "value": "$66.20",
-      "change": -0.6,
-      "note": "Oil cheaper; fuel prices stay steady",
-      "term": "Inflation"
+      "value": "$95.30",
+      "change": -23.8,
+      "changePeriod": "month",
+      "note": "Oil cheaper than last month; fuel prices may ease",
+      "term": "Inflation",
+      "asOf": "2026-11",
+      "prev": 125.0,
+      "prevAsOf": "2026-10",
+      "source": "World Bank Commodity Price Data (The Pink Sheet)",
+      "url": "https://www.worldbank.org/en/research/commodity-markets",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "sample": false,
+      "stale": false
     },
     {
+      "id": "us10y",
       "label": "US long-term loan cost",
-      "value": "4.08%",
-      "change": -0.5,
-      "note": "Mortgage rates may ease slightly",
-      "term": "Bond yield"
+      "value": "4.90%",
+      "change": 1.2,
+      "changePeriod": "day",
+      "note": "US long-term borrowing dearer; mortgage rates may edge up",
+      "term": "Bond yield",
+      "asOf": "2026-12-16",
+      "prev": 4.84,
+      "prevAsOf": "2026-12-15",
+      "source": "US Treasury (daily par yield curve)",
+      "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve",
+      "license": "Public domain (US government work)",
+      "sample": false,
+      "stale": false,
+      "changePoints": 0.06
     },
     {
+      "id": "eur_usd",
       "label": "1 euro in dollars",
-      "value": "1.172",
+      "value": "1.0704",
+      "change": -0.3,
+      "changePeriod": "day",
+      "note": "Euro buys a bit less in dollars",
+      "term": "Exchange rate",
+      "asOf": "2026-12-16",
+      "prev": 1.0733,
+      "prevAsOf": "2026-12-15",
+      "source": "European Central Bank (euro reference rates)",
+      "url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html",
+      "license": "Free to reuse with the source named",
+      "sample": false,
+      "stale": false
+    },
+    {
+      "id": "eur_gbp",
+      "label": "1 euro in pounds",
+      "value": "0.83885",
       "change": 0.2,
-      "note": "Euro buys a bit more in dollars",
-      "term": "Exchange rate"
+      "changePeriod": "day",
+      "note": "Euro buys a bit more in pounds",
+      "term": "Exchange rate",
+      "asOf": "2026-12-16",
+      "prev": 0.83685,
+      "prevAsOf": "2026-12-15",
+      "source": "European Central Bank (euro reference rates)",
+      "url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html",
+      "license": "Free to reuse with the source named",
+      "sample": false,
+      "stale": false
     }
   ],
   "glossary": [
@@ -206,5 +248,7 @@
       "term": "Energy price cap",
       "def": "A limit set by the regulator on the prices suppliers can charge households on standard energy deals."
     }
-  ]
+  ],
+  "marketsSample": false,
+  "marketsUpdatedAt": "2026-12-17T11:47:56+00:00"
 }

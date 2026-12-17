@@ -1,1267 +1,3695 @@
 [
- {
-  "iso_n3": "840",
-  "name": "United States",
-  "region": "North America",
-  "currency": "USD",
-  "topic": "Rates",
-  "mood": "mixed",
-  "headline": "Federal Reserve trims rates slightly as job growth cools",
-  "summary": "The central bank lowered its main interest rate by a quarter point to a range centred near 3.6%. Hiring has slowed and unemployment edged up, while inflation remains a little above the 2% goal, so officials signalled further cuts will be gradual.",
-  "impacts": [
-   "Your credit card and variable loan rates may dip slightly over the next billing cycles.",
-   "If you hold savings in a high-yield account, expect the interest you earn to drift lower.",
-   "If you are job hunting, openings are fewer than last year, so searches may take longer."
-  ],
-  "stats": {
-   "inflation": 2.7,
-   "policyRate": 3.6,
-   "unemployment": 4.4,
-   "fxYoY": 0
+  {
+    "iso_n3": "840",
+    "name": "United States",
+    "region": "North America",
+    "currency": "USD",
+    "topic": "Rates",
+    "mood": "mixed",
+    "headline": "Federal Reserve trims rates slightly as job growth cools",
+    "summary": "The central bank lowered its main interest rate by a quarter point to a range centred near 3.6%. Hiring has slowed and unemployment edged up, while inflation remains a little above the 2% goal, so officials signalled further cuts will be gradual.",
+    "impacts": [
+      "Your credit card and variable loan rates may dip slightly over the next billing cycles.",
+      "If you hold savings in a high-yield account, expect the interest you earn to drift lower.",
+      "If you are job hunting, openings are fewer than last year, so searches may take longer."
+    ],
+    "stats": {
+      "inflation": 3.7,
+      "policyRate": 3.875,
+      "unemployment": 4.0,
+      "fxYoY": 0.0
+    },
+    "nameIn": "the United States",
+    "moodReason": "Loan rates may dip a little, but savings earn less and job searches may take longer.",
+    "stats_meta": {
+      "inflation": {
+        "value": 3.7,
+        "period": "2026-11",
+        "asOf": "2026-12-17",
+        "source": "OECD",
+        "url": "https://data-explorer.oecd.org/",
+        "attribution": "Source: OECD Data Explorer (CC BY 4.0)",
+        "sample": false,
+        "stale": false
+      },
+      "policyRate": {
+        "value": 3.875,
+        "period": "2026-11",
+        "asOf": "2026-12-17",
+        "source": "Bank for International Settlements",
+        "url": "https://data.bis.org/topics/CBPOL",
+        "attribution": "Source: BIS, central bank policy rates",
+        "sample": false,
+        "stale": false
+      },
+      "unemployment": {
+        "value": 4.0,
+        "period": "2026-11",
+        "asOf": "2026-12-17",
+        "source": "OECD",
+        "url": "https://data-explorer.oecd.org/",
+        "attribution": "Source: OECD Data Explorer (CC BY 4.0)",
+        "sample": false,
+        "stale": false
+      },
+      "fxYoY": {
+        "value": 0.0,
+        "period": null,
+        "asOf": "2026-12-17",
+        "source": "By definition",
+        "url": null,
+        "attribution": null,
+        "sample": false,
+        "stale": false,
+        "note": "The US dollar is the currency others are compared with, so its change is 0."
+      }
+    },
+    "statsAsOf": "2026-12-17",
+    "statsSample": false
   },
-  "nameIn": "the United States",
-  "moodReason": "Loan rates may dip a little, but savings earn less and job searches may take longer."
- },
- {
-  "iso_n3": "124",
-  "name": "Canada",
-  "region": "North America",
-  "currency": "CAD",
-  "topic": "Housing",
-  "mood": "positive",
-  "headline": "Lower borrowing costs ease the squeeze for Canadian mortgage renewals",
-  "summary": "Many households renewing five-year mortgages this year are seeing smaller payment jumps than feared, after the Bank of Canada held its rate at 2.25%. Home prices are roughly flat nationally, and rents in large cities have eased as new rental buildings open.",
-  "impacts": [
-   "If your mortgage renews soon, your new payment may rise less than you budgeted for.",
-   "If you rent in a big city, you may have more room to negotiate on price.",
-   "Your savings account interest is likely to stay modest while rates are this low."
-  ],
-  "stats": {
-   "inflation": 2.2,
-   "policyRate": 2.25,
-   "unemployment": 6.8,
-   "fxYoY": 1.5
+  {
+    "iso_n3": "124",
+    "name": "Canada",
+    "region": "North America",
+    "currency": "CAD",
+    "topic": "Housing",
+    "mood": "positive",
+    "headline": "Lower borrowing costs ease the squeeze for Canadian mortgage renewals",
+    "summary": "Many households renewing five-year mortgages this year are seeing smaller payment jumps than feared, after the Bank of Canada held its rate at 2.25%. Home prices are roughly flat nationally, and rents in large cities have eased as new rental buildings open.",
+    "impacts": [
+      "If your mortgage renews soon, your new payment may rise less than you budgeted for.",
+      "If you rent in a big city, you may have more room to negotiate on price.",
+      "Your savings account interest is likely to stay modest while rates are this low."
+    ],
+    "stats": {
+      "inflation": 2.4,
+      "policyRate": 2.5,
+      "unemployment": 6.4,
+      "fxYoY": -1.0
+    },
+    "nameIn": "Canada",
+    "moodReason": "Mortgage renewals cost less than feared and big-city rents have eased, giving many households more breathing room.",
+    "stats_meta": {
+      "inflation": {
+        "value": 2.4,
+        "period": "2026-11",
+        "asOf": "2026-12-17",
+        "source": "OECD",
+        "url": "https://data-explorer.oecd.org/",
+        "attribution": "Source: OECD Data Explorer (CC BY 4.0)",
+        "sample": false,
+        "stale": false
+      },
+      "policyRate": {
+        "value": 2.5,
+        "period": "2026-11",
+        "asOf": "2026-12-17",
+        "source": "Bank for International Settlements",
+        "url": "https://data.bis.org/topics/CBPOL",
+        "attribution": "Source: BIS, central bank policy rates",
+        "sample": false,
+        "stale": false
+      },
+      "unemployment": {
+        "value": 6.4,
+        "period": "2026-11",
+        "asOf": "2026-12-17",
+        "source": "OECD",
+        "url": "https://data-explorer.oecd.org/",
+        "attribution": "Source: OECD Data Explorer (CC BY 4.0)",
+        "sample": false,
+        "stale": false
+      },
+      "fxYoY": {
+        "value": -1.0,
+        "period": "2026-11",
+        "asOf": "2026-12-17",
+        "source": "European Central Bank",
+        "url": "https://data.ecb.europa.eu/data/datasets/EXR",
+        "attribution": "Source: ECB euro foreign exchange reference rates",
+        "sample": false,
+        "stale": false
+      }
+    },
+    "statsAsOf": "2026-12-17",
+    "statsSample": false
   },
-  "nameIn": "Canada",
-  "moodReason": "Mortgage renewals cost less than feared and big-city rents have eased, giving many households more breathing room."
- },
- {
-  "iso_n3": "484",
-  "name": "Mexico",
-  "region": "North America",
-  "currency": "MXN",
-  "topic": "Trade",
-  "mood": "mixed",
-  "headline": "Factory exports hold steady as North American trade rules are reviewed",
-  "summary": "Manufacturing exports to the United States, led by cars and electronics, were roughly flat this year while governments review the regional trade agreement. Supporters say firms keep moving production to Mexico; critics say uncertainty over tariffs is delaying some new factory investment.",
-  "impacts": [
-   "If you work in a northern export factory, overtime may stay limited until trade terms are clearer.",
-   "Your imported goods may cost a little more if the peso weakens further.",
-   "Your loan rates could fall gradually, as the central bank has cut its rate to 6.5%."
-  ],
-  "stats": {
-   "inflation": 3.8,
-   "policyRate": 6.5,
-   "unemployment": 2.7,
-   "fxYoY": -2
+  {
+    "iso_n3": "484",
+    "name": "Mexico",
+    "region": "North America",
+    "currency": "MXN",
+    "topic": "Trade",
+    "mood": "mixed",
+    "headline": "Factory exports hold steady as North American trade rules are reviewed",
+    "summary": "Manufacturing exports to the United States, led by cars and electronics, were roughly flat this year while governments review the regional trade agreement. Supporters say firms keep moving production to Mexico; critics say uncertainty over tariffs is delaying some new factory investment.",
+    "impacts": [
+      "If you work in a northern export factory, overtime may stay limited until trade terms are clearer.",
+      "Your imported goods may cost a little more if the peso weakens further.",
+      "Your loan rates could fall gradually, as the central bank has cut its rate to 6.5%."
+    ],
+    "stats": {
+      "inflation": 3.8,
+      "policyRate": 6.25,
+      "unemployment": 2.9,
+      "fxYoY": -2.6
+    },
+    "nameIn": "Mexico",
+    "moodReason": "Factory exports are steady, but the trade rules review leaves some jobs and pay uncertain for now.",
+    "stats_meta": {
+      "inflation": {
+        "value": 3.8,
+        "period": "2025",
+        "asOf": "2026-12-17",
+        "source": "IMF World Economic Outlook",
+        "url": "https://www.imf.org/external/datamapper/PCPIPCH@WEO",
+        "attribution": "Source: International Monetary Fund, World Economic Outlook",
+        "sample": false,
+        "stale": false
+      },
+      "policyRate": {
+        "value": 6.25,
+        "period": "2026-11",
+        "asOf": "2026-12-17",
+        "source": "Bank for International Settlements",
+        "url": "https://data.bis.org/topics/CBPOL",
+        "attribution": "Source: BIS, central bank policy rates",
+        "sample": false,
+        "stale": false
+      },
+      "unemployment": {
+        "value": 2.9,
+        "period": "2026-10",
+        "asOf": "2026-12-17",
+        "source": "OECD",
+        "url": "https://data-explorer.oecd.org/",
+        "attribution": "Source: OECD Data Explorer (CC BY 4.0)",
+        "sample": false,
+        "stale": false
+      },
+      "fxYoY": {
+        "value": -2.6,
+        "period": "2026-11",
+        "asOf": "2026-12-17",
+        "source": "European Central Bank",
+        "url": "https://data.ecb.europa.eu/data/datasets/EXR",
+        "attribution": "Source: ECB euro foreign exchange reference rates",
+        "sample": false,
+        "stale": false
+      }
+    },
+    "statsAsOf": "2026-12-17",
+    "statsSample": false
   },
-  "nameIn": "Mexico",
-  "moodReason": "Factory exports are steady, but the trade rules review leaves some jobs and pay uncertain for now."
- },
- {
-  "iso_n3": "192",
-  "name": "Cuba",
-  "region": "North America",
-  "currency": "CUP",
-  "topic": "Energy",
-  "mood": "negative",
-  "headline": "Fuel shortages keep power cuts and prices high across Cuba",
-  "summary": "Ageing power plants and limited fuel imports continue to cause daily blackouts in many provinces. Shortages push up prices for food and transport, and the peso keeps losing value on the informal market, where many everyday goods are priced.",
-  "impacts": [
-   "Your food may spoil more often during long power cuts, adding to grocery costs.",
-   "If you are paid in pesos, your wages buy noticeably less than a year ago.",
-   "Your bus or shared-taxi fares may rise again as fuel stays scarce and costly."
-  ],
-  "stats": {
-   "inflation": 20,
-   "policyRate": 2.5,
-   "unemployment": 1.5,
-   "fxYoY": -15
+  {
+    "iso_n3": "192",
+    "name": "Cuba",
+    "region": "North America",
+    "currency": "CUP",
+    "topic": "Energy",
+    "mood": "negative",
+    "headline": "Fuel shortages keep power cuts and prices high across Cuba",
+    "summary": "Ageing power plants and limited fuel imports continue to cause daily blackouts in many provinces. Shortages push up prices for food and transport, and the peso keeps losing value on the informal market, where many everyday goods are priced.",
+    "impacts": [
+      "Your food may spoil more often during long power cuts, adding to grocery costs.",
+      "If you are paid in pesos, your wages buy noticeably less than a year ago.",
+      "Your bus or shared-taxi fares may rise again as fuel stays scarce and costly."
+    ],
+    "stats": {
+      "inflation": 20,
+      "policyRate": 2.5,
+      "unemployment": 1.5,
+      "fxYoY": -15
+    },
+    "nameIn": "Cuba",
+    "moodReason": "Daily power cuts and fuel shortages push up food and transport prices, stretching household budgets further.",
+    "stats_meta": {
+      "inflation": {
+        "value": 20,
+        "period": null,
+        "asOf": null,
+        "source": null,
+        "url": null,
+        "attribution": null,
+        "sample": true,
+        "stale": false
+      },
+      "policyRate": {
+        "value": 2.5,
+        "period": null,
+        "asOf": null,
+        "source": null,
+        "url": null,
+        "attribution": null,
+        "sample": true,
+        "stale": false
+      },
+      "unemployment": {
+        "value": 1.5,
+        "period": null,
+        "asOf": null,
+        "source": null,
+        "url": null,
+        "attribution": null,
+        "sample": true,
+        "stale": false
+      },
+      "fxYoY": {
+        "value": -15,
+        "period": null,
+        "asOf": null,
+        "source": null,
+        "url": null,
+        "attribution": null,
+        "sample": true,
+        "stale": false
+      }
+    },
+    "statsAsOf": null,
+    "statsSample": true
   },
-  "nameIn": "Cuba",
-  "moodReason": "Daily power cuts and fuel shortages push up food and transport prices, stretching household budgets further."
- },
- {
-  "iso_n3": "320",
-  "name": "Guatemala",
-  "region": "North America",
-  "currency": "GTQ",
-  "topic": "Remittances",
-  "mood": "positive",
-  "headline": "Remittances to Guatemala reach another record despite new US fee",
-  "summary": "Money sent home by Guatemalans working abroad, mostly in the United States, rose about 6% this year to nearly a fifth of the economy. A new 1% US tax on cash transfers led many senders to switch to bank and app transfers instead.",
-  "impacts": [
-   "If your family receives money from abroad, a bank or app transfer may avoid the new 1% US tax on cash transfers.",
-   "Your household spending power stays supported, as the quetzal remains stable against the dollar.",
-   "Your loan rates are likely to stay about the same, as the central bank held its rate at 3.75%."
-  ],
-  "stats": {
-   "inflation": 2,
-   "policyRate": 3.75,
-   "unemployment": 2.5,
-   "fxYoY": 0.3
+  {
+    "iso_n3": "320",
+    "name": "Guatemala",
+    "region": "North America",
+    "currency": "GTQ",
+    "topic": "Remittances",
+    "mood": "positive",
+    "headline": "Remittances to Guatemala reach another record despite new US fee",
+    "summary": "Money sent home by Guatemalans working abroad, mostly in the United States, rose about 6% this year to nearly a fifth of the economy. A new 1% US tax on cash transfers led many senders to switch to bank and app transfers instead.",
+    "impacts": [
+      "If your family receives money from abroad, a bank or app transfer may avoid the new 1% US tax on cash transfers.",
+      "Your household spending power stays supported, as the quetzal remains stable against the dollar.",
+      "Your loan rates are likely to stay about the same, as the central bank held its rate at 3.75%."
+    ],
+    "stats": {
+      "inflation": 1.6,
+      "policyRate": 3.75,
+      "unemployment": 2.5,
+      "fxYoY": 0.3
+    },
+    "nameIn": "Guatemala",
+    "moodReason": "Record money sent home from abroad supports family spending, even with a small new US transfer fee.",
+    "stats_meta": {
+      "inflation": {
+        "value": 1.6,
+        "period": "2025",
+        "asOf": "2026-12-17",
+        "source": "IMF World Economic Outlook",
+        "url": "https://www.imf.org/external/datamapper/PCPIPCH@WEO",
+        "attribution": "Source: International Monetary Fund, World Economic Outlook",
+        "sample": false,
+        "stale": false
+      },
+      "policyRate": {
+        "value": 3.75,
+        "period": null,
+        "asOf": null,
+        "source": null,
+        "url": null,
+        "attribution": null,
+        "sample": true,
+        "stale": false
+      },
+      "unemployment": {
+        "value": 2.5,
+        "period": null,
+        "asOf": null,
+        "source": null,
+        "url": null,
+        "attribution": null,
+        "sample": true,
+        "stale": false
+      },
+      "fxYoY": {
+        "value": 0.3,
+        "period": null,
+        "asOf": null,
+        "source": null,
+        "url": null,
+        "attribution": null,
+        "sample": true,
+        "stale": false
+      }
+    },
+    "statsAsOf": "2026-12-17",
+    "statsSample": true
   },
-  "nameIn": "Guatemala",
-  "moodReason": "Record money sent home from abroad supports family spending, even with a small new US transfer fee."
- },
- {
-  "iso_n3": "214",
-  "name": "Dominican Republic",
-  "region": "North America",
-  "currency": "DOP",
-  "topic": "Wages",
-  "mood": "mixed",
-  "headline": "Dominican minimum wage rises as tourism keeps jobs growing",
-  "summary": "A new minimum wage increase for private-sector workers takes effect in stages, after talks between employers, unions and the government. Supporters say pay has lagged living costs; critics say small businesses may hire fewer people. Record tourist arrivals continue to support jobs.",
-  "impacts": [
-   "If you earn the minimum wage, your monthly pay rises in steps over the coming year.",
-   "Your imported goods and fuel may cost slightly more as the peso slowly weakens.",
-   "If you work in hotels or restaurants, demand for staff remains strong this season."
-  ],
-  "stats": {
-   "inflation": 3.7,
-   "policyRate": 5.25,
-   "unemployment": 5,
-   "fxYoY": -3.5
+  {
+    "iso_n3": "214",
+    "name": "Dominican Republic",
+    "region": "North America",
+    "currency": "DOP",
+    "topic": "Wages",
+    "mood": "mixed",
+    "headline": "Dominican minimum wage rises as tourism keeps jobs growing",
+    "summary": "A new minimum wage increase for private-sector workers takes effect in stages, after talks between employers, unions and the government. Supporters say pay has lagged living costs; critics say small businesses may hire fewer people. Record tourist arrivals continue to support jobs.",
+    "impacts": [
+      "If you earn the minimum wage, your monthly pay rises in steps over the coming year.",
+      "Your imported goods and fuel may cost slightly more as the peso slowly weakens.",
+      "If you work in hotels or restaurants, demand for staff remains strong this season."
+    ],
+    "stats": {
+      "inflation": 3.9,
+      "policyRate": 5.25,
+      "unemployment": 5.3,
+      "fxYoY": -3.5
+    },
+    "nameIn": "the Dominican Republic",
+    "moodReason": "Minimum pay is rising and tourism jobs are growing, but some small employers may find higher wages hard.",
+    "stats_meta": {
+      "inflation": {
+        "value": 3.9,
+        "period": "2025",
+        "asOf": "2026-12-17",
+        "source": "IMF World Economic Outlook",
+        "url": "https://www.imf.org/external/datamapper/PCPIPCH@WEO",
+        "attribution": "Source: International Monetary Fund, World Economic Outlook",
+        "sample": false,
+        "stale": false
+      },
+      "policyRate": {
+        "value": 5.25,
+        "period": null,
+        "asOf": null,
+        "source": null,
+        "url": null,
+        "attribution": null,
+        "sample": true,
+        "stale": false
+      },
+      "unemployment": {
+        "value": 5.3,
+        "period": "2025",
+        "asOf": "2026-12-17",
+        "source": "IMF World Economic Outlook",
+        "url": "https://www.imf.org/external/datamapper/LUR@WEO",
+        "attribution": "Source: International Monetary Fund, World Economic Outlook",
+        "sample": false,
+        "stale": false
+      },
+      "fxYoY": {
+        "value": -3.5,
+        "period": null,
+        "asOf": null,
+        "source": null,
+        "url": null,
+        "attribution": null,
+        "sample": true,
+        "stale": false
+      }
+    },
+    "statsAsOf": "2026-12-17",
+    "statsSample": true
   },
-  "nameIn": "the Dominican Republic",
-  "moodReason": "Minimum pay is rising and tourism jobs are growing, but some small employers may find higher wages hard."
- },
- {
-  "iso_n3": "076",
-  "name": "Brazil",
-  "region": "South America",
-  "currency": "BRL",
-  "topic": "Rates",
-  "mood": "positive",
-  "headline": "Brazil's central bank trims rates again as inflation cools",
-  "summary": "Brazil's central bank cut its main interest rate, the Selic, by half a point to 12.5%. Inflation has eased toward the 3% target. Supporters say cheaper credit will help households, while critics say the cut is too fast given high government spending.",
-  "impacts": [
-   "Your credit card and overdraft rates may fall slightly over the coming months, though they remain high.",
-   "If you have savings in fixed-income funds tied to the Selic, your returns will slowly shrink.",
-   "Your monthly payments on a new car or appliance loan could be a little cheaper in 2027."
-  ],
-  "stats": {
-   "inflation": 4.1,
-   "policyRate": 12.5,
-   "unemployment": 6.2,
-   "fxYoY": 2.4
+  {
+    "iso_n3": "076",
+    "name": "Brazil",
+    "region": "South America",
+    "currency": "BRL",
+    "topic": "Rates",
+    "mood": "positive",
+    "headline": "Brazil's central bank trims rates again as inflation cools",
+    "summary": "Brazil's central bank cut its main interest rate, the Selic, by half a point to 12.5%. Inflation has eased toward the 3% target. Supporters say cheaper credit will help households, while critics say the cut is too fast given high government spending.",
+    "impacts": [
+      "Your credit card and overdraft rates may fall slightly over the coming months, though they remain high.",
+      "If you have savings in fixed-income funds tied to the Selic, your returns will slowly shrink.",
+      "Your monthly payments on a new car or appliance loan could be a little cheaper in 2027."
+    ],
+    "stats": {
+      "inflation": 4.8,
+      "policyRate": 13.75,
+      "unemployment": 6.0,
+      "fxYoY": -5.7
+    },
+    "nameIn": "Brazil",
+    "moodReason": "Inflation is cooling and interest rates are falling, which can make loans and credit cheaper over time.",
+    "stats_meta": {
+      "inflation": {
+        "value": 4.8,
+        "period": "2026-11",
+        "asOf": "2026-12-17",
+        "source": "OECD",
+        "url": "https://data-explorer.oecd.org/",
+        "attribution": "Source: OECD Data Explorer (CC BY 4.0)",
+        "sample": false,
+        "stale": false
+      },
+      "policyRate": {
+        "value": 13.75,
+        "period": "2026-11",
+        "asOf": "2026-12-17",
+        "source": "Bank for International Settlements",
+        "url": "https://data.bis.org/topics/CBPOL",
+        "attribution": "Source: BIS, central bank policy rates",
+        "sample": false,
+        "stale": false
+      },
+      "unemployment": {
+        "value": 6.0,
+        "period": "2025",
+        "asOf": "2026-12-17",
+        "source": "IMF World Economic Outlook",
+        "url": "https://www.imf.org/external/datamapper/LUR@WEO",
+        "attribution": "Source: International Monetary Fund, World Economic Outlook",
+        "sample": false,
+        "stale": false
+      },
+      "fxYoY": {
+        "value": -5.7,
+        "period": "2026-11",
+        "asOf": "2026-12-17",
+        "source": "European Central Bank",
+        "url": "https://data.ecb.europa.eu/data/datasets/EXR",
+        "attribution": "Source: ECB euro foreign exchange reference rates",
+        "sample": false,
+        "stale": false
+      }
+    },
+    "statsAsOf": "2026-12-17",
+    "statsSample": false
   },
-  "nameIn": "Brazil",
-  "moodReason": "Inflation is cooling and interest rates are falling, which can make loans and credit cheaper over time."
- },
- {
-  "iso_n3": "032",
-  "name": "Argentina",
-  "region": "South America",
-  "currency": "ARS",
-  "topic": "Wages",
-  "mood": "mixed",
-  "headline": "Argentine wages edge ahead of prices for a sixth month",
-  "summary": "Official data show average registered wages rose slightly faster than prices in October, as monthly inflation held near 1.8%. Supporters credit tight spending controls; critics note informal workers and pensioners have recovered far less buying power.",
-  "impacts": [
-   "If you have a formal job, your paycheck may stretch a little further than it did a year ago.",
-   "If you work informally or live on a pension, your income may still lag behind rising rents and bills.",
-   "Your savings held in pesos still lose value each month, though more slowly than in previous years."
-  ],
-  "stats": {
-   "inflation": 22.5,
-   "policyRate": 28,
-   "unemployment": 7.1,
-   "fxYoY": -17.5
+  {
+    "iso_n3": "032",
+    "name": "Argentina",
+    "region": "South America",
+    "currency": "ARS",
+    "topic": "Wages",
+    "mood": "mixed",
+    "headline": "Argentine wages edge ahead of prices for a sixth month",
+    "summary": "Official data show average registered wages rose slightly faster than prices in October, as monthly inflation held near 1.8%. Supporters credit tight spending controls; critics note informal workers and pensioners have recovered far less buying power.",
+    "impacts": [
+      "If you have a formal job, your paycheck may stretch a little further than it did a year ago.",
+      "If you work informally or live on a pension, your income may still lag behind rising rents and bills.",
+      "Your savings held in pesos still lose value each month, though more slowly than in previous years."
+    ],
+    "stats": {
+      "inflation": 33.1,
+      "policyRate": 28,
+      "unemployment": 7.4,
+      "fxYoY": -17.5
+    },
+    "nameIn": "Argentina",
+    "moodReason": "Wages are rising slightly faster than prices, but monthly inflation is still high and gains remain small.",
+    "stats_meta": {
+      "inflation": {
+        "value": 33.1,
+        "period": "2026-10",
+        "asOf": "2026-12-17",
+        "source": "OECD",
+        "url": "https://data-explorer.oecd.org/",
+        "attribution": "Source: OECD Data Explorer (CC BY 4.0)",
+        "sample": false,
+        "stale": false
+      },
+      "policyRate": {
+        "value": 28,
+        "period": null,
+        "asOf": null,
+        "source": null,
+        "url": null,
+        "attribution": null,
+        "sample": true,
+        "stale": false
+      },
+      "unemployment": {
+        "value": 7.4,
+        "period": "2025",
+        "asOf": "2026-12-17",
+        "source": "IMF World Economic Outlook",
+        "url": "https://www.imf.org/external/datamapper/LUR@WEO",
+        "attribution": "Source: International Monetary Fund, World Economic Outlook",
+        "sample": false,
+        "stale": false
+      },
+      "fxYoY": {
+        "value": -17.5,
+        "period": null,
+        "asOf": null,
+        "source": null,
+        "url": null,
+        "attribution": null,
+        "sample": true,
+        "stale": false
+      }
+    },
+    "statsAsOf": "2026-12-17",
+    "statsSample": true
   },
-  "nameIn": "Argentina",
-  "moodReason": "Wages are rising slightly faster than prices, but monthly inflation is still high and gains remain small."
- },
- {
-  "iso_n3": "152",
-  "name": "Chile",
-  "region": "South America",
-  "currency": "CLP",
-  "topic": "Trade",
-  "mood": "positive",
-  "headline": "Copper exports lift Chile's trade surplus to a two-year high",
-  "summary": "Chile's trade surplus widened in November as copper prices stayed firm on global demand for power grids and electric vehicles. Copper makes up roughly half of the country's exports, so stronger sales support the peso and government revenue.",
-  "impacts": [
-   "Your imported goods, such as phones and clothing, could cost slightly less if the peso stays stronger.",
-   "If you work in mining regions like Antofagasta, your job security and bonuses may improve.",
-   "Your public services may benefit as higher copper revenue gives the government more room to spend."
-  ],
-  "stats": {
-   "inflation": 3.3,
-   "policyRate": 4.25,
-   "unemployment": 8.4,
-   "fxYoY": 3.1
+  {
+    "iso_n3": "152",
+    "name": "Chile",
+    "region": "South America",
+    "currency": "CLP",
+    "topic": "Trade",
+    "mood": "positive",
+    "headline": "Copper exports lift Chile's trade surplus to a two-year high",
+    "summary": "Chile's trade surplus widened in November as copper prices stayed firm on global demand for power grids and electric vehicles. Copper makes up roughly half of the country's exports, so stronger sales support the peso and government revenue.",
+    "impacts": [
+      "Your imported goods, such as phones and clothing, could cost slightly less if the peso stays stronger.",
+      "If you work in mining regions like Antofagasta, your job security and bonuses may improve.",
+      "Your public services may benefit as higher copper revenue gives the government more room to spend."
+    ],
+    "stats": {
+      "inflation": 4.2,
+      "policyRate": 4.5,
+      "unemployment": 9.9,
+      "fxYoY": 3.1
+    },
+    "nameIn": "Chile",
+    "moodReason": "Strong copper sales bring money into the economy, which can support jobs and a steadier peso.",
+    "stats_meta": {
+      "inflation": {
+        "value": 4.2,
+        "period": "2025",
+        "asOf": "2026-12-17",
+        "source": "IMF World Economic Outlook",
+        "url": "https://www.imf.org/external/datamapper/PCPIPCH@WEO",
+        "attribution": "Source: International Monetary Fund, World Economic Outlook",
+        "sample": false,
+        "stale": false
+      },
+      "policyRate": {
+        "value": 4.5,
+        "period": "2026-11",
+        "asOf": "2026-12-17",
+        "source": "Bank for International Settlements",
+        "url": "https://data.bis.org/topics/CBPOL",
+        "attribution": "Source: BIS, central bank policy rates",
+        "sample": false,
+        "stale": false
+      },
+      "unemployment": {
+        "value": 9.9,
+        "period": "2026-09",
+        "asOf": "2026-12-17",
+        "source": "OECD",
+        "url": "https://data-explorer.oecd.org/",
+        "attribution": "Source: OECD Data Explorer (CC BY 4.0)",
+        "sample": false,
+        "stale": false
+      },
+      "fxYoY": {
+        "value": 3.1,
+        "period": null,
+        "asOf": null,
+        "source": null,
+        "url": null,
+        "attribution": null,
+        "sample": true,
+        "stale": false
+      }
+    },
+    "statsAsOf": "2026-12-17",
+    "statsSample": true
   },
-  "nameIn": "Chile",
-  "moodReason": "Strong copper sales bring money into the economy, which can support jobs and a steadier peso."
- },
- {
-  "iso_n3": "170",
-  "name": "Colombia",
-  "region": "South America",
-  "currency": "COP",
-  "topic": "Remittances",
-  "mood": "positive",
-  "headline": "Money sent home to Colombia hits a record ahead of holidays",
-  "summary": "Remittances, money sent by Colombians working abroad, reached a record monthly total in November, mostly from the United States and Spain. They now bring in far more foreign income than coffee exports and help families cover everyday costs.",
-  "impacts": [
-   "If relatives abroad send you money, a slightly weaker peso means each dollar buys more at home.",
-   "Your household budget may get a seasonal boost in December if family transfers arrive early.",
-   "If you send money via transfer services, comparing fees could save you several percent per transfer."
-  ],
-  "stats": {
-   "inflation": 5.1,
-   "policyRate": 8.75,
-   "unemployment": 8.9,
-   "fxYoY": -2.2
+  {
+    "iso_n3": "170",
+    "name": "Colombia",
+    "region": "South America",
+    "currency": "COP",
+    "topic": "Remittances",
+    "mood": "positive",
+    "headline": "Money sent home to Colombia hits a record ahead of holidays",
+    "summary": "Remittances, money sent by Colombians working abroad, reached a record monthly total in November, mostly from the United States and Spain. They now bring in far more foreign income than coffee exports and help families cover everyday costs.",
+    "impacts": [
+      "If relatives abroad send you money, a slightly weaker peso means each dollar buys more at home.",
+      "Your household budget may get a seasonal boost in December if family transfers arrive early.",
+      "If you send money via transfer services, comparing fees could save you several percent per transfer."
+    ],
+    "stats": {
+      "inflation": 6.6,
+      "policyRate": 12.25,
+      "unemployment": 9.1,
+      "fxYoY": -2.2
+    },
+    "nameIn": "Colombia",
+    "moodReason": "Record money sent home from abroad gives many families extra spending power ahead of the holidays.",
+    "stats_meta": {
+      "inflation": {
+        "value": 6.6,
+        "period": "2026-11",
+        "asOf": "2026-12-17",
+        "source": "OECD",
+        "url": "https://data-explorer.oecd.org/",
+        "attribution": "Source: OECD Data Explorer (CC BY 4.0)",
+        "sample": false,
+        "stale": false
+      },
+      "policyRate": {
+        "value": 12.25,
+        "period": "2026-11",
+        "asOf": "2026-12-17",
+        "source": "Bank for International Settlements",
+        "url": "https://data.bis.org/topics/CBPOL",
+        "attribution": "Source: BIS, central bank policy rates",
+        "sample": false,
+        "stale": false
+      },
+      "unemployment": {
+        "value": 9.1,
+        "period": "2026-10",
+        "asOf": "2026-12-17",
+        "source": "OECD",
+        "url": "https://data-explorer.oecd.org/",
+        "attribution": "Source: OECD Data Explorer (CC BY 4.0)",
+        "sample": false,
+        "stale": false
+      },
+      "fxYoY": {
+        "value": -2.2,
+        "period": null,
+        "asOf": null,
+        "source": null,
+        "url": null,
+        "attribution": null,
+        "sample": true,
+        "stale": false
+      }
+    },
+    "statsAsOf": "2026-12-17",
+    "statsSample": true
   },
-  "nameIn": "Colombia",
-  "moodReason": "Record money sent home from abroad gives many families extra spending power ahead of the holidays."
- },
- {
-  "iso_n3": "604",
-  "name": "Peru",
-  "region": "South America",
-  "currency": "PEN",
-  "topic": "Food prices",
-  "mood": "mixed",
-  "headline": "Peru's food prices tick up as weather hits coastal harvests",
-  "summary": "Peru's statistics office reported a rise in Lima food prices in November, led by lemons, onions and chicken. Warmer coastal waters disrupted some harvests and fishing, though overall inflation remains low and within the central bank's target range.",
-  "impacts": [
-   "Your weekly market bill may rise slightly, especially for fresh produce and chicken.",
-   "If you buy staples like rice and potatoes, prices should stay broadly steady for now.",
-   "Your loan rates are unlikely to change, as the central bank sees the food price rise as temporary."
-  ],
-  "stats": {
-   "inflation": 2.1,
-   "policyRate": 4.25,
-   "unemployment": 6,
-   "fxYoY": 1.5
+  {
+    "iso_n3": "604",
+    "name": "Peru",
+    "region": "South America",
+    "currency": "PEN",
+    "topic": "Food prices",
+    "mood": "mixed",
+    "headline": "Peru's food prices tick up as weather hits coastal harvests",
+    "summary": "Peru's statistics office reported a rise in Lima food prices in November, led by lemons, onions and chicken. Warmer coastal waters disrupted some harvests and fishing, though overall inflation remains low and within the central bank's target range.",
+    "impacts": [
+      "Your weekly market bill may rise slightly, especially for fresh produce and chicken.",
+      "If you buy staples like rice and potatoes, prices should stay broadly steady for now.",
+      "Your loan rates are unlikely to change, as the central bank sees the food price rise as temporary."
+    ],
+    "stats": {
+      "inflation": 1.5,
+      "policyRate": 4.5,
+      "unemployment": 5.9,
+      "fxYoY": 1.5
+    },
+    "nameIn": "Peru",
+    "moodReason": "Some everyday foods cost more after weather hit harvests, though the rise may ease once crops recover.",
+    "stats_meta": {
+      "inflation": {
+        "value": 1.5,
+        "period": "2025",
+        "asOf": "2026-12-17",
+        "source": "IMF World Economic Outlook",
+        "url": "https://www.imf.org/external/datamapper/PCPIPCH@WEO",
+        "attribution": "Source: International Monetary Fund, World Economic Outlook",
+        "sample": false,
+        "stale": false
+      },
+      "policyRate": {
+        "value": 4.5,
+        "period": "2026-11",
+        "asOf": "2026-12-17",
+        "source": "Bank for International Settlements",
+        "url": "https://data.bis.org/topics/CBPOL",
+        "attribution": "Source: BIS, central bank policy rates",
+        "sample": false,
+        "stale": false
+      },
+      "unemployment": {
+        "value": 5.9,
+        "period": "2025",
+        "asOf": "2026-12-17",
+        "source": "IMF World Economic Outlook",
+        "url": "https://www.imf.org/external/datamapper/LUR@WEO",
+        "attribution": "Source: International Monetary Fund, World Economic Outlook",
+        "sample": false,
+        "stale": false
+      },
+      "fxYoY": {
+        "value": 1.5,
+        "period": null,
+        "asOf": null,
+        "source": null,
+        "url": null,
+        "attribution": null,
+        "sample": true,
+        "stale": false
+      }
+    },
+    "statsAsOf": "2026-12-17",
+    "statsSample": true
   },
-  "nameIn": "Peru",
-  "moodReason": "Some everyday foods cost more after weather hit harvests, though the rise may ease once crops recover."
- },
- {
-  "iso_n3": "862",
-  "name": "Venezuela",
-  "region": "South America",
-  "currency": "VES",
-  "topic": "Currency",
-  "mood": "negative",
-  "headline": "Venezuela's bolivar slides further as dollar supply tightens",
-  "summary": "The bolivar lost more value against the US dollar in November as fewer dollars from oil sales reached the local market. Prices for many goods are set in dollars, so a weaker bolivar quickly raises costs for people paid in local currency.",
-  "impacts": [
-   "If your salary is paid in bolivars, your buying power for food and medicine will likely keep falling.",
-   "Your shop prices may change weekly, so converting bolivars to goods quickly can protect your money.",
-   "If you receive dollars from family abroad, those funds will cover more of your household costs."
-  ],
-  "stats": {
-   "inflation": 150,
-   "policyRate": 55,
-   "unemployment": 7.5,
-   "fxYoY": -60
+  {
+    "iso_n3": "862",
+    "name": "Venezuela",
+    "region": "South America",
+    "currency": "VES",
+    "topic": "Currency",
+    "mood": "negative",
+    "headline": "Venezuela's bolivar slides further as dollar supply tightens",
+    "summary": "The bolivar lost more value against the US dollar in November as fewer dollars from oil sales reached the local market. Prices for many goods are set in dollars, so a weaker bolivar quickly raises costs for people paid in local currency.",
+    "impacts": [
+      "If your salary is paid in bolivars, your buying power for food and medicine will likely keep falling.",
+      "Your shop prices may change weekly, so converting bolivars to goods quickly can protect your money.",
+      "If you receive dollars from family abroad, those funds will cover more of your household costs."
+    ],
+    "stats": {
+      "inflation": 252.0,
+      "policyRate": 55,
+      "unemployment": 7.5,
+      "fxYoY": -60
+    },
+    "nameIn": "Venezuela",
+    "moodReason": "A weaker bolivar makes dollar-priced goods more expensive for people paid in local currency.",
+    "stats_meta": {
+      "inflation": {
+        "value": 252.0,
+        "period": "2025",
+        "asOf": "2026-12-17",
+        "source": "IMF World Economic Outlook",
+        "url": "https://www.imf.org/external/datamapper/PCPIPCH@WEO",
+        "attribution": "Source: International Monetary Fund, World Economic Outlook",
+        "sample": false,
+        "stale": false
+      },
+      "policyRate": {
+        "value": 55,
+        "period": null,
+        "asOf": null,
+        "source": null,
+        "url": null,
+        "attribution": null,
+        "sample": true,
+        "stale": false
+      },
+      "unemployment": {
+        "value": 7.5,
+        "period": null,
+        "asOf": null,
+        "source": null,
+        "url": null,
+        "attribution": null,
+        "sample": true,
+        "stale": false
+      },
+      "fxYoY": {
+        "value": -60,
+        "period": null,
+        "asOf": null,
+        "source": null,
+        "url": null,
+        "attribution": null,
+        "sample": true,
+        "stale": false
+      }
+    },
+    "statsAsOf": "2026-12-17",
+    "statsSample": true
   },
-  "nameIn": "Venezuela",
-  "moodReason": "A weaker bolivar makes dollar-priced goods more expensive for people paid in local currency."
- },
- {
-  "iso_n3": "826",
-  "name": "United Kingdom",
-  "region": "Europe",
-  "currency": "GBP",
-  "topic": "Rates",
-  "mood": "mixed",
-  "headline": "Bank of England trims interest rate as inflation edges lower",
-  "summary": "The Bank of England cut its main interest rate by a quarter point to 3.5%. Price rises are slowing, but the cost of services is coming down slowly, so the Bank signalled further cuts will be gradual.",
-  "impacts": [
-   "If you have a tracker mortgage, your monthly payment should fall slightly from next month.",
-   "Your easy-access savings rate is likely to drift lower, so it may be worth comparing accounts.",
-   "If you are remortgaging in 2027, fixed deals may be a little cheaper than this year."
-  ],
-  "stats": {
-   "inflation": 3,
-   "policyRate": 3.5,
-   "unemployment": 5,
-   "fxYoY": 1.5
+  {
+    "iso_n3": "826",
+    "name": "United Kingdom",
+    "region": "Europe",
+    "currency": "GBP",
+    "topic": "Rates",
+    "mood": "mixed",
+    "headline": "Bank of England trims interest rate as inflation edges lower",
+    "summary": "The Bank of England cut its main interest rate by a quarter point to 3.5%. Price rises are slowing, but the cost of services is coming down slowly, so the Bank signalled further cuts will be gradual.",
+    "impacts": [
+      "If you have a tracker mortgage, your monthly payment should fall slightly from next month.",
+      "Your easy-access savings rate is likely to drift lower, so it may be worth comparing accounts.",
+      "If you are remortgaging in 2027, fixed deals may be a little cheaper than this year."
+    ],
+    "stats": {
+      "inflation": 3.7,
+      "policyRate": 4.0,
+      "unemployment": 4.6,
+      "fxYoY": 0.8
+    },
+    "nameIn": "the UK",
+    "moodReason": "A small rate cut may lower some loan costs, but savings earn less and service prices fall slowly.",
+    "stats_meta": {
+      "inflation": {
+        "value": 3.7,
+        "period": "2026-10",
+        "asOf": "2026-12-17",
+        "source": "OECD",
+        "url": "https://data-explorer.oecd.org/",
+        "attribution": "Source: OECD Data Explorer (CC BY 4.0)",
+        "sample": false,
+        "stale": false
+      },
+      "policyRate": {
+        "value": 4.0,
+        "period": "2026-11",
+        "asOf": "2026-12-17",
+        "source": "Bank for International Settlements",
+        "url": "https://data.bis.org/topics/CBPOL",
+        "attribution": "Source: BIS, central bank policy rates",
+        "sample": false,
+        "stale": false
+      },
+      "unemployment": {
+        "value": 4.6,
+        "period": "2026-08",
+        "asOf": "2026-12-17",
+        "source": "OECD",
+        "url": "https://data-explorer.oecd.org/",
+        "attribution": "Source: OECD Data Explorer (CC BY 4.0)",
+        "sample": false,
+        "stale": false
+      },
+      "fxYoY": {
+        "value": 0.8,
+        "period": "2026-11",
+        "asOf": "2026-12-17",
+        "source": "European Central Bank",
+        "url": "https://data.ecb.europa.eu/data/datasets/EXR",
+        "attribution": "Source: ECB euro foreign exchange reference rates",
+        "sample": false,
+        "stale": false
+      }
+    },
+    "statsAsOf": "2026-12-17",
+    "statsSample": false
   },
-  "nameIn": "the UK",
-  "moodReason": "A small rate cut may lower some loan costs, but savings earn less and service prices fall slowly."
- },
- {
-  "iso_n3": "276",
-  "name": "Germany",
-  "region": "Europe",
-  "currency": "EUR",
-  "topic": "Jobs",
-  "mood": "negative",
-  "headline": "German factory jobs fall again as export orders stay weak",
-  "summary": "Manufacturing employment fell for a tenth straight quarter, the statistics office reported. Weaker demand abroad and high energy costs weigh on carmakers and machinery firms, while public spending on infrastructure and defence is beginning to support construction.",
-  "impacts": [
-   "If you work in manufacturing, your employer may be more likely to cut your hours under the short-time work scheme, where the state tops up part of the lost pay.",
-   "Your chances of a large pay rise in industry are lower than in public-sector or construction jobs.",
-   "If you are job hunting, construction and engineering services are hiring more than car factories."
-  ],
-  "stats": {
-   "inflation": 2.1,
-   "policyRate": 2,
-   "unemployment": 3.8,
-   "fxYoY": 2
+  {
+    "iso_n3": "276",
+    "name": "Germany",
+    "region": "Europe",
+    "currency": "EUR",
+    "topic": "Jobs",
+    "mood": "negative",
+    "headline": "German factory jobs fall again as export orders stay weak",
+    "summary": "Manufacturing employment fell for a tenth straight quarter, the statistics office reported. Weaker demand abroad and high energy costs weigh on carmakers and machinery firms, while public spending on infrastructure and defence is beginning to support construction.",
+    "impacts": [
+      "If you work in manufacturing, your employer may be more likely to cut your hours under the short-time work scheme, where the state tops up part of the lost pay.",
+      "Your chances of a large pay rise in industry are lower than in public-sector or construction jobs.",
+      "If you are job hunting, construction and engineering services are hiring more than car factories."
+    ],
+    "stats": {
+      "inflation": 2.7,
+      "policyRate": 2.5,
+      "unemployment": 4.1,
+      "fxYoY": -4.3
+    },
+    "nameIn": "Germany",
+    "moodReason": "Factory job losses continue as export orders stay weak, adding worry for workers in manufacturing regions.",
+    "stats_meta": {
+      "inflation": {
+        "value": 2.7,
+        "period": "2026-11",
+        "asOf": "2026-12-17",
+        "source": "Eurostat",
+        "url": "https://ec.europa.eu/eurostat/databrowser/view/prc_hicp_minr/default/table",
+        "attribution": "Source: Eurostat. © European Union",
+        "sample": false,
+        "stale": false
+      },
+      "policyRate": {
+        "value": 2.5,
+        "period": "2026-11",
+        "asOf": "2026-12-17",
+        "source": "Bank for International Settlements",
+        "url": "https://data.bis.org/topics/CBPOL",
+        "attribution": "Source: BIS, central bank policy rates",
+        "sample": false,
+        "stale": false,
+        "note": "Euro area rate set by the European Central Bank."
+      },
+      "unemployment": {
+        "value": 4.1,
+        "period": "2026-10",
+        "asOf": "2026-12-17",
+        "source": "Eurostat",
+        "url": "https://ec.europa.eu/eurostat/databrowser/view/une_rt_m/default/table",
+        "attribution": "Source: Eurostat. © European Union",
+        "sample": false,
+        "stale": false
+      },
+      "fxYoY": {
+        "value": -4.3,
+        "period": "2026-11",
+        "asOf": "2026-12-17",
+        "source": "European Central Bank",
+        "url": "https://data.ecb.europa.eu/data/datasets/EXR",
+        "attribution": "Source: ECB euro foreign exchange reference rates",
+        "sample": false,
+        "stale": false
+      }
+    },
+    "statsAsOf": "2026-12-17",
+    "statsSample": false
   },
-  "nameIn": "Germany",
-  "moodReason": "Factory job losses continue as export orders stay weak, adding worry for workers in manufacturing regions."
- },
- {
-  "iso_n3": "250",
-  "name": "France",
-  "region": "Europe",
-  "currency": "EUR",
-  "topic": "Savings",
-  "mood": "mixed",
-  "headline": "Livret A savings rate set to fall as inflation stays low",
-  "summary": "The rate on France's popular tax-free Livret A savings account is expected to drop in February, because it is linked to inflation and short-term interest rates. Inflation has stayed near 1%, among the lowest in the euro area.",
-  "impacts": [
-   "Your Livret A interest will likely shrink, earning less on the same balance next year.",
-   "Your savings still beat inflation slightly, so their buying power should hold up.",
-   "If you want higher returns, other products carry more risk or less easy access."
-  ],
-  "stats": {
-   "inflation": 1.2,
-   "policyRate": 2,
-   "unemployment": 7.6,
-   "fxYoY": 2
+  {
+    "iso_n3": "250",
+    "name": "France",
+    "region": "Europe",
+    "currency": "EUR",
+    "topic": "Savings",
+    "mood": "mixed",
+    "headline": "Livret A savings rate set to fall as inflation stays low",
+    "summary": "The rate on France's popular tax-free Livret A savings account is expected to drop in February, because it is linked to inflation and short-term interest rates. Inflation has stayed near 1%, among the lowest in the euro area.",
+    "impacts": [
+      "Your Livret A interest will likely shrink, earning less on the same balance next year.",
+      "Your savings still beat inflation slightly, so their buying power should hold up.",
+      "If you want higher returns, other products carry more risk or less easy access."
+    ],
+    "stats": {
+      "inflation": 3.1,
+      "policyRate": 2.5,
+      "unemployment": 8.3,
+      "fxYoY": -4.3
+    },
+    "nameIn": "France",
+    "moodReason": "Low inflation helps shoppers, but the popular Livret A savings account is expected to pay less from February.",
+    "stats_meta": {
+      "inflation": {
+        "value": 3.1,
+        "period": "2026-11",
+        "asOf": "2026-12-17",
+        "source": "Eurostat",
+        "url": "https://ec.europa.eu/eurostat/databrowser/view/prc_hicp_minr/default/table",
+        "attribution": "Source: Eurostat. © European Union",
+        "sample": false,
+        "stale": false
+      },
+      "policyRate": {
+        "value": 2.5,
+        "period": "2026-11",
+        "asOf": "2026-12-17",
+        "source": "Bank for International Settlements",
+        "url": "https://data.bis.org/topics/CBPOL",
+        "attribution": "Source: BIS, central bank policy rates",
+        "sample": false,
+        "stale": false,
+        "note": "Euro area rate set by the European Central Bank."
+      },
+      "unemployment": {
+        "value": 8.3,
+        "period": "2026-10",
+        "asOf": "2026-12-17",
+        "source": "Eurostat",
+        "url": "https://ec.europa.eu/eurostat/databrowser/view/une_rt_m/default/table",
+        "attribution": "Source: Eurostat. © European Union",
+        "sample": false,
+        "stale": false
+      },
+      "fxYoY": {
+        "value": -4.3,
+        "period": "2026-11",
+        "asOf": "2026-12-17",
+        "source": "European Central Bank",
+        "url": "https://data.ecb.europa.eu/data/datasets/EXR",
+        "attribution": "Source: ECB euro foreign exchange reference rates",
+        "sample": false,
+        "stale": false
+      }
+    },
+    "statsAsOf": "2026-12-17",
+    "statsSample": false
   },
-  "nameIn": "France",
-  "moodReason": "Low inflation helps shoppers, but the popular Livret A savings account is expected to pay less from February."
- },
- {
-  "iso_n3": "380",
-  "name": "Italy",
-  "region": "Europe",
-  "currency": "EUR",
-  "topic": "Wages",
-  "mood": "mixed",
-  "headline": "Italian wages grow faster than prices for a second year",
-  "summary": "Contracted wages rose about 3% this year, outpacing inflation of 1.6%, the statistics office said. Workers are slowly regaining buying power lost in 2022-23, though real pay remains below its level before the energy price shock.",
-  "impacts": [
-   "Your pay packet should stretch a little further at the supermarket than it did last year.",
-   "If your sector's national contract is up for renewal, a catch-up raise is likely to be negotiated.",
-   "Your household budget may still feel tight, as pay has not fully caught up with past price jumps."
-  ],
-  "stats": {
-   "inflation": 1.6,
-   "policyRate": 2,
-   "unemployment": 6,
-   "fxYoY": 2
+  {
+    "iso_n3": "380",
+    "name": "Italy",
+    "region": "Europe",
+    "currency": "EUR",
+    "topic": "Wages",
+    "mood": "mixed",
+    "headline": "Italian wages grow faster than prices for a second year",
+    "summary": "Contracted wages rose about 3% this year, outpacing inflation of 1.6%, the statistics office said. Workers are slowly regaining buying power lost in 2022-23, though real pay remains below its level before the energy price shock.",
+    "impacts": [
+      "Your pay packet should stretch a little further at the supermarket than it did last year.",
+      "If your sector's national contract is up for renewal, a catch-up raise is likely to be negotiated.",
+      "Your household budget may still feel tight, as pay has not fully caught up with past price jumps."
+    ],
+    "stats": {
+      "inflation": 5.6,
+      "policyRate": 2.5,
+      "unemployment": 6.5,
+      "fxYoY": -4.3
+    },
+    "nameIn": "Italy",
+    "moodReason": "Pay is rising faster than prices, though workers are still regaining buying power lost in earlier years.",
+    "stats_meta": {
+      "inflation": {
+        "value": 5.6,
+        "period": "2026-11",
+        "asOf": "2026-12-17",
+        "source": "Eurostat",
+        "url": "https://ec.europa.eu/eurostat/databrowser/view/prc_hicp_minr/default/table",
+        "attribution": "Source: Eurostat. © European Union",
+        "sample": false,
+        "stale": false
+      },
+      "policyRate": {
+        "value": 2.5,
+        "period": "2026-11",
+        "asOf": "2026-12-17",
+        "source": "Bank for International Settlements",
+        "url": "https://data.bis.org/topics/CBPOL",
+        "attribution": "Source: BIS, central bank policy rates",
+        "sample": false,
+        "stale": false,
+        "note": "Euro area rate set by the European Central Bank."
+      },
+      "unemployment": {
+        "value": 6.5,
+        "period": "2026-10",
+        "asOf": "2026-12-17",
+        "source": "Eurostat",
+        "url": "https://ec.europa.eu/eurostat/databrowser/view/une_rt_m/default/table",
+        "attribution": "Source: Eurostat. © European Union",
+        "sample": false,
+        "stale": false
+      },
+      "fxYoY": {
+        "value": -4.3,
+        "period": "2026-11",
+        "asOf": "2026-12-17",
+        "source": "European Central Bank",
+        "url": "https://data.ecb.europa.eu/data/datasets/EXR",
+        "attribution": "Source: ECB euro foreign exchange reference rates",
+        "sample": false,
+        "stale": false
+      }
+    },
+    "statsAsOf": "2026-12-17",
+    "statsSample": false
   },
-  "nameIn": "Italy",
-  "moodReason": "Pay is rising faster than prices, though workers are still regaining buying power lost in earlier years."
- },
- {
-  "iso_n3": "724",
-  "name": "Spain",
-  "region": "Europe",
-  "currency": "EUR",
-  "topic": "Housing",
-  "mood": "negative",
-  "headline": "Spanish rents keep climbing as housing supply lags demand",
-  "summary": "Average rents rose around 9% over the year, with the sharpest increases in Madrid, Barcelona and coastal cities. Population growth and strong jobs data drive demand; supporters of rent caps say they protect tenants, critics say they reduce supply.",
-  "impacts": [
-   "If you rent in a big city, your next renewal could bring a noticeably higher monthly payment.",
-   "Your chances of finding a flat may improve in smaller cities where rent rises are milder.",
-   "If you are buying, prices are rising too, so a larger deposit may be needed."
-  ],
-  "stats": {
-   "inflation": 2.6,
-   "policyRate": 2,
-   "unemployment": 10.3,
-   "fxYoY": 2
+  {
+    "iso_n3": "724",
+    "name": "Spain",
+    "region": "Europe",
+    "currency": "EUR",
+    "topic": "Housing",
+    "mood": "negative",
+    "headline": "Spanish rents keep climbing as housing supply lags demand",
+    "summary": "Average rents rose around 9% over the year, with the sharpest increases in Madrid, Barcelona and coastal cities. Population growth and strong jobs data drive demand; supporters of rent caps say they protect tenants, critics say they reduce supply.",
+    "impacts": [
+      "If you rent in a big city, your next renewal could bring a noticeably higher monthly payment.",
+      "Your chances of finding a flat may improve in smaller cities where rent rises are milder.",
+      "If you are buying, prices are rising too, so a larger deposit may be needed."
+    ],
+    "stats": {
+      "inflation": 4.1,
+      "policyRate": 2.5,
+      "unemployment": 10.3,
+      "fxYoY": -4.3
+    },
+    "nameIn": "Spain",
+    "moodReason": "Rents rose around 9% in a year, taking a bigger share of income for many tenants.",
+    "stats_meta": {
+      "inflation": {
+        "value": 4.1,
+        "period": "2026-11",
+        "asOf": "2026-12-17",
+        "source": "Eurostat",
+        "url": "https://ec.europa.eu/eurostat/databrowser/view/prc_hicp_minr/default/table",
+        "attribution": "Source: Eurostat. © European Union",
+        "sample": false,
+        "stale": false
+      },
+      "policyRate": {
+        "value": 2.5,
+        "period": "2026-11",
+        "asOf": "2026-12-17",
+        "source": "Bank for International Settlements",
+        "url": "https://data.bis.org/topics/CBPOL",
+        "attribution": "Source: BIS, central bank policy rates",
+        "sample": false,
+        "stale": false,
+        "note": "Euro area rate set by the European Central Bank."
+      },
+      "unemployment": {
+        "value": 10.3,
+        "period": "2026-10",
+        "asOf": "2026-12-17",
+        "source": "Eurostat",
+        "url": "https://ec.europa.eu/eurostat/databrowser/view/une_rt_m/default/table",
+        "attribution": "Source: Eurostat. © European Union",
+        "sample": false,
+        "stale": false
+      },
+      "fxYoY": {
+        "value": -4.3,
+        "period": "2026-11",
+        "asOf": "2026-12-17",
+        "source": "European Central Bank",
+        "url": "https://data.ecb.europa.eu/data/datasets/EXR",
+        "attribution": "Source: ECB euro foreign exchange reference rates",
+        "sample": false,
+        "stale": false
+      }
+    },
+    "statsAsOf": "2026-12-17",
+    "statsSample": false
   },
-  "nameIn": "Spain",
-  "moodReason": "Rents rose around 9% in a year, taking a bigger share of income for many tenants."
- },
- {
-  "iso_n3": "616",
-  "name": "Poland",
-  "region": "Europe",
-  "currency": "PLN",
-  "topic": "Rates",
-  "mood": "positive",
-  "headline": "Poland's central bank cuts rates as inflation returns to target",
-  "summary": "The National Bank of Poland lowered its main rate to 4.0%, citing inflation back near its 2.5% goal. Poland's mostly variable-rate mortgages mean cuts pass quickly to households, while a strong zloty keeps import prices in check.",
-  "impacts": [
-   "If you have a variable-rate mortgage, your monthly instalment should drop within a few months.",
-   "Your deposit account rates will likely fall, so returns on savings will shrink.",
-   "Your imported goods, like electronics and fuel, stay cheaper thanks to the stronger zloty."
-  ],
-  "stats": {
-   "inflation": 3,
-   "policyRate": 4,
-   "unemployment": 3.2,
-   "fxYoY": 3
+  {
+    "iso_n3": "616",
+    "name": "Poland",
+    "region": "Europe",
+    "currency": "PLN",
+    "topic": "Rates",
+    "mood": "positive",
+    "headline": "Poland's central bank cuts rates as inflation returns to target",
+    "summary": "The National Bank of Poland lowered its main rate to 4.0%, citing inflation back near its 2.5% goal. Poland's mostly variable-rate mortgages mean cuts pass quickly to households, while a strong zloty keeps import prices in check.",
+    "impacts": [
+      "If you have a variable-rate mortgage, your monthly instalment should drop within a few months.",
+      "Your deposit account rates will likely fall, so returns on savings will shrink.",
+      "Your imported goods, like electronics and fuel, stay cheaper thanks to the stronger zloty."
+    ],
+    "stats": {
+      "inflation": 3.7,
+      "policyRate": 3.75,
+      "unemployment": 3.6,
+      "fxYoY": -8.4
+    },
+    "nameIn": "Poland",
+    "moodReason": "A rate cut passes quickly to variable-rate mortgages, lowering monthly payments for many borrowers.",
+    "stats_meta": {
+      "inflation": {
+        "value": 3.7,
+        "period": "2026-11",
+        "asOf": "2026-12-17",
+        "source": "Eurostat",
+        "url": "https://ec.europa.eu/eurostat/databrowser/view/prc_hicp_minr/default/table",
+        "attribution": "Source: Eurostat. © European Union",
+        "sample": false,
+        "stale": false
+      },
+      "policyRate": {
+        "value": 3.75,
+        "period": "2026-11",
+        "asOf": "2026-12-17",
+        "source": "Bank for International Settlements",
+        "url": "https://data.bis.org/topics/CBPOL",
+        "attribution": "Source: BIS, central bank policy rates",
+        "sample": false,
+        "stale": false
+      },
+      "unemployment": {
+        "value": 3.6,
+        "period": "2026-10",
+        "asOf": "2026-12-17",
+        "source": "Eurostat",
+        "url": "https://ec.europa.eu/eurostat/databrowser/view/une_rt_m/default/table",
+        "attribution": "Source: Eurostat. © European Union",
+        "sample": false,
+        "stale": false
+      },
+      "fxYoY": {
+        "value": -8.4,
+        "period": "2026-11",
+        "asOf": "2026-12-17",
+        "source": "European Central Bank",
+        "url": "https://data.ecb.europa.eu/data/datasets/EXR",
+        "attribution": "Source: ECB euro foreign exchange reference rates",
+        "sample": false,
+        "stale": false
+      }
+    },
+    "statsAsOf": "2026-12-17",
+    "statsSample": false
   },
-  "nameIn": "Poland",
-  "moodReason": "A rate cut passes quickly to variable-rate mortgages, lowering monthly payments for many borrowers."
- },
- {
-  "iso_n3": "528",
-  "name": "Netherlands",
-  "region": "Europe",
-  "currency": "EUR",
-  "topic": "Pensions",
-  "mood": "mixed",
-  "headline": "More Dutch pension funds switch to new system on January 1",
-  "summary": "Several large pension funds will move into the new Dutch pension system at the start of 2027. Pensions will track investment returns more directly; supporters say it is fairer across generations, critics say retirement income becomes less predictable.",
-  "impacts": [
-   "Your pension statement may look different, showing a personal pot rather than a promised amount.",
-   "If you are near retirement, your payouts may move more with markets than before.",
-   "Your fund must explain the switch to you, so check its letters and website."
-  ],
-  "stats": {
-   "inflation": 2.8,
-   "policyRate": 2,
-   "unemployment": 3.9,
-   "fxYoY": 2
+  {
+    "iso_n3": "528",
+    "name": "Netherlands",
+    "region": "Europe",
+    "currency": "EUR",
+    "topic": "Pensions",
+    "mood": "mixed",
+    "headline": "More Dutch pension funds switch to new system on January 1",
+    "summary": "Several large pension funds will move into the new Dutch pension system at the start of 2027. Pensions will track investment returns more directly; supporters say it is fairer across generations, critics say retirement income becomes less predictable.",
+    "impacts": [
+      "Your pension statement may look different, showing a personal pot rather than a promised amount.",
+      "If you are near retirement, your payouts may move more with markets than before.",
+      "Your fund must explain the switch to you, so check its letters and website."
+    ],
+    "stats": {
+      "inflation": 2.9,
+      "policyRate": 2.5,
+      "unemployment": 4.0,
+      "fxYoY": -4.3
+    },
+    "nameIn": "the Netherlands",
+    "moodReason": "The new pension system may change how payouts move with markets, which brings both possible gains and uncertainty.",
+    "stats_meta": {
+      "inflation": {
+        "value": 2.9,
+        "period": "2026-11",
+        "asOf": "2026-12-17",
+        "source": "Eurostat",
+        "url": "https://ec.europa.eu/eurostat/databrowser/view/prc_hicp_minr/default/table",
+        "attribution": "Source: Eurostat. © European Union",
+        "sample": false,
+        "stale": false
+      },
+      "policyRate": {
+        "value": 2.5,
+        "period": "2026-11",
+        "asOf": "2026-12-17",
+        "source": "Bank for International Settlements",
+        "url": "https://data.bis.org/topics/CBPOL",
+        "attribution": "Source: BIS, central bank policy rates",
+        "sample": false,
+        "stale": false,
+        "note": "Euro area rate set by the European Central Bank."
+      },
+      "unemployment": {
+        "value": 4.0,
+        "period": "2026-10",
+        "asOf": "2026-12-17",
+        "source": "Eurostat",
+        "url": "https://ec.europa.eu/eurostat/databrowser/view/une_rt_m/default/table",
+        "attribution": "Source: Eurostat. © European Union",
+        "sample": false,
+        "stale": false
+      },
+      "fxYoY": {
+        "value": -4.3,
+        "period": "2026-11",
+        "asOf": "2026-12-17",
+        "source": "European Central Bank",
+        "url": "https://data.ecb.europa.eu/data/datasets/EXR",
+        "attribution": "Source: ECB euro foreign exchange reference rates",
+        "sample": false,
+        "stale": false
+      }
+    },
+    "statsAsOf": "2026-12-17",
+    "statsSample": false
   },
-  "nameIn": "the Netherlands",
-  "moodReason": "The new pension system may change how payouts move with markets, which brings both possible gains and uncertainty."
- },
- {
-  "iso_n3": "752",
-  "name": "Sweden",
-  "region": "Europe",
-  "currency": "SEK",
-  "topic": "Food prices",
-  "mood": "positive",
-  "headline": "Swedish food prices ease after VAT cut on groceries",
-  "summary": "Grocery prices are lower than a year ago, after the government halved VAT on food in April. Combined with a stronger krona, this has pulled inflation down to about 1%, though the statistics office notes some shops passed on only part of the cut.",
-  "impacts": [
-   "Your weekly grocery bill is likely a little smaller than it was last spring.",
-   "If you compare shops, your savings may vary, as not all retailers cut prices equally.",
-   "Your holidays abroad cost less, because the krona has strengthened against the dollar and euro."
-  ],
-  "stats": {
-   "inflation": 1,
-   "policyRate": 1.75,
-   "unemployment": 8.5,
-   "fxYoY": 4
+  {
+    "iso_n3": "752",
+    "name": "Sweden",
+    "region": "Europe",
+    "currency": "SEK",
+    "topic": "Food prices",
+    "mood": "positive",
+    "headline": "Swedish food prices ease after VAT cut on groceries",
+    "summary": "Grocery prices are lower than a year ago, after the government halved VAT on food in April. Combined with a stronger krona, this has pulled inflation down to about 1%, though the statistics office notes some shops passed on only part of the cut.",
+    "impacts": [
+      "Your weekly grocery bill is likely a little smaller than it was last spring.",
+      "If you compare shops, your savings may vary, as not all retailers cut prices equally.",
+      "Your holidays abroad cost less, because the krona has strengthened against the dollar and euro."
+    ],
+    "stats": {
+      "inflation": 1.6,
+      "policyRate": 2.0,
+      "unemployment": 8.2,
+      "fxYoY": -5.2
+    },
+    "nameIn": "Sweden",
+    "moodReason": "Groceries cost less than a year ago after a food tax cut, easing everyday household spending.",
+    "stats_meta": {
+      "inflation": {
+        "value": 1.6,
+        "period": "2026-11",
+        "asOf": "2026-12-17",
+        "source": "Eurostat",
+        "url": "https://ec.europa.eu/eurostat/databrowser/view/prc_hicp_minr/default/table",
+        "attribution": "Source: Eurostat. © European Union",
+        "sample": false,
+        "stale": false
+      },
+      "policyRate": {
+        "value": 2.0,
+        "period": "2026-11",
+        "asOf": "2026-12-17",
+        "source": "Bank for International Settlements",
+        "url": "https://data.bis.org/topics/CBPOL",
+        "attribution": "Source: BIS, central bank policy rates",
+        "sample": false,
+        "stale": false
+      },
+      "unemployment": {
+        "value": 8.2,
+        "period": "2026-10",
+        "asOf": "2026-12-17",
+        "source": "Eurostat",
+        "url": "https://ec.europa.eu/eurostat/databrowser/view/une_rt_m/default/table",
+        "attribution": "Source: Eurostat. © European Union",
+        "sample": false,
+        "stale": false
+      },
+      "fxYoY": {
+        "value": -5.2,
+        "period": "2026-11",
+        "asOf": "2026-12-17",
+        "source": "European Central Bank",
+        "url": "https://data.ecb.europa.eu/data/datasets/EXR",
+        "attribution": "Source: ECB euro foreign exchange reference rates",
+        "sample": false,
+        "stale": false
+      }
+    },
+    "statsAsOf": "2026-12-17",
+    "statsSample": false
   },
-  "nameIn": "Sweden",
-  "moodReason": "Groceries cost less than a year ago after a food tax cut, easing everyday household spending."
- },
- {
-  "iso_n3": "578",
-  "name": "Norway",
-  "region": "Europe",
-  "currency": "NOK",
-  "topic": "Energy",
-  "mood": "mixed",
-  "headline": "Lower oil prices trim Norway's petroleum income",
-  "summary": "Government revenue from oil and gas fell this year as global crude prices softened. Norway's sovereign wealth fund cushions the budget, but lower investment in the offshore sector is cooling jobs along the west coast.",
-  "impacts": [
-   "If you work in oil services, your job market may be tighter in 2027 than in recent years.",
-   "Your public services are protected, as the budget draws on the wealth fund's returns.",
-   "Your mortgage rate could fall if Norges Bank cuts, as markets expect next year."
-  ],
-  "stats": {
-   "inflation": 3,
-   "policyRate": 3.75,
-   "unemployment": 4.4,
-   "fxYoY": 1
+  {
+    "iso_n3": "578",
+    "name": "Norway",
+    "region": "Europe",
+    "currency": "NOK",
+    "topic": "Energy",
+    "mood": "mixed",
+    "headline": "Lower oil prices trim Norway's petroleum income",
+    "summary": "Government revenue from oil and gas fell this year as global crude prices softened. Norway's sovereign wealth fund cushions the budget, but lower investment in the offshore sector is cooling jobs along the west coast.",
+    "impacts": [
+      "If you work in oil services, your job market may be tighter in 2027 than in recent years.",
+      "Your public services are protected, as the budget draws on the wealth fund's returns.",
+      "Your mortgage rate could fall if Norges Bank cuts, as markets expect next year."
+    ],
+    "stats": {
+      "inflation": 3.3,
+      "policyRate": 4.5,
+      "unemployment": 4.6,
+      "fxYoY": 6.1
+    },
+    "nameIn": "Norway",
+    "moodReason": "Lower oil income may slow oil-sector jobs, though the wealth fund cushions public spending.",
+    "stats_meta": {
+      "inflation": {
+        "value": 3.3,
+        "period": "2026-11",
+        "asOf": "2026-12-17",
+        "source": "Eurostat",
+        "url": "https://ec.europa.eu/eurostat/databrowser/view/prc_hicp_minr/default/table",
+        "attribution": "Source: Eurostat. © European Union",
+        "sample": false,
+        "stale": false
+      },
+      "policyRate": {
+        "value": 4.5,
+        "period": "2026-11",
+        "asOf": "2026-12-17",
+        "source": "Bank for International Settlements",
+        "url": "https://data.bis.org/topics/CBPOL",
+        "attribution": "Source: BIS, central bank policy rates",
+        "sample": false,
+        "stale": false
+      },
+      "unemployment": {
+        "value": 4.6,
+        "period": "2026-10",
+        "asOf": "2026-12-17",
+        "source": "Eurostat",
+        "url": "https://ec.europa.eu/eurostat/databrowser/view/une_rt_m/default/table",
+        "attribution": "Source: Eurostat. © European Union",
+        "sample": false,
+        "stale": false
+      },
+      "fxYoY": {
+        "value": 6.1,
+        "period": "2026-11",
+        "asOf": "2026-12-17",
+        "source": "European Central Bank",
+        "url": "https://data.ecb.europa.eu/data/datasets/EXR",
+        "attribution": "Source: ECB euro foreign exchange reference rates",
+        "sample": false,
+        "stale": false
+      }
+    },
+    "statsAsOf": "2026-12-17",
+    "statsSample": false
   },
-  "nameIn": "Norway",
-  "moodReason": "Lower oil income may slow oil-sector jobs, though the wealth fund cushions public spending."
- },
- {
-  "iso_n3": "804",
-  "name": "Ukraine",
-  "region": "Europe",
-  "currency": "UAH",
-  "topic": "Remittances",
-  "mood": "mixed",
-  "headline": "Money sent home from abroad remains a lifeline for Ukrainians",
-  "summary": "Transfers from Ukrainians working abroad held steady this year, the National Bank said, supporting household spending. Inflation has eased from last year but remains high, and the central bank keeps its rate at 15% to protect the hryvnia.",
-  "impacts": [
-   "If relatives abroad send you money, each dollar or euro converts into slightly more hryvnia as the currency slowly weakens, though prices are rising too.",
-   "Your bank deposits earn high interest, helping savings keep pace with price rises.",
-   "Your household energy costs may rise in winter if power supplies are disrupted."
-  ],
-  "stats": {
-   "inflation": 8.5,
-   "policyRate": 15,
-   "unemployment": 12,
-   "fxYoY": -2
+  {
+    "iso_n3": "804",
+    "name": "Ukraine",
+    "region": "Europe",
+    "currency": "UAH",
+    "topic": "Remittances",
+    "mood": "mixed",
+    "headline": "Money sent home from abroad remains a lifeline for Ukrainians",
+    "summary": "Transfers from Ukrainians working abroad held steady this year, the National Bank said, supporting household spending. Inflation has eased from last year but remains high, and the central bank keeps its rate at 15% to protect the hryvnia.",
+    "impacts": [
+      "If relatives abroad send you money, each dollar or euro converts into slightly more hryvnia as the currency slowly weakens, though prices are rising too.",
+      "Your bank deposits earn high interest, helping savings keep pace with price rises.",
+      "Your household energy costs may rise in winter if power supplies are disrupted."
+    ],
+    "stats": {
+      "inflation": 12.7,
+      "policyRate": 15,
+      "unemployment": 11.6,
+      "fxYoY": -2
+    },
+    "nameIn": "Ukraine",
+    "moodReason": "Money sent from abroad steadily supports household spending, but prices are still rising faster than many incomes.",
+    "stats_meta": {
+      "inflation": {
+        "value": 12.7,
+        "period": "2025",
+        "asOf": "2026-12-17",
+        "source": "IMF World Economic Outlook",
+        "url": "https://www.imf.org/external/datamapper/PCPIPCH@WEO",
+        "attribution": "Source: International Monetary Fund, World Economic Outlook",
+        "sample": false,
+        "stale": false
+      },
+      "policyRate": {
+        "value": 15,
+        "period": null,
+        "asOf": null,
+        "source": null,
+        "url": null,
+        "attribution": null,
+        "sample": true,
+        "stale": false
+      },
+      "unemployment": {
+        "value": 11.6,
+        "period": "2025",
+        "asOf": "2026-12-17",
+        "source": "IMF World Economic Outlook",
+        "url": "https://www.imf.org/external/datamapper/LUR@WEO",
+        "attribution": "Source: International Monetary Fund, World Economic Outlook",
+        "sample": false,
+        "stale": false
+      },
+      "fxYoY": {
+        "value": -2,
+        "period": null,
+        "asOf": null,
+        "source": null,
+        "url": null,
+        "attribution": null,
+        "sample": true,
+        "stale": false
+      }
+    },
+    "statsAsOf": "2026-12-17",
+    "statsSample": true
   },
-  "nameIn": "Ukraine",
-  "moodReason": "Money sent from abroad steadily supports household spending, but prices are still rising faster than many incomes."
- },
- {
-  "iso_n3": "792",
-  "name": "Turkey",
-  "region": "Europe",
-  "currency": "TRY",
-  "topic": "Inflation",
-  "mood": "mixed",
-  "headline": "Turkish inflation slows but stays near 30% ahead of wage decision",
-  "summary": "Annual inflation eased to around 30%, down from higher levels a year ago, as high interest rates take effect. The government is due to set next year's minimum wage; unions want a large raise, while officials warn big increases could slow the fall in inflation.",
-  "impacts": [
-   "Your rent and food bills are still rising fast, though more slowly than last year.",
-   "If you earn the minimum wage, your January pay rise will shape your budget for months.",
-   "Your lira savings lose value against the dollar, but high deposit rates have more than made up for that this year."
-  ],
-  "stats": {
-   "inflation": 30,
-   "policyRate": 36,
-   "unemployment": 8.5,
-   "fxYoY": -18
+  {
+    "iso_n3": "792",
+    "name": "Turkey",
+    "region": "Europe",
+    "currency": "TRY",
+    "topic": "Inflation",
+    "mood": "mixed",
+    "headline": "Turkish inflation slows but stays near 30% ahead of wage decision",
+    "summary": "Annual inflation eased to around 30%, down from higher levels a year ago, as high interest rates take effect. The government is due to set next year's minimum wage; unions want a large raise, while officials warn big increases could slow the fall in inflation.",
+    "impacts": [
+      "Your rent and food bills are still rising fast, though more slowly than last year.",
+      "If you earn the minimum wage, your January pay rise will shape your budget for months.",
+      "Your lira savings lose value against the dollar, but high deposit rates have more than made up for that this year."
+    ],
+    "stats": {
+      "inflation": 30.1,
+      "policyRate": 36.0,
+      "unemployment": 8.4,
+      "fxYoY": -16.0
+    },
+    "nameIn": "Turkey",
+    "moodReason": "Inflation is slowing, but prices still rise about 30% a year while workers await the minimum wage decision.",
+    "stats_meta": {
+      "inflation": {
+        "value": 30.1,
+        "period": "2026-11",
+        "asOf": "2026-12-17",
+        "source": "Eurostat",
+        "url": "https://ec.europa.eu/eurostat/databrowser/view/prc_hicp_minr/default/table",
+        "attribution": "Source: Eurostat. © European Union",
+        "sample": false,
+        "stale": false
+      },
+      "policyRate": {
+        "value": 36.0,
+        "period": "2026-11",
+        "asOf": "2026-12-17",
+        "source": "Bank for International Settlements",
+        "url": "https://data.bis.org/topics/CBPOL",
+        "attribution": "Source: BIS, central bank policy rates",
+        "sample": false,
+        "stale": false
+      },
+      "unemployment": {
+        "value": 8.4,
+        "period": "2026-09",
+        "asOf": "2026-12-17",
+        "source": "Eurostat",
+        "url": "https://ec.europa.eu/eurostat/databrowser/view/une_rt_m/default/table",
+        "attribution": "Source: Eurostat. © European Union",
+        "sample": false,
+        "stale": false
+      },
+      "fxYoY": {
+        "value": -16.0,
+        "period": "2026-11",
+        "asOf": "2026-12-17",
+        "source": "European Central Bank",
+        "url": "https://data.ecb.europa.eu/data/datasets/EXR",
+        "attribution": "Source: ECB euro foreign exchange reference rates",
+        "sample": false,
+        "stale": false
+      }
+    },
+    "statsAsOf": "2026-12-17",
+    "statsSample": false
   },
-  "nameIn": "Turkey",
-  "moodReason": "Inflation is slowing, but prices still rise about 30% a year while workers await the minimum wage decision."
- },
- {
-  "iso_n3": "643",
-  "name": "Russia",
-  "region": "Europe",
-  "currency": "RUB",
-  "topic": "Currency",
-  "mood": "negative",
-  "headline": "Rouble weakens as lower oil revenue squeezes export earnings",
-  "summary": "The rouble lost about 8% against the dollar this year as income from oil and gas exports fell. The central bank has cut rates gradually but keeps them high, since a weaker currency pushes up prices of imported goods.",
-  "impacts": [
-   "Your imported goods, such as phones, cars and medicines, are likely to cost more next year.",
-   "If you hold rouble savings, high deposit rates have so far more than offset the currency's decline.",
-   "Your loan costs remain high, as the central bank cuts rates only slowly."
-  ],
-  "stats": {
-   "inflation": 6,
-   "policyRate": 15,
-   "unemployment": 2.3,
-   "fxYoY": -8
+  {
+    "iso_n3": "643",
+    "name": "Russia",
+    "region": "Europe",
+    "currency": "RUB",
+    "topic": "Currency",
+    "mood": "negative",
+    "headline": "Rouble weakens as lower oil revenue squeezes export earnings",
+    "summary": "The rouble lost about 8% against the dollar this year as income from oil and gas exports fell. The central bank has cut rates gradually but keeps them high, since a weaker currency pushes up prices of imported goods.",
+    "impacts": [
+      "Your imported goods, such as phones, cars and medicines, are likely to cost more next year.",
+      "If you hold rouble savings, high deposit rates have so far more than offset the currency's decline.",
+      "Your loan costs remain high, as the central bank cuts rates only slowly."
+    ],
+    "stats": {
+      "inflation": 8.7,
+      "policyRate": 14.0,
+      "unemployment": 2.2,
+      "fxYoY": -8
+    },
+    "nameIn": "Russia",
+    "moodReason": "A weaker rouble raises the cost of imported goods, while borrowing costs remain high.",
+    "stats_meta": {
+      "inflation": {
+        "value": 8.7,
+        "period": "2025",
+        "asOf": "2026-12-17",
+        "source": "IMF World Economic Outlook",
+        "url": "https://www.imf.org/external/datamapper/PCPIPCH@WEO",
+        "attribution": "Source: International Monetary Fund, World Economic Outlook",
+        "sample": false,
+        "stale": false
+      },
+      "policyRate": {
+        "value": 14.0,
+        "period": "2026-11",
+        "asOf": "2026-12-17",
+        "source": "Bank for International Settlements",
+        "url": "https://data.bis.org/topics/CBPOL",
+        "attribution": "Source: BIS, central bank policy rates",
+        "sample": false,
+        "stale": false
+      },
+      "unemployment": {
+        "value": 2.2,
+        "period": "2025",
+        "asOf": "2026-12-17",
+        "source": "IMF World Economic Outlook",
+        "url": "https://www.imf.org/external/datamapper/LUR@WEO",
+        "attribution": "Source: International Monetary Fund, World Economic Outlook",
+        "sample": false,
+        "stale": false
+      },
+      "fxYoY": {
+        "value": -8,
+        "period": null,
+        "asOf": null,
+        "source": null,
+        "url": null,
+        "attribution": null,
+        "sample": true,
+        "stale": false
+      }
+    },
+    "statsAsOf": "2026-12-17",
+    "statsSample": true
   },
-  "nameIn": "Russia",
-  "moodReason": "A weaker rouble raises the cost of imported goods, while borrowing costs remain high."
- },
- {
-  "iso_n3": "300",
-  "name": "Greece",
-  "region": "Europe",
-  "currency": "EUR",
-  "topic": "Jobs",
-  "mood": "positive",
-  "headline": "Record tourist season pushes Greek unemployment to its lowest in over 15 years",
-  "summary": "Unemployment fell to about 8%, its lowest in more than 15 years, helped by another record year for tourism and EU-funded investment. Wages are rising, though many jobs remain seasonal and pay still trails the euro-area average.",
-  "impacts": [
-   "If you are looking for work, hospitality, construction and tech firms are hiring more.",
-   "Your wage may rise faster as employers compete for staff, especially in tourist areas.",
-   "If you rent near tourist hotspots, short-term letting keeps your housing costs high."
-  ],
-  "stats": {
-   "inflation": 2.6,
-   "policyRate": 2,
-   "unemployment": 8.2,
-   "fxYoY": 2
+  {
+    "iso_n3": "300",
+    "name": "Greece",
+    "region": "Europe",
+    "currency": "EUR",
+    "topic": "Jobs",
+    "mood": "positive",
+    "headline": "Record tourist season pushes Greek unemployment to its lowest in over 15 years",
+    "summary": "Unemployment fell to about 8%, its lowest in more than 15 years, helped by another record year for tourism and EU-funded investment. Wages are rising, though many jobs remain seasonal and pay still trails the euro-area average.",
+    "impacts": [
+      "If you are looking for work, hospitality, construction and tech firms are hiring more.",
+      "Your wage may rise faster as employers compete for staff, especially in tourist areas.",
+      "If you rent near tourist hotspots, short-term letting keeps your housing costs high."
+    ],
+    "stats": {
+      "inflation": 4.4,
+      "policyRate": 2.5,
+      "unemployment": 7.7,
+      "fxYoY": -4.3
+    },
+    "nameIn": "Greece",
+    "moodReason": "Unemployment is at its lowest in over 15 years and wages are rising, though many still feel stretched.",
+    "stats_meta": {
+      "inflation": {
+        "value": 4.4,
+        "period": "2026-11",
+        "asOf": "2026-12-17",
+        "source": "Eurostat",
+        "url": "https://ec.europa.eu/eurostat/databrowser/view/prc_hicp_minr/default/table",
+        "attribution": "Source: Eurostat. © European Union",
+        "sample": false,
+        "stale": false
+      },
+      "policyRate": {
+        "value": 2.5,
+        "period": "2026-11",
+        "asOf": "2026-12-17",
+        "source": "Bank for International Settlements",
+        "url": "https://data.bis.org/topics/CBPOL",
+        "attribution": "Source: BIS, central bank policy rates",
+        "sample": false,
+        "stale": false,
+        "note": "Euro area rate set by the European Central Bank."
+      },
+      "unemployment": {
+        "value": 7.7,
+        "period": "2026-10",
+        "asOf": "2026-12-17",
+        "source": "Eurostat",
+        "url": "https://ec.europa.eu/eurostat/databrowser/view/une_rt_m/default/table",
+        "attribution": "Source: Eurostat. © European Union",
+        "sample": false,
+        "stale": false
+      },
+      "fxYoY": {
+        "value": -4.3,
+        "period": "2026-11",
+        "asOf": "2026-12-17",
+        "source": "European Central Bank",
+        "url": "https://data.ecb.europa.eu/data/datasets/EXR",
+        "attribution": "Source: ECB euro foreign exchange reference rates",
+        "sample": false,
+        "stale": false
+      }
+    },
+    "statsAsOf": "2026-12-17",
+    "statsSample": false
   },
-  "nameIn": "Greece",
-  "moodReason": "Unemployment is at its lowest in over 15 years and wages are rising, though many still feel stretched."
- },
- {
-  "iso_n3": "372",
-  "name": "Ireland",
-  "region": "Europe",
-  "currency": "EUR",
-  "topic": "Trade",
-  "mood": "mixed",
-  "headline": "Irish exports hold up despite US tariffs on medicines",
-  "summary": "Exports of pharmaceuticals to the United States stayed strong this year, though US tariffs have added uncertainty for the sector. Corporate tax receipts remain high; the government is saving part of them in long-term funds in case they fall.",
-  "impacts": [
-   "If you work in pharma or medtech, your job is supported by steady demand but faces tariff risk.",
-   "Your public services benefit from high tax receipts, some of which are being saved for later.",
-   "Your rent remains high, as strong employment keeps demand for housing above supply."
-  ],
-  "stats": {
-   "inflation": 2.4,
-   "policyRate": 2,
-   "unemployment": 4.6,
-   "fxYoY": 2
+  {
+    "iso_n3": "372",
+    "name": "Ireland",
+    "region": "Europe",
+    "currency": "EUR",
+    "topic": "Trade",
+    "mood": "mixed",
+    "headline": "Irish exports hold up despite US tariffs on medicines",
+    "summary": "Exports of pharmaceuticals to the United States stayed strong this year, though US tariffs have added uncertainty for the sector. Corporate tax receipts remain high; the government is saving part of them in long-term funds in case they fall.",
+    "impacts": [
+      "If you work in pharma or medtech, your job is supported by steady demand but faces tariff risk.",
+      "Your public services benefit from high tax receipts, some of which are being saved for later.",
+      "Your rent remains high, as strong employment keeps demand for housing above supply."
+    ],
+    "stats": {
+      "inflation": 4.1,
+      "policyRate": 2.5,
+      "unemployment": 4.8,
+      "fxYoY": -4.3
+    },
+    "nameIn": "Ireland",
+    "moodReason": "Exports and tax income stay strong, but US tariffs add uncertainty for jobs in the medicines sector.",
+    "stats_meta": {
+      "inflation": {
+        "value": 4.1,
+        "period": "2026-11",
+        "asOf": "2026-12-17",
+        "source": "Eurostat",
+        "url": "https://ec.europa.eu/eurostat/databrowser/view/prc_hicp_minr/default/table",
+        "attribution": "Source: Eurostat. © European Union",
+        "sample": false,
+        "stale": false
+      },
+      "policyRate": {
+        "value": 2.5,
+        "period": "2026-11",
+        "asOf": "2026-12-17",
+        "source": "Bank for International Settlements",
+        "url": "https://data.bis.org/topics/CBPOL",
+        "attribution": "Source: BIS, central bank policy rates",
+        "sample": false,
+        "stale": false,
+        "note": "Euro area rate set by the European Central Bank."
+      },
+      "unemployment": {
+        "value": 4.8,
+        "period": "2026-10",
+        "asOf": "2026-12-17",
+        "source": "Eurostat",
+        "url": "https://ec.europa.eu/eurostat/databrowser/view/une_rt_m/default/table",
+        "attribution": "Source: Eurostat. © European Union",
+        "sample": false,
+        "stale": false
+      },
+      "fxYoY": {
+        "value": -4.3,
+        "period": "2026-11",
+        "asOf": "2026-12-17",
+        "source": "European Central Bank",
+        "url": "https://data.ecb.europa.eu/data/datasets/EXR",
+        "attribution": "Source: ECB euro foreign exchange reference rates",
+        "sample": false,
+        "stale": false
+      }
+    },
+    "statsAsOf": "2026-12-17",
+    "statsSample": false
   },
-  "nameIn": "Ireland",
-  "moodReason": "Exports and tax income stay strong, but US tariffs add uncertainty for jobs in the medicines sector."
- },
- {
-  "iso_n3": "566",
-  "name": "Nigeria",
-  "region": "Africa",
-  "currency": "NGN",
-  "topic": "Energy",
-  "mood": "mixed",
-  "headline": "Petrol prices ease as more fuel is refined inside Nigeria",
-  "summary": "Pump prices fell slightly in November as more petrol was refined at home instead of imported. Supporters say local refining saves foreign currency; critics note prices remain far above levels before the subsidy, which kept fuel cheap, ended.",
-  "impacts": [
-   "Your weekly fuel bill may drop slightly, but filling a tank still costs much more than three years ago.",
-   "If you ride buses or motorbike taxis, fares may stop rising, though few operators are cutting them yet.",
-   "If you run a generator at home or work, steadier diesel and petrol prices make costs easier to plan."
-  ],
-  "stats": {
-   "inflation": 15.2,
-   "policyRate": 24.5,
-   "unemployment": 4.8,
-   "fxYoY": -3.1
+  {
+    "iso_n3": "566",
+    "name": "Nigeria",
+    "region": "Africa",
+    "currency": "NGN",
+    "topic": "Energy",
+    "mood": "mixed",
+    "headline": "Petrol prices ease as more fuel is refined inside Nigeria",
+    "summary": "Pump prices fell slightly in November as more petrol was refined at home instead of imported. Supporters say local refining saves foreign currency; critics note prices remain far above levels before the subsidy, which kept fuel cheap, ended.",
+    "impacts": [
+      "Your weekly fuel bill may drop slightly, but filling a tank still costs much more than three years ago.",
+      "If you ride buses or motorbike taxis, fares may stop rising, though few operators are cutting them yet.",
+      "If you run a generator at home or work, steadier diesel and petrol prices make costs easier to plan."
+    ],
+    "stats": {
+      "inflation": 23.0,
+      "policyRate": 24.5,
+      "unemployment": 4.8,
+      "fxYoY": -3.1
+    },
+    "nameIn": "Nigeria",
+    "moodReason": "Petrol prices eased slightly, but fuel and other living costs remain high for many households.",
+    "stats_meta": {
+      "inflation": {
+        "value": 23.0,
+        "period": "2025",
+        "asOf": "2026-12-17",
+        "source": "IMF World Economic Outlook",
+        "url": "https://www.imf.org/external/datamapper/PCPIPCH@WEO",
+        "attribution": "Source: International Monetary Fund, World Economic Outlook",
+        "sample": false,
+        "stale": false
+      },
+      "policyRate": {
+        "value": 24.5,
+        "period": null,
+        "asOf": null,
+        "source": null,
+        "url": null,
+        "attribution": null,
+        "sample": true,
+        "stale": false
+      },
+      "unemployment": {
+        "value": 4.8,
+        "period": null,
+        "asOf": null,
+        "source": null,
+        "url": null,
+        "attribution": null,
+        "sample": true,
+        "stale": false
+      },
+      "fxYoY": {
+        "value": -3.1,
+        "period": null,
+        "asOf": null,
+        "source": null,
+        "url": null,
+        "attribution": null,
+        "sample": true,
+        "stale": false
+      }
+    },
+    "statsAsOf": "2026-12-17",
+    "statsSample": true
   },
-  "nameIn": "Nigeria",
-  "moodReason": "Petrol prices eased slightly, but fuel and other living costs remain high for many households."
- },
- {
-  "iso_n3": "710",
-  "name": "South Africa",
-  "region": "Africa",
-  "currency": "ZAR",
-  "topic": "Rates",
-  "mood": "positive",
-  "headline": "Reserve Bank trims rates as inflation stays near new 3% goal",
-  "summary": "The South African Reserve Bank cut its main rate by 0.25 points to 6.5%. Inflation has settled close to the bank's lower 3% target, giving it room to ease. Some economists warn that a weaker global outlook could still push prices up.",
-  "impacts": [
-   "If you have a R1 million home loan, your monthly repayment could fall by roughly R160.",
-   "Your savings account and fixed deposits will likely earn slightly less interest from next month.",
-   "If you are paying off a car or store card, your interest costs should ease a little."
-  ],
-  "stats": {
-   "inflation": 3.2,
-   "policyRate": 6.5,
-   "unemployment": 32.4,
-   "fxYoY": 2.8
+  {
+    "iso_n3": "710",
+    "name": "South Africa",
+    "region": "Africa",
+    "currency": "ZAR",
+    "topic": "Rates",
+    "mood": "positive",
+    "headline": "Reserve Bank trims rates as inflation stays near new 3% goal",
+    "summary": "The South African Reserve Bank cut its main rate by 0.25 points to 6.5%. Inflation has settled close to the bank's lower 3% target, giving it room to ease. Some economists warn that a weaker global outlook could still push prices up.",
+    "impacts": [
+      "If you have a R1 million home loan, your monthly repayment could fall by roughly R160.",
+      "Your savings account and fixed deposits will likely earn slightly less interest from next month.",
+      "If you are paying off a car or store card, your interest costs should ease a little."
+    ],
+    "stats": {
+      "inflation": 3.2,
+      "policyRate": 7.25,
+      "unemployment": 32.4,
+      "fxYoY": 1.4
+    },
+    "nameIn": "South Africa",
+    "moodReason": "Inflation is near target and a rate cut can lower loan repayments for borrowers.",
+    "stats_meta": {
+      "inflation": {
+        "value": 3.2,
+        "period": "2025",
+        "asOf": "2026-12-17",
+        "source": "IMF World Economic Outlook",
+        "url": "https://www.imf.org/external/datamapper/PCPIPCH@WEO",
+        "attribution": "Source: International Monetary Fund, World Economic Outlook",
+        "sample": false,
+        "stale": false
+      },
+      "policyRate": {
+        "value": 7.25,
+        "period": "2026-11",
+        "asOf": "2026-12-17",
+        "source": "Bank for International Settlements",
+        "url": "https://data.bis.org/topics/CBPOL",
+        "attribution": "Source: BIS, central bank policy rates",
+        "sample": false,
+        "stale": false
+      },
+      "unemployment": {
+        "value": 32.4,
+        "period": "2025",
+        "asOf": "2026-12-17",
+        "source": "IMF World Economic Outlook",
+        "url": "https://www.imf.org/external/datamapper/LUR@WEO",
+        "attribution": "Source: International Monetary Fund, World Economic Outlook",
+        "sample": false,
+        "stale": false
+      },
+      "fxYoY": {
+        "value": 1.4,
+        "period": "2026-11",
+        "asOf": "2026-12-17",
+        "source": "European Central Bank",
+        "url": "https://data.ecb.europa.eu/data/datasets/EXR",
+        "attribution": "Source: ECB euro foreign exchange reference rates",
+        "sample": false,
+        "stale": false
+      }
+    },
+    "statsAsOf": "2026-12-17",
+    "statsSample": false
   },
-  "nameIn": "South Africa",
-  "moodReason": "Inflation is near target and a rate cut can lower loan repayments for borrowers."
- },
- {
-  "iso_n3": "818",
-  "name": "Egypt",
-  "region": "Africa",
-  "currency": "EGP",
-  "topic": "Inflation",
-  "mood": "mixed",
-  "headline": "Egypt's inflation slows to 11.5% but bread and fuel stay costly",
-  "summary": "Annual inflation, the rate at which prices rise, eased to 11.5% in November, the statistics agency said. Slower food price gains helped, but earlier cuts to fuel subsidies keep transport and energy costs high for many households.",
-  "impacts": [
-   "Your grocery bill is still rising, but more slowly than last year, around 11 pounds per 100 spent.",
-   "If you commute by microbus, fares tied to fuel prices are unlikely to fall soon.",
-   "If you hold savings certificates paying above 11%, your money is now growing faster than prices."
-  ],
-  "stats": {
-   "inflation": 11.5,
-   "policyRate": 19,
-   "unemployment": 6.3,
-   "fxYoY": -4.2
+  {
+    "iso_n3": "818",
+    "name": "Egypt",
+    "region": "Africa",
+    "currency": "EGP",
+    "topic": "Inflation",
+    "mood": "mixed",
+    "headline": "Egypt's inflation slows to 11.5% but bread and fuel stay costly",
+    "summary": "Annual inflation, the rate at which prices rise, eased to 11.5% in November, the statistics agency said. Slower food price gains helped, but earlier cuts to fuel subsidies keep transport and energy costs high for many households.",
+    "impacts": [
+      "Your grocery bill is still rising, but more slowly than last year, around 11 pounds per 100 spent.",
+      "If you commute by microbus, fares tied to fuel prices are unlikely to fall soon.",
+      "If you hold savings certificates paying above 11%, your money is now growing faster than prices."
+    ],
+    "stats": {
+      "inflation": 20.4,
+      "policyRate": 19,
+      "unemployment": 7.3,
+      "fxYoY": -4.2
+    },
+    "nameIn": "Egypt",
+    "moodReason": "Inflation is slowing, but bread and fuel stay expensive after earlier subsidy cuts.",
+    "stats_meta": {
+      "inflation": {
+        "value": 20.4,
+        "period": "2025",
+        "asOf": "2026-12-17",
+        "source": "IMF World Economic Outlook",
+        "url": "https://www.imf.org/external/datamapper/PCPIPCH@WEO",
+        "attribution": "Source: International Monetary Fund, World Economic Outlook",
+        "sample": false,
+        "stale": false
+      },
+      "policyRate": {
+        "value": 19,
+        "period": null,
+        "asOf": null,
+        "source": null,
+        "url": null,
+        "attribution": null,
+        "sample": true,
+        "stale": false
+      },
+      "unemployment": {
+        "value": 7.3,
+        "period": "2025",
+        "asOf": "2026-12-17",
+        "source": "IMF World Economic Outlook",
+        "url": "https://www.imf.org/external/datamapper/LUR@WEO",
+        "attribution": "Source: International Monetary Fund, World Economic Outlook",
+        "sample": false,
+        "stale": false
+      },
+      "fxYoY": {
+        "value": -4.2,
+        "period": null,
+        "asOf": null,
+        "source": null,
+        "url": null,
+        "attribution": null,
+        "sample": true,
+        "stale": false
+      }
+    },
+    "statsAsOf": "2026-12-17",
+    "statsSample": true
   },
-  "nameIn": "Egypt",
-  "moodReason": "Inflation is slowing, but bread and fuel stay expensive after earlier subsidy cuts."
- },
- {
-  "iso_n3": "404",
-  "name": "Kenya",
-  "region": "Africa",
-  "currency": "KES",
-  "topic": "Remittances",
-  "mood": "positive",
-  "headline": "Money sent home by Kenyans abroad hits a new yearly high",
-  "summary": "Remittances, money Kenyans working abroad send to family, reached about $5.2 billion over the past 12 months, the central bank said. Steady inflows from the US and Gulf states have helped keep the shilling stable against the dollar.",
-  "impacts": [
-   "If relatives abroad send you money, a stable shilling means each dollar buys about the same as last year.",
-   "Your imported goods, such as phones and cooking oil, should not jump in price due to currency moves.",
-   "If you rely on remittances for school fees, transfer costs through mobile money are now generally lower."
-  ],
-  "stats": {
-   "inflation": 4.6,
-   "policyRate": 8.75,
-   "unemployment": 5.6,
-   "fxYoY": 0.3
+  {
+    "iso_n3": "404",
+    "name": "Kenya",
+    "region": "Africa",
+    "currency": "KES",
+    "topic": "Remittances",
+    "mood": "positive",
+    "headline": "Money sent home by Kenyans abroad hits a new yearly high",
+    "summary": "Remittances, money Kenyans working abroad send to family, reached about $5.2 billion over the past 12 months, the central bank said. Steady inflows from the US and Gulf states have helped keep the shilling stable against the dollar.",
+    "impacts": [
+      "If relatives abroad send you money, a stable shilling means each dollar buys about the same as last year.",
+      "Your imported goods, such as phones and cooking oil, should not jump in price due to currency moves.",
+      "If you rely on remittances for school fees, transfer costs through mobile money are now generally lower."
+    ],
+    "stats": {
+      "inflation": 4.1,
+      "policyRate": 8.75,
+      "unemployment": 5.6,
+      "fxYoY": 0.3
+    },
+    "nameIn": "Kenya",
+    "moodReason": "Record money sent home from abroad supports family budgets, school fees and spending across the country.",
+    "stats_meta": {
+      "inflation": {
+        "value": 4.1,
+        "period": "2025",
+        "asOf": "2026-12-17",
+        "source": "IMF World Economic Outlook",
+        "url": "https://www.imf.org/external/datamapper/PCPIPCH@WEO",
+        "attribution": "Source: International Monetary Fund, World Economic Outlook",
+        "sample": false,
+        "stale": false
+      },
+      "policyRate": {
+        "value": 8.75,
+        "period": null,
+        "asOf": null,
+        "source": null,
+        "url": null,
+        "attribution": null,
+        "sample": true,
+        "stale": false
+      },
+      "unemployment": {
+        "value": 5.6,
+        "period": null,
+        "asOf": null,
+        "source": null,
+        "url": null,
+        "attribution": null,
+        "sample": true,
+        "stale": false
+      },
+      "fxYoY": {
+        "value": 0.3,
+        "period": null,
+        "asOf": null,
+        "source": null,
+        "url": null,
+        "attribution": null,
+        "sample": true,
+        "stale": false
+      }
+    },
+    "statsAsOf": "2026-12-17",
+    "statsSample": true
   },
-  "nameIn": "Kenya",
-  "moodReason": "Record money sent home from abroad supports family budgets, school fees and spending across the country."
- },
- {
-  "iso_n3": "231",
-  "name": "Ethiopia",
-  "region": "Africa",
-  "currency": "ETB",
-  "topic": "Currency",
-  "mood": "mixed",
-  "headline": "Birr keeps sliding as Ethiopia's market-set exchange rate settles",
-  "summary": "The birr has lost about 9% against the dollar this year after the government let markets set its value. Supporters say this ended shortages of foreign currency; critics say it has raised the cost of imported goods for ordinary families.",
-  "impacts": [
-   "Your imported items, such as medicine, cooking oil and spare parts, likely cost more than a year ago.",
-   "If you receive money from abroad, each dollar now buys noticeably more birr at the bank.",
-   "If you run a small business, getting dollars for imports should be easier and faster than before."
-  ],
-  "stats": {
-   "inflation": 11.8,
-   "policyRate": 15,
-   "unemployment": 3.6,
-   "fxYoY": -9
+  {
+    "iso_n3": "231",
+    "name": "Ethiopia",
+    "region": "Africa",
+    "currency": "ETB",
+    "topic": "Currency",
+    "mood": "mixed",
+    "headline": "Birr keeps sliding as Ethiopia's market-set exchange rate settles",
+    "summary": "The birr has lost about 9% against the dollar this year after the government let markets set its value. Supporters say this ended shortages of foreign currency; critics say it has raised the cost of imported goods for ordinary families.",
+    "impacts": [
+      "Your imported items, such as medicine, cooking oil and spare parts, likely cost more than a year ago.",
+      "If you receive money from abroad, each dollar now buys noticeably more birr at the bank.",
+      "If you run a small business, getting dollars for imports should be easier and faster than before."
+    ],
+    "stats": {
+      "inflation": 16.0,
+      "policyRate": 15,
+      "unemployment": 3.6,
+      "fxYoY": -9
+    },
+    "nameIn": "Ethiopia",
+    "moodReason": "Foreign currency is easier to get, but a weaker birr makes imported goods cost more.",
+    "stats_meta": {
+      "inflation": {
+        "value": 16.0,
+        "period": "2025",
+        "asOf": "2026-12-17",
+        "source": "IMF World Economic Outlook",
+        "url": "https://www.imf.org/external/datamapper/PCPIPCH@WEO",
+        "attribution": "Source: International Monetary Fund, World Economic Outlook",
+        "sample": false,
+        "stale": false
+      },
+      "policyRate": {
+        "value": 15,
+        "period": null,
+        "asOf": null,
+        "source": null,
+        "url": null,
+        "attribution": null,
+        "sample": true,
+        "stale": false
+      },
+      "unemployment": {
+        "value": 3.6,
+        "period": null,
+        "asOf": null,
+        "source": null,
+        "url": null,
+        "attribution": null,
+        "sample": true,
+        "stale": false
+      },
+      "fxYoY": {
+        "value": -9,
+        "period": null,
+        "asOf": null,
+        "source": null,
+        "url": null,
+        "attribution": null,
+        "sample": true,
+        "stale": false
+      }
+    },
+    "statsAsOf": "2026-12-17",
+    "statsSample": true
   },
-  "nameIn": "Ethiopia",
-  "moodReason": "Foreign currency is easier to get, but a weaker birr makes imported goods cost more."
- },
- {
-  "iso_n3": "288",
-  "name": "Ghana",
-  "region": "Africa",
-  "currency": "GHS",
-  "topic": "Food prices",
-  "mood": "positive",
-  "headline": "Ghana food inflation eases after a stronger harvest season",
-  "summary": "Food prices rose 6.8% over the year to November, down from double digits a year earlier, the statistics service said. A good maize and yam harvest and steadier transport costs helped. Imported rice and wheat remain sensitive to the cedi's value.",
-  "impacts": [
-   "Your market basket of maize, yam and vegetables should cost about the same over the holiday season.",
-   "If you buy imported rice or bread, prices could still rise if the cedi weakens further.",
-   "If you are a farmer, lower selling prices may squeeze your income even with a bigger harvest."
-  ],
-  "stats": {
-   "inflation": 7.4,
-   "policyRate": 18,
-   "unemployment": 13.1,
-   "fxYoY": -5.8
+  {
+    "iso_n3": "288",
+    "name": "Ghana",
+    "region": "Africa",
+    "currency": "GHS",
+    "topic": "Food prices",
+    "mood": "positive",
+    "headline": "Ghana food inflation eases after a stronger harvest season",
+    "summary": "Food prices rose 6.8% over the year to November, down from double digits a year earlier, the statistics service said. A good maize and yam harvest and steadier transport costs helped. Imported rice and wheat remain sensitive to the cedi's value.",
+    "impacts": [
+      "Your market basket of maize, yam and vegetables should cost about the same over the holiday season.",
+      "If you buy imported rice or bread, prices could still rise if the cedi weakens further.",
+      "If you are a farmer, lower selling prices may squeeze your income even with a bigger harvest."
+    ],
+    "stats": {
+      "inflation": 14.2,
+      "policyRate": 18,
+      "unemployment": 13.1,
+      "fxYoY": -5.8
+    },
+    "nameIn": "Ghana",
+    "moodReason": "A good harvest has slowed food price rises, easing pressure on household grocery bills.",
+    "stats_meta": {
+      "inflation": {
+        "value": 14.2,
+        "period": "2025",
+        "asOf": "2026-12-17",
+        "source": "IMF World Economic Outlook",
+        "url": "https://www.imf.org/external/datamapper/PCPIPCH@WEO",
+        "attribution": "Source: International Monetary Fund, World Economic Outlook",
+        "sample": false,
+        "stale": false
+      },
+      "policyRate": {
+        "value": 18,
+        "period": null,
+        "asOf": null,
+        "source": null,
+        "url": null,
+        "attribution": null,
+        "sample": true,
+        "stale": false
+      },
+      "unemployment": {
+        "value": 13.1,
+        "period": null,
+        "asOf": null,
+        "source": null,
+        "url": null,
+        "attribution": null,
+        "sample": true,
+        "stale": false
+      },
+      "fxYoY": {
+        "value": -5.8,
+        "period": null,
+        "asOf": null,
+        "source": null,
+        "url": null,
+        "attribution": null,
+        "sample": true,
+        "stale": false
+      }
+    },
+    "statsAsOf": "2026-12-17",
+    "statsSample": true
   },
-  "nameIn": "Ghana",
-  "moodReason": "A good harvest has slowed food price rises, easing pressure on household grocery bills."
- },
- {
-  "iso_n3": "504",
-  "name": "Morocco",
-  "region": "Africa",
-  "currency": "MAD",
-  "topic": "Jobs",
-  "mood": "mixed",
-  "headline": "Morocco's jobless rate dips but rural work remains scarce",
-  "summary": "Unemployment edged down to 12.6% in the third quarter, the planning agency said, helped by hiring in construction and car manufacturing. Years of drought have cut farm jobs, so rural areas still lag well behind cities.",
-  "impacts": [
-   "If you are job hunting in a city, factory and building-site roles are easier to find than last year.",
-   "If you depend on farm work, seasonal jobs are still fewer than before the recent drought years.",
-   "If you are under 25, competition stays tough, with about one in three young people out of work."
-  ],
-  "stats": {
-   "inflation": 1.6,
-   "policyRate": 2.25,
-   "unemployment": 12.6,
-   "fxYoY": 1.4
+  {
+    "iso_n3": "504",
+    "name": "Morocco",
+    "region": "Africa",
+    "currency": "MAD",
+    "topic": "Jobs",
+    "mood": "mixed",
+    "headline": "Morocco's jobless rate dips but rural work remains scarce",
+    "summary": "Unemployment edged down to 12.6% in the third quarter, the planning agency said, helped by hiring in construction and car manufacturing. Years of drought have cut farm jobs, so rural areas still lag well behind cities.",
+    "impacts": [
+      "If you are job hunting in a city, factory and building-site roles are easier to find than last year.",
+      "If you depend on farm work, seasonal jobs are still fewer than before the recent drought years.",
+      "If you are under 25, competition stays tough, with about one in three young people out of work."
+    ],
+    "stats": {
+      "inflation": 0.8,
+      "policyRate": 2.25,
+      "unemployment": 13.0,
+      "fxYoY": 1.4
+    },
+    "nameIn": "Morocco",
+    "moodReason": "Unemployment dipped with new building and factory jobs, but work in drought-hit rural areas remains scarce.",
+    "stats_meta": {
+      "inflation": {
+        "value": 0.8,
+        "period": "2025",
+        "asOf": "2026-12-17",
+        "source": "IMF World Economic Outlook",
+        "url": "https://www.imf.org/external/datamapper/PCPIPCH@WEO",
+        "attribution": "Source: International Monetary Fund, World Economic Outlook",
+        "sample": false,
+        "stale": false
+      },
+      "policyRate": {
+        "value": 2.25,
+        "period": "2026-08",
+        "asOf": "2026-12-17",
+        "source": "Bank for International Settlements",
+        "url": "https://data.bis.org/topics/CBPOL",
+        "attribution": "Source: BIS, central bank policy rates",
+        "sample": false,
+        "stale": false
+      },
+      "unemployment": {
+        "value": 13.0,
+        "period": "2025",
+        "asOf": "2026-12-17",
+        "source": "IMF World Economic Outlook",
+        "url": "https://www.imf.org/external/datamapper/LUR@WEO",
+        "attribution": "Source: International Monetary Fund, World Economic Outlook",
+        "sample": false,
+        "stale": false
+      },
+      "fxYoY": {
+        "value": 1.4,
+        "period": null,
+        "asOf": null,
+        "source": null,
+        "url": null,
+        "attribution": null,
+        "sample": true,
+        "stale": false
+      }
+    },
+    "statsAsOf": "2026-12-17",
+    "statsSample": true
   },
-  "nameIn": "Morocco",
-  "moodReason": "Unemployment dipped with new building and factory jobs, but work in drought-hit rural areas remains scarce."
- },
- {
-  "iso_n3": "012",
-  "name": "Algeria",
-  "region": "Africa",
-  "currency": "DZD",
-  "topic": "Trade",
-  "mood": "negative",
-  "headline": "Lower gas prices shrink Algeria's trade surplus",
-  "summary": "Algeria's trade surplus, the gap between what it sells and buys abroad, narrowed this year as European gas prices fell. Oil and gas make up over 90% of exports, so lower prices reduce the money available for public spending and imports.",
-  "impacts": [
-   "Your subsidised staples, like bread, milk and fuel, are expected to keep their current prices for now.",
-   "If you buy imported goods, tighter import rules could mean fewer choices and higher shop prices.",
-   "If you work in the public sector, smaller energy revenues may slow future pay rises."
-  ],
-  "stats": {
-   "inflation": 3.9,
-   "policyRate": 2.75,
-   "unemployment": 9.6,
-   "fxYoY": -1.6
+  {
+    "iso_n3": "012",
+    "name": "Algeria",
+    "region": "Africa",
+    "currency": "DZD",
+    "topic": "Trade",
+    "mood": "negative",
+    "headline": "Lower gas prices shrink Algeria's trade surplus",
+    "summary": "Algeria's trade surplus, the gap between what it sells and buys abroad, narrowed this year as European gas prices fell. Oil and gas make up over 90% of exports, so lower prices reduce the money available for public spending and imports.",
+    "impacts": [
+      "Your subsidised staples, like bread, milk and fuel, are expected to keep their current prices for now.",
+      "If you buy imported goods, tighter import rules could mean fewer choices and higher shop prices.",
+      "If you work in the public sector, smaller energy revenues may slow future pay rises."
+    ],
+    "stats": {
+      "inflation": 1.4,
+      "policyRate": 2.75,
+      "unemployment": 9.6,
+      "fxYoY": -1.6
+    },
+    "nameIn": "Algeria",
+    "moodReason": "Lower gas income shrinks the money available for public spending, which many households rely on.",
+    "stats_meta": {
+      "inflation": {
+        "value": 1.4,
+        "period": "2025",
+        "asOf": "2026-12-17",
+        "source": "IMF World Economic Outlook",
+        "url": "https://www.imf.org/external/datamapper/PCPIPCH@WEO",
+        "attribution": "Source: International Monetary Fund, World Economic Outlook",
+        "sample": false,
+        "stale": false
+      },
+      "policyRate": {
+        "value": 2.75,
+        "period": null,
+        "asOf": null,
+        "source": null,
+        "url": null,
+        "attribution": null,
+        "sample": true,
+        "stale": false
+      },
+      "unemployment": {
+        "value": 9.6,
+        "period": null,
+        "asOf": null,
+        "source": null,
+        "url": null,
+        "attribution": null,
+        "sample": true,
+        "stale": false
+      },
+      "fxYoY": {
+        "value": -1.6,
+        "period": null,
+        "asOf": null,
+        "source": null,
+        "url": null,
+        "attribution": null,
+        "sample": true,
+        "stale": false
+      }
+    },
+    "statsAsOf": "2026-12-17",
+    "statsSample": true
   },
-  "nameIn": "Algeria",
-  "moodReason": "Lower gas income shrinks the money available for public spending, which many households rely on."
- },
- {
-  "iso_n3": "024",
-  "name": "Angola",
-  "region": "Africa",
-  "currency": "AOA",
-  "topic": "Wages",
-  "mood": "mixed",
-  "headline": "Angola raises minimum wage as prices keep climbing",
-  "summary": "The government confirmed a further step up in the national minimum wage from January. Supporters say workers need relief after years of high inflation; critics say small firms, already hit by lower oil earnings, may hire fewer people.",
-  "impacts": [
-   "If you earn the minimum wage, your monthly pay will rise from January, though prices are also rising.",
-   "Your food and transport costs are still climbing by about 15% a year, eating into pay gains.",
-   "If you work for a small business, your employer may delay hiring or cut hours to cover costs."
-  ],
-  "stats": {
-   "inflation": 15.6,
-   "policyRate": 17.5,
-   "unemployment": 29.2,
-   "fxYoY": -2.2
+  {
+    "iso_n3": "024",
+    "name": "Angola",
+    "region": "Africa",
+    "currency": "AOA",
+    "topic": "Wages",
+    "mood": "mixed",
+    "headline": "Angola raises minimum wage as prices keep climbing",
+    "summary": "The government confirmed a further step up in the national minimum wage from January. Supporters say workers need relief after years of high inflation; critics say small firms, already hit by lower oil earnings, may hire fewer people.",
+    "impacts": [
+      "If you earn the minimum wage, your monthly pay will rise from January, though prices are also rising.",
+      "Your food and transport costs are still climbing by about 15% a year, eating into pay gains.",
+      "If you work for a small business, your employer may delay hiring or cut hours to cover costs."
+    ],
+    "stats": {
+      "inflation": 20.2,
+      "policyRate": 17.5,
+      "unemployment": 29.2,
+      "fxYoY": -2.2
+    },
+    "nameIn": "Angola",
+    "moodReason": "A higher minimum wage brings some relief, but rising prices may eat into the gain.",
+    "stats_meta": {
+      "inflation": {
+        "value": 20.2,
+        "period": "2025",
+        "asOf": "2026-12-17",
+        "source": "IMF World Economic Outlook",
+        "url": "https://www.imf.org/external/datamapper/PCPIPCH@WEO",
+        "attribution": "Source: International Monetary Fund, World Economic Outlook",
+        "sample": false,
+        "stale": false
+      },
+      "policyRate": {
+        "value": 17.5,
+        "period": null,
+        "asOf": null,
+        "source": null,
+        "url": null,
+        "attribution": null,
+        "sample": true,
+        "stale": false
+      },
+      "unemployment": {
+        "value": 29.2,
+        "period": null,
+        "asOf": null,
+        "source": null,
+        "url": null,
+        "attribution": null,
+        "sample": true,
+        "stale": false
+      },
+      "fxYoY": {
+        "value": -2.2,
+        "period": null,
+        "asOf": null,
+        "source": null,
+        "url": null,
+        "attribution": null,
+        "sample": true,
+        "stale": false
+      }
+    },
+    "statsAsOf": "2026-12-17",
+    "statsSample": true
   },
-  "nameIn": "Angola",
-  "moodReason": "A higher minimum wage brings some relief, but rising prices may eat into the gain."
- },
- {
-  "iso_n3": "834",
-  "name": "Tanzania",
-  "region": "Africa",
-  "currency": "TZS",
-  "topic": "Trade",
-  "mood": "positive",
-  "headline": "Gold and tourism earnings lift Tanzania's shilling",
-  "summary": "Strong gold exports and a busy tourist season pushed foreign earnings higher this year, the central bank said. That extra income in dollars has helped the shilling gain about 2% and kept inflation low.",
-  "impacts": [
-   "Your imported goods, such as fuel and electronics, may become slightly cheaper as the shilling strengthens.",
-   "If you work in tourism or hotels, steady visitor numbers support jobs and tips into next year.",
-   "Everyday prices are rising slowly, about 3 shillings more for every 100 spent, so even modest pay rises can keep up."
-  ],
-  "stats": {
-   "inflation": 3.4,
-   "policyRate": 5.75,
-   "unemployment": 8.6,
-   "fxYoY": 2.1
+  {
+    "iso_n3": "834",
+    "name": "Tanzania",
+    "region": "Africa",
+    "currency": "TZS",
+    "topic": "Trade",
+    "mood": "positive",
+    "headline": "Gold and tourism earnings lift Tanzania's shilling",
+    "summary": "Strong gold exports and a busy tourist season pushed foreign earnings higher this year, the central bank said. That extra income in dollars has helped the shilling gain about 2% and kept inflation low.",
+    "impacts": [
+      "Your imported goods, such as fuel and electronics, may become slightly cheaper as the shilling strengthens.",
+      "If you work in tourism or hotels, steady visitor numbers support jobs and tips into next year.",
+      "Everyday prices are rising slowly, about 3 shillings more for every 100 spent, so even modest pay rises can keep up."
+    ],
+    "stats": {
+      "inflation": 3.3,
+      "policyRate": 5.75,
+      "unemployment": 8.6,
+      "fxYoY": 2.1
+    },
+    "nameIn": "Tanzania",
+    "moodReason": "Strong gold and tourism earnings have steadied the shilling, helping keep imported goods affordable.",
+    "stats_meta": {
+      "inflation": {
+        "value": 3.3,
+        "period": "2025",
+        "asOf": "2026-12-17",
+        "source": "IMF World Economic Outlook",
+        "url": "https://www.imf.org/external/datamapper/PCPIPCH@WEO",
+        "attribution": "Source: International Monetary Fund, World Economic Outlook",
+        "sample": false,
+        "stale": false
+      },
+      "policyRate": {
+        "value": 5.75,
+        "period": null,
+        "asOf": null,
+        "source": null,
+        "url": null,
+        "attribution": null,
+        "sample": true,
+        "stale": false
+      },
+      "unemployment": {
+        "value": 8.6,
+        "period": null,
+        "asOf": null,
+        "source": null,
+        "url": null,
+        "attribution": null,
+        "sample": true,
+        "stale": false
+      },
+      "fxYoY": {
+        "value": 2.1,
+        "period": null,
+        "asOf": null,
+        "source": null,
+        "url": null,
+        "attribution": null,
+        "sample": true,
+        "stale": false
+      }
+    },
+    "statsAsOf": "2026-12-17",
+    "statsSample": true
   },
-  "nameIn": "Tanzania",
-  "moodReason": "Strong gold and tourism earnings have steadied the shilling, helping keep imported goods affordable."
- },
- {
-  "iso_n3": "682",
-  "name": "Saudi Arabia",
-  "region": "Middle East and Central Asia",
-  "currency": "SAR",
-  "topic": "Energy",
-  "mood": "mixed",
-  "headline": "Saudi Arabia pumps more oil but earns less per barrel",
-  "summary": "Saudi Arabia raised oil output again under its OPEC+ agreement, but lower world prices kept oil income roughly flat. The government plans a modest budget deficit for 2027 and will borrow to protect major building projects.",
-  "impacts": [
-   "Your petrol price at the pump stays fixed by the government, so filling up should cost the same next month.",
-   "If you work for a contractor on state projects, some payments may arrive more slowly as spending is reprioritised.",
-   "Your savings in riyals keep their value against the dollar because the currency is pegged."
-  ],
-  "stats": {
-   "inflation": 2,
-   "policyRate": 4,
-   "unemployment": 3.6,
-   "fxYoY": 0
+  {
+    "iso_n3": "682",
+    "name": "Saudi Arabia",
+    "region": "Middle East and Central Asia",
+    "currency": "SAR",
+    "topic": "Energy",
+    "mood": "mixed",
+    "headline": "Saudi Arabia pumps more oil but earns less per barrel",
+    "summary": "Saudi Arabia raised oil output again under its OPEC+ agreement, but lower world prices kept oil income roughly flat. The government plans a modest budget deficit for 2027 and will borrow to protect major building projects.",
+    "impacts": [
+      "Your petrol price at the pump stays fixed by the government, so filling up should cost the same next month.",
+      "If you work for a contractor on state projects, some payments may arrive more slowly as spending is reprioritised.",
+      "Your savings in riyals keep their value against the dollar because the currency is pegged."
+    ],
+    "stats": {
+      "inflation": 2.0,
+      "policyRate": 4.5,
+      "unemployment": 3.2,
+      "fxYoY": 0
+    },
+    "nameIn": "Saudi Arabia",
+    "moodReason": "Oil income is flat despite higher output, and a planned deficit may limit growth in public spending.",
+    "stats_meta": {
+      "inflation": {
+        "value": 2.0,
+        "period": "2025",
+        "asOf": "2026-12-17",
+        "source": "IMF World Economic Outlook",
+        "url": "https://www.imf.org/external/datamapper/PCPIPCH@WEO",
+        "attribution": "Source: International Monetary Fund, World Economic Outlook",
+        "sample": false,
+        "stale": false
+      },
+      "policyRate": {
+        "value": 4.5,
+        "period": "2026-11",
+        "asOf": "2026-12-17",
+        "source": "Bank for International Settlements",
+        "url": "https://data.bis.org/topics/CBPOL",
+        "attribution": "Source: BIS, central bank policy rates",
+        "sample": false,
+        "stale": false
+      },
+      "unemployment": {
+        "value": 3.2,
+        "period": "2025",
+        "asOf": "2026-12-17",
+        "source": "IMF World Economic Outlook",
+        "url": "https://www.imf.org/external/datamapper/LUR@WEO",
+        "attribution": "Source: International Monetary Fund, World Economic Outlook",
+        "sample": false,
+        "stale": false
+      },
+      "fxYoY": {
+        "value": 0,
+        "period": null,
+        "asOf": null,
+        "source": null,
+        "url": null,
+        "attribution": null,
+        "sample": true,
+        "stale": false
+      }
+    },
+    "statsAsOf": "2026-12-17",
+    "statsSample": true
   },
-  "nameIn": "Saudi Arabia",
-  "moodReason": "Oil income is flat despite higher output, and a planned deficit may limit growth in public spending."
- },
- {
-  "iso_n3": "784",
-  "name": "United Arab Emirates",
-  "region": "Middle East and Central Asia",
-  "currency": "AED",
-  "topic": "Housing",
-  "mood": "positive",
-  "headline": "Rent rises slow in the UAE as new homes reach the market",
-  "summary": "Rent increases in the UAE's largest cities slowed sharply this year as thousands of newly built apartments were completed. Supporters of the building boom say extra supply helps tenants, while critics warn it could weigh on property values.",
-  "impacts": [
-   "If your lease is up for renewal, you may face a smaller rent increase than last year.",
-   "If you own a flat as an investment, rental income may grow more slowly.",
-   "Your mortgage rate may ease slightly as the central bank follows lower US interest rates."
-  ],
-  "stats": {
-   "inflation": 1.8,
-   "policyRate": 3.65,
-   "unemployment": 2.1,
-   "fxYoY": 0
+  {
+    "iso_n3": "784",
+    "name": "United Arab Emirates",
+    "region": "Middle East and Central Asia",
+    "currency": "AED",
+    "topic": "Housing",
+    "mood": "positive",
+    "headline": "Rent rises slow in the UAE as new homes reach the market",
+    "summary": "Rent increases in the UAE's largest cities slowed sharply this year as thousands of newly built apartments were completed. Supporters of the building boom say extra supply helps tenants, while critics warn it could weigh on property values.",
+    "impacts": [
+      "If your lease is up for renewal, you may face a smaller rent increase than last year.",
+      "If you own a flat as an investment, rental income may grow more slowly.",
+      "Your mortgage rate may ease slightly as the central bank follows lower US interest rates."
+    ],
+    "stats": {
+      "inflation": 1.3,
+      "policyRate": 3.65,
+      "unemployment": 2.1,
+      "fxYoY": 0
+    },
+    "nameIn": "the United Arab Emirates",
+    "moodReason": "Many new apartments have slowed rent rises, giving tenants more choice and bargaining power.",
+    "stats_meta": {
+      "inflation": {
+        "value": 1.3,
+        "period": "2025",
+        "asOf": "2026-12-17",
+        "source": "IMF World Economic Outlook",
+        "url": "https://www.imf.org/external/datamapper/PCPIPCH@WEO",
+        "attribution": "Source: International Monetary Fund, World Economic Outlook",
+        "sample": false,
+        "stale": false
+      },
+      "policyRate": {
+        "value": 3.65,
+        "period": null,
+        "asOf": null,
+        "source": null,
+        "url": null,
+        "attribution": null,
+        "sample": true,
+        "stale": false
+      },
+      "unemployment": {
+        "value": 2.1,
+        "period": null,
+        "asOf": null,
+        "source": null,
+        "url": null,
+        "attribution": null,
+        "sample": true,
+        "stale": false
+      },
+      "fxYoY": {
+        "value": 0,
+        "period": null,
+        "asOf": null,
+        "source": null,
+        "url": null,
+        "attribution": null,
+        "sample": true,
+        "stale": false
+      }
+    },
+    "statsAsOf": "2026-12-17",
+    "statsSample": true
   },
-  "nameIn": "the United Arab Emirates",
-  "moodReason": "Many new apartments have slowed rent rises, giving tenants more choice and bargaining power."
- },
- {
-  "iso_n3": "376",
-  "name": "Israel",
-  "region": "Middle East and Central Asia",
-  "currency": "ILS",
-  "topic": "Rates",
-  "mood": "positive",
-  "headline": "Bank of Israel trims interest rates as inflation settles",
-  "summary": "The Bank of Israel cut its main interest rate by a quarter point to 3.75%. Inflation is now close to its 1–3% target range and a stronger shekel has made imports cheaper.",
-  "impacts": [
-   "If you have a variable-rate mortgage, your monthly payment should fall slightly from next month.",
-   "Your savings deposit will likely earn a little less interest.",
-   "Imported goods such as electronics and cars may cost you a little less thanks to the stronger shekel."
-  ],
-  "stats": {
-   "inflation": 2.6,
-   "policyRate": 3.75,
-   "unemployment": 3,
-   "fxYoY": 4
+  {
+    "iso_n3": "376",
+    "name": "Israel",
+    "region": "Middle East and Central Asia",
+    "currency": "ILS",
+    "topic": "Rates",
+    "mood": "positive",
+    "headline": "Bank of Israel trims interest rates as inflation settles",
+    "summary": "The Bank of Israel cut its main interest rate by a quarter point to 3.75%. Inflation is now close to its 1–3% target range and a stronger shekel has made imports cheaper.",
+    "impacts": [
+      "If you have a variable-rate mortgage, your monthly payment should fall slightly from next month.",
+      "Your savings deposit will likely earn a little less interest.",
+      "Imported goods such as electronics and cars may cost you a little less thanks to the stronger shekel."
+    ],
+    "stats": {
+      "inflation": 1.1,
+      "policyRate": 3.25,
+      "unemployment": 3.1,
+      "fxYoY": 0.3
+    },
+    "nameIn": "Israel",
+    "moodReason": "A rate cut can lower loan costs, and a stronger shekel makes imported goods cheaper.",
+    "stats_meta": {
+      "inflation": {
+        "value": 1.1,
+        "period": "2026-10",
+        "asOf": "2026-12-17",
+        "source": "OECD",
+        "url": "https://data-explorer.oecd.org/",
+        "attribution": "Source: OECD Data Explorer (CC BY 4.0)",
+        "sample": false,
+        "stale": false
+      },
+      "policyRate": {
+        "value": 3.25,
+        "period": "2026-11",
+        "asOf": "2026-12-17",
+        "source": "Bank for International Settlements",
+        "url": "https://data.bis.org/topics/CBPOL",
+        "attribution": "Source: BIS, central bank policy rates",
+        "sample": false,
+        "stale": false
+      },
+      "unemployment": {
+        "value": 3.1,
+        "period": "2026-10",
+        "asOf": "2026-12-17",
+        "source": "OECD",
+        "url": "https://data-explorer.oecd.org/",
+        "attribution": "Source: OECD Data Explorer (CC BY 4.0)",
+        "sample": false,
+        "stale": false
+      },
+      "fxYoY": {
+        "value": 0.3,
+        "period": "2026-11",
+        "asOf": "2026-12-17",
+        "source": "European Central Bank",
+        "url": "https://data.ecb.europa.eu/data/datasets/EXR",
+        "attribution": "Source: ECB euro foreign exchange reference rates",
+        "sample": false,
+        "stale": false
+      }
+    },
+    "statsAsOf": "2026-12-17",
+    "statsSample": false
   },
-  "nameIn": "Israel",
-  "moodReason": "A rate cut can lower loan costs, and a stronger shekel makes imported goods cheaper."
- },
- {
-  "iso_n3": "364",
-  "name": "Iran",
-  "region": "Middle East and Central Asia",
-  "currency": "IRR",
-  "topic": "Food prices",
-  "mood": "negative",
-  "headline": "Food prices climb in Iran as the rial weakens again",
-  "summary": "The Statistical Centre of Iran reported food prices up sharply over the year, driven by a weaker rial that raises the cost of imported grain and animal feed. International sanctions limit access to foreign currency, which adds pressure on prices.",
-  "impacts": [
-   "Your weekly grocery bill, especially for meat, dairy and rice, is likely to keep rising.",
-   "If you hold savings in rials, their buying power continues to shrink.",
-   "If your wage is not raised in line with prices, your real income falls."
-  ],
-  "stats": {
-   "inflation": 38.5,
-   "policyRate": 23,
-   "unemployment": 8,
-   "fxYoY": -28
+  {
+    "iso_n3": "364",
+    "name": "Iran",
+    "region": "Middle East and Central Asia",
+    "currency": "IRR",
+    "topic": "Food prices",
+    "mood": "negative",
+    "headline": "Food prices climb in Iran as the rial weakens again",
+    "summary": "The Statistical Centre of Iran reported food prices up sharply over the year, driven by a weaker rial that raises the cost of imported grain and animal feed. International sanctions limit access to foreign currency, which adds pressure on prices.",
+    "impacts": [
+      "Your weekly grocery bill, especially for meat, dairy and rice, is likely to keep rising.",
+      "If you hold savings in rials, their buying power continues to shrink.",
+      "If your wage is not raised in line with prices, your real income falls."
+    ],
+    "stats": {
+      "inflation": 50.6,
+      "policyRate": 23,
+      "unemployment": 7.5,
+      "fxYoY": -28
+    },
+    "nameIn": "Iran",
+    "moodReason": "A weaker rial pushes up the cost of food and imported goods, stretching household budgets.",
+    "stats_meta": {
+      "inflation": {
+        "value": 50.6,
+        "period": "2025",
+        "asOf": "2026-12-17",
+        "source": "IMF World Economic Outlook",
+        "url": "https://www.imf.org/external/datamapper/PCPIPCH@WEO",
+        "attribution": "Source: International Monetary Fund, World Economic Outlook",
+        "sample": false,
+        "stale": false
+      },
+      "policyRate": {
+        "value": 23,
+        "period": null,
+        "asOf": null,
+        "source": null,
+        "url": null,
+        "attribution": null,
+        "sample": true,
+        "stale": false
+      },
+      "unemployment": {
+        "value": 7.5,
+        "period": "2025",
+        "asOf": "2026-12-17",
+        "source": "IMF World Economic Outlook",
+        "url": "https://www.imf.org/external/datamapper/LUR@WEO",
+        "attribution": "Source: International Monetary Fund, World Economic Outlook",
+        "sample": false,
+        "stale": false
+      },
+      "fxYoY": {
+        "value": -28,
+        "period": null,
+        "asOf": null,
+        "source": null,
+        "url": null,
+        "attribution": null,
+        "sample": true,
+        "stale": false
+      }
+    },
+    "statsAsOf": "2026-12-17",
+    "statsSample": true
   },
-  "nameIn": "Iran",
-  "moodReason": "A weaker rial pushes up the cost of food and imported goods, stretching household budgets."
- },
- {
-  "iso_n3": "368",
-  "name": "Iraq",
-  "region": "Middle East and Central Asia",
-  "currency": "IQD",
-  "topic": "Wages",
-  "mood": "mixed",
-  "headline": "Lower oil income puts pressure on Iraq's public pay bill",
-  "summary": "Oil sales fund most of Iraq's budget, and softer prices have tightened the money available for public salaries, which cover millions of workers. The finance ministry says wages will be paid in full, though some payments may arrive a few days late.",
-  "impacts": [
-   "If you work for the state, your salary may arrive later in the month than usual.",
-   "If you run a local shop, customers may spend more cautiously around payday delays.",
-   "Your hopes of a new public-sector job may face a longer wait as hiring slows."
-  ],
-  "stats": {
-   "inflation": 3,
-   "policyRate": 5.5,
-   "unemployment": 15.5,
-   "fxYoY": 0
+  {
+    "iso_n3": "368",
+    "name": "Iraq",
+    "region": "Middle East and Central Asia",
+    "currency": "IQD",
+    "topic": "Wages",
+    "mood": "mixed",
+    "headline": "Lower oil income puts pressure on Iraq's public pay bill",
+    "summary": "Oil sales fund most of Iraq's budget, and softer prices have tightened the money available for public salaries, which cover millions of workers. The finance ministry says wages will be paid in full, though some payments may arrive a few days late.",
+    "impacts": [
+      "If you work for the state, your salary may arrive later in the month than usual.",
+      "If you run a local shop, customers may spend more cautiously around payday delays.",
+      "Your hopes of a new public-sector job may face a longer wait as hiring slows."
+    ],
+    "stats": {
+      "inflation": 0.3,
+      "policyRate": 5.5,
+      "unemployment": 15.5,
+      "fxYoY": 0
+    },
+    "nameIn": "Iraq",
+    "moodReason": "Lower oil income tightens money for public salaries, which millions of workers and families depend on.",
+    "stats_meta": {
+      "inflation": {
+        "value": 0.3,
+        "period": "2025",
+        "asOf": "2026-12-17",
+        "source": "IMF World Economic Outlook",
+        "url": "https://www.imf.org/external/datamapper/PCPIPCH@WEO",
+        "attribution": "Source: International Monetary Fund, World Economic Outlook",
+        "sample": false,
+        "stale": false
+      },
+      "policyRate": {
+        "value": 5.5,
+        "period": null,
+        "asOf": null,
+        "source": null,
+        "url": null,
+        "attribution": null,
+        "sample": true,
+        "stale": false
+      },
+      "unemployment": {
+        "value": 15.5,
+        "period": null,
+        "asOf": null,
+        "source": null,
+        "url": null,
+        "attribution": null,
+        "sample": true,
+        "stale": false
+      },
+      "fxYoY": {
+        "value": 0,
+        "period": null,
+        "asOf": null,
+        "source": null,
+        "url": null,
+        "attribution": null,
+        "sample": true,
+        "stale": false
+      }
+    },
+    "statsAsOf": "2026-12-17",
+    "statsSample": true
   },
-  "nameIn": "Iraq",
-  "moodReason": "Lower oil income tightens money for public salaries, which millions of workers and families depend on."
- },
- {
-  "iso_n3": "586",
-  "name": "Pakistan",
-  "region": "Middle East and Central Asia",
-  "currency": "PKR",
-  "topic": "Remittances",
-  "mood": "positive",
-  "headline": "Money sent home by Pakistanis abroad hits a record",
-  "summary": "The State Bank of Pakistan reported record remittances, money sent home by workers abroad, mainly from Gulf countries and the UK. More of it now flows through banks rather than informal channels, helping to steady the rupee.",
-  "impacts": [
-   "If family abroad sends you money, more banks and apps now offer faster, cheaper transfers.",
-   "Your imported essentials, like cooking oil and fuel, face less price pressure from a steadier rupee.",
-   "If you borrow, loan rates may keep easing as the central bank gains room to cut."
-  ],
-  "stats": {
-   "inflation": 5.5,
-   "policyRate": 10.5,
-   "unemployment": 7,
-   "fxYoY": -2.5
+  {
+    "iso_n3": "586",
+    "name": "Pakistan",
+    "region": "Middle East and Central Asia",
+    "currency": "PKR",
+    "topic": "Remittances",
+    "mood": "positive",
+    "headline": "Money sent home by Pakistanis abroad hits a record",
+    "summary": "The State Bank of Pakistan reported record remittances, money sent home by workers abroad, mainly from Gulf countries and the UK. More of it now flows through banks rather than informal channels, helping to steady the rupee.",
+    "impacts": [
+      "If family abroad sends you money, more banks and apps now offer faster, cheaper transfers.",
+      "Your imported essentials, like cooking oil and fuel, face less price pressure from a steadier rupee.",
+      "If you borrow, loan rates may keep easing as the central bank gains room to cut."
+    ],
+    "stats": {
+      "inflation": 4.5,
+      "policyRate": 10.5,
+      "unemployment": 7.1,
+      "fxYoY": -2.5
+    },
+    "nameIn": "Pakistan",
+    "moodReason": "Record money sent home from abroad supports family spending and the country's supply of foreign currency.",
+    "stats_meta": {
+      "inflation": {
+        "value": 4.5,
+        "period": "2025",
+        "asOf": "2026-12-17",
+        "source": "IMF World Economic Outlook",
+        "url": "https://www.imf.org/external/datamapper/PCPIPCH@WEO",
+        "attribution": "Source: International Monetary Fund, World Economic Outlook",
+        "sample": false,
+        "stale": false
+      },
+      "policyRate": {
+        "value": 10.5,
+        "period": null,
+        "asOf": null,
+        "source": null,
+        "url": null,
+        "attribution": null,
+        "sample": true,
+        "stale": false
+      },
+      "unemployment": {
+        "value": 7.1,
+        "period": "2025",
+        "asOf": "2026-12-17",
+        "source": "IMF World Economic Outlook",
+        "url": "https://www.imf.org/external/datamapper/LUR@WEO",
+        "attribution": "Source: International Monetary Fund, World Economic Outlook",
+        "sample": false,
+        "stale": false
+      },
+      "fxYoY": {
+        "value": -2.5,
+        "period": null,
+        "asOf": null,
+        "source": null,
+        "url": null,
+        "attribution": null,
+        "sample": true,
+        "stale": false
+      }
+    },
+    "statsAsOf": "2026-12-17",
+    "statsSample": true
   },
-  "nameIn": "Pakistan",
-  "moodReason": "Record money sent home from abroad supports family spending and the country's supply of foreign currency."
- },
- {
-  "iso_n3": "398",
-  "name": "Kazakhstan",
-  "region": "Middle East and Central Asia",
-  "currency": "KZT",
-  "topic": "Inflation",
-  "mood": "negative",
-  "headline": "Higher utility bills keep Kazakhstan's inflation in double digits",
-  "summary": "Inflation in Kazakhstan stayed above 11% as the government continued raising regulated prices for heating, electricity and fuel. Supporters say the increases fund overdue repairs to ageing networks; critics say they squeeze household budgets in winter.",
-  "impacts": [
-   "Your winter heating and electricity bills are likely to be noticeably higher than last year.",
-   "If you take out a loan, expect high interest rates while the central bank fights inflation.",
-   "Your tenge deposits earn high interest, which may help savings keep pace with prices."
-  ],
-  "stats": {
-   "inflation": 11.5,
-   "policyRate": 17,
-   "unemployment": 4.6,
-   "fxYoY": -6
+  {
+    "iso_n3": "398",
+    "name": "Kazakhstan",
+    "region": "Middle East and Central Asia",
+    "currency": "KZT",
+    "topic": "Inflation",
+    "mood": "negative",
+    "headline": "Higher utility bills keep Kazakhstan's inflation in double digits",
+    "summary": "Inflation in Kazakhstan stayed above 11% as the government continued raising regulated prices for heating, electricity and fuel. Supporters say the increases fund overdue repairs to ageing networks; critics say they squeeze household budgets in winter.",
+    "impacts": [
+      "Your winter heating and electricity bills are likely to be noticeably higher than last year.",
+      "If you take out a loan, expect high interest rates while the central bank fights inflation.",
+      "Your tenge deposits earn high interest, which may help savings keep pace with prices."
+    ],
+    "stats": {
+      "inflation": 11.4,
+      "policyRate": 17,
+      "unemployment": 4.6,
+      "fxYoY": -6
+    },
+    "nameIn": "Kazakhstan",
+    "moodReason": "Higher heating, power and fuel bills keep inflation above 11%, raising household costs.",
+    "stats_meta": {
+      "inflation": {
+        "value": 11.4,
+        "period": "2025",
+        "asOf": "2026-12-17",
+        "source": "IMF World Economic Outlook",
+        "url": "https://www.imf.org/external/datamapper/PCPIPCH@WEO",
+        "attribution": "Source: International Monetary Fund, World Economic Outlook",
+        "sample": false,
+        "stale": false
+      },
+      "policyRate": {
+        "value": 17,
+        "period": null,
+        "asOf": null,
+        "source": null,
+        "url": null,
+        "attribution": null,
+        "sample": true,
+        "stale": false
+      },
+      "unemployment": {
+        "value": 4.6,
+        "period": "2025",
+        "asOf": "2026-12-17",
+        "source": "IMF World Economic Outlook",
+        "url": "https://www.imf.org/external/datamapper/LUR@WEO",
+        "attribution": "Source: International Monetary Fund, World Economic Outlook",
+        "sample": false,
+        "stale": false
+      },
+      "fxYoY": {
+        "value": -6,
+        "period": null,
+        "asOf": null,
+        "source": null,
+        "url": null,
+        "attribution": null,
+        "sample": true,
+        "stale": false
+      }
+    },
+    "statsAsOf": "2026-12-17",
+    "statsSample": true
   },
-  "nameIn": "Kazakhstan",
-  "moodReason": "Higher heating, power and fuel bills keep inflation above 11%, raising household costs."
- },
- {
-  "iso_n3": "156",
-  "name": "China",
-  "region": "Asia-Pacific",
-  "currency": "CNY",
-  "topic": "Prices",
-  "mood": "mixed",
-  "headline": "China's consumer prices barely rise as shoppers stay cautious",
-  "summary": "The national statistics office said consumer prices rose just 0.3% from a year earlier in November. Weak demand for big purchases and a soft property market are keeping prices flat, even as the government expands trade-in subsidies for household goods.",
-  "impacts": [
-   "Your everyday shopping costs are almost unchanged from last year, so wages go slightly further.",
-   "If you buy an appliance or car, trade-in subsidies may cut the price noticeably.",
-   "Your bank savings earn very little interest, as deposit rates remain near record lows."
-  ],
-  "stats": {
-   "inflation": 0.3,
-   "policyRate": 1.3,
-   "unemployment": 5.1,
-   "fxYoY": 1.5
+  {
+    "iso_n3": "156",
+    "name": "China",
+    "region": "Asia-Pacific",
+    "currency": "CNY",
+    "topic": "Prices",
+    "mood": "mixed",
+    "headline": "China's consumer prices barely rise as shoppers stay cautious",
+    "summary": "The national statistics office said consumer prices rose just 0.3% from a year earlier in November. Weak demand for big purchases and a soft property market are keeping prices flat, even as the government expands trade-in subsidies for household goods.",
+    "impacts": [
+      "Your everyday shopping costs are almost unchanged from last year, so wages go slightly further.",
+      "If you buy an appliance or car, trade-in subsidies may cut the price noticeably.",
+      "Your bank savings earn very little interest, as deposit rates remain near record lows."
+    ],
+    "stats": {
+      "inflation": 0.6,
+      "policyRate": 3.0,
+      "unemployment": 5.1,
+      "fxYoY": 6.6
+    },
+    "nameIn": "China",
+    "moodReason": "Prices are barely rising, which helps shoppers, but weak demand and a soft property market weigh on confidence.",
+    "stats_meta": {
+      "inflation": {
+        "value": 0.6,
+        "period": "2026-11",
+        "asOf": "2026-12-17",
+        "source": "OECD",
+        "url": "https://data-explorer.oecd.org/",
+        "attribution": "Source: OECD Data Explorer (CC BY 4.0)",
+        "sample": false,
+        "stale": false
+      },
+      "policyRate": {
+        "value": 3.0,
+        "period": "2026-11",
+        "asOf": "2026-12-17",
+        "source": "Bank for International Settlements",
+        "url": "https://data.bis.org/topics/CBPOL",
+        "attribution": "Source: BIS, central bank policy rates",
+        "sample": false,
+        "stale": false
+      },
+      "unemployment": {
+        "value": 5.1,
+        "period": "2025",
+        "asOf": "2026-12-17",
+        "source": "IMF World Economic Outlook",
+        "url": "https://www.imf.org/external/datamapper/LUR@WEO",
+        "attribution": "Source: International Monetary Fund, World Economic Outlook",
+        "sample": false,
+        "stale": false
+      },
+      "fxYoY": {
+        "value": 6.6,
+        "period": "2026-11",
+        "asOf": "2026-12-17",
+        "source": "European Central Bank",
+        "url": "https://data.ecb.europa.eu/data/datasets/EXR",
+        "attribution": "Source: ECB euro foreign exchange reference rates",
+        "sample": false,
+        "stale": false
+      }
+    },
+    "statsAsOf": "2026-12-17",
+    "statsSample": false
   },
-  "nameIn": "China",
-  "moodReason": "Prices are barely rising, which helps shoppers, but weak demand and a soft property market weigh on confidence."
- },
- {
-  "iso_n3": "356",
-  "name": "India",
-  "region": "Asia-Pacific",
-  "currency": "INR",
-  "topic": "Food prices",
-  "mood": "positive",
-  "headline": "Vegetable prices ease in India after a strong harvest season",
-  "summary": "Retail inflation stayed near 3.2% as prices of onions, tomatoes and pulses fell after good monsoon rains boosted harvests. The Reserve Bank of India kept its key lending rate at 5.25%, saying it wants to see whether food prices stay low.",
-  "impacts": [
-   "Your weekly vegetable and pulse bill should be lower than it was this time last year.",
-   "If you have a home loan, your monthly payment is unlikely to change soon.",
-   "If you are a farmer, lower market prices may reduce what you earn per crop."
-  ],
-  "stats": {
-   "inflation": 3.2,
-   "policyRate": 5.25,
-   "unemployment": 5.2,
-   "fxYoY": -2.5
+  {
+    "iso_n3": "356",
+    "name": "India",
+    "region": "Asia-Pacific",
+    "currency": "INR",
+    "topic": "Food prices",
+    "mood": "positive",
+    "headline": "Vegetable prices ease in India after a strong harvest season",
+    "summary": "Retail inflation stayed near 3.2% as prices of onions, tomatoes and pulses fell after good monsoon rains boosted harvests. The Reserve Bank of India kept its key lending rate at 5.25%, saying it wants to see whether food prices stay low.",
+    "impacts": [
+      "Your weekly vegetable and pulse bill should be lower than it was this time last year.",
+      "If you have a home loan, your monthly payment is unlikely to change soon.",
+      "If you are a farmer, lower market prices may reduce what you earn per crop."
+    ],
+    "stats": {
+      "inflation": 6.1,
+      "policyRate": 5.25,
+      "unemployment": 5.0,
+      "fxYoY": -5.1
+    },
+    "nameIn": "India",
+    "moodReason": "Cheaper vegetables and pulses after a good harvest make everyday food more affordable for families.",
+    "stats_meta": {
+      "inflation": {
+        "value": 6.1,
+        "period": "2026-10",
+        "asOf": "2026-12-17",
+        "source": "OECD",
+        "url": "https://data-explorer.oecd.org/",
+        "attribution": "Source: OECD Data Explorer (CC BY 4.0)",
+        "sample": false,
+        "stale": false
+      },
+      "policyRate": {
+        "value": 5.25,
+        "period": "2026-09",
+        "asOf": "2026-12-17",
+        "source": "Bank for International Settlements",
+        "url": "https://data.bis.org/topics/CBPOL",
+        "attribution": "Source: BIS, central bank policy rates",
+        "sample": false,
+        "stale": false
+      },
+      "unemployment": {
+        "value": 5.0,
+        "period": "2025",
+        "asOf": "2026-12-17",
+        "source": "IMF World Economic Outlook",
+        "url": "https://www.imf.org/external/datamapper/LUR@WEO",
+        "attribution": "Source: International Monetary Fund, World Economic Outlook",
+        "sample": false,
+        "stale": false
+      },
+      "fxYoY": {
+        "value": -5.1,
+        "period": "2026-11",
+        "asOf": "2026-12-17",
+        "source": "European Central Bank",
+        "url": "https://data.ecb.europa.eu/data/datasets/EXR",
+        "attribution": "Source: ECB euro foreign exchange reference rates",
+        "sample": false,
+        "stale": false
+      }
+    },
+    "statsAsOf": "2026-12-17",
+    "statsSample": false
   },
-  "nameIn": "India",
-  "moodReason": "Cheaper vegetables and pulses after a good harvest make everyday food more affordable for families."
- },
- {
-  "iso_n3": "392",
-  "name": "Japan",
-  "region": "Asia-Pacific",
-  "currency": "JPY",
-  "topic": "Wages",
-  "mood": "mixed",
-  "headline": "Japan's pay rises struggle to keep up with higher living costs",
-  "summary": "Government data show wages rose about 2.9% from a year earlier, but prices rose 2.8%, so pay after allowing for price rises was roughly flat. Unions are preparing to ask for large raises again in next spring's wage talks, while smaller firms say higher costs limit what they can offer.",
-  "impacts": [
-   "Your pay packet may be bigger, but rising food and energy prices absorb most of the gain.",
-   "If you work at a smaller firm, your raise may lag behind those at large companies.",
-   "If you hold yen savings, slightly higher interest rates help a little, though they still fall well short of price rises."
-  ],
-  "stats": {
-   "inflation": 2.8,
-   "policyRate": 0.75,
-   "unemployment": 2.5,
-   "fxYoY": -1
+  {
+    "iso_n3": "392",
+    "name": "Japan",
+    "region": "Asia-Pacific",
+    "currency": "JPY",
+    "topic": "Wages",
+    "mood": "mixed",
+    "headline": "Japan's pay rises struggle to keep up with higher living costs",
+    "summary": "Government data show wages rose about 2.9% from a year earlier, but prices rose 2.8%, so pay after allowing for price rises was roughly flat. Unions are preparing to ask for large raises again in next spring's wage talks, while smaller firms say higher costs limit what they can offer.",
+    "impacts": [
+      "Your pay packet may be bigger, but rising food and energy prices absorb most of the gain.",
+      "If you work at a smaller firm, your raise may lag behind those at large companies.",
+      "If you hold yen savings, slightly higher interest rates help a little, though they still fall well short of price rises."
+    ],
+    "stats": {
+      "inflation": 3.2,
+      "policyRate": 1.25,
+      "unemployment": 2.4,
+      "fxYoY": -2.4
+    },
+    "nameIn": "Japan",
+    "moodReason": "Pay rises are only matching price rises, so most workers' buying power is roughly unchanged.",
+    "stats_meta": {
+      "inflation": {
+        "value": 3.2,
+        "period": "2025",
+        "asOf": "2026-12-17",
+        "source": "IMF World Economic Outlook",
+        "url": "https://www.imf.org/external/datamapper/PCPIPCH@WEO",
+        "attribution": "Source: International Monetary Fund, World Economic Outlook",
+        "sample": false,
+        "stale": false
+      },
+      "policyRate": {
+        "value": 1.25,
+        "period": "2026-11",
+        "asOf": "2026-12-17",
+        "source": "Bank for International Settlements",
+        "url": "https://data.bis.org/topics/CBPOL",
+        "attribution": "Source: BIS, central bank policy rates",
+        "sample": false,
+        "stale": false
+      },
+      "unemployment": {
+        "value": 2.4,
+        "period": "2026-10",
+        "asOf": "2026-12-17",
+        "source": "OECD",
+        "url": "https://data-explorer.oecd.org/",
+        "attribution": "Source: OECD Data Explorer (CC BY 4.0)",
+        "sample": false,
+        "stale": false
+      },
+      "fxYoY": {
+        "value": -2.4,
+        "period": "2026-11",
+        "asOf": "2026-12-17",
+        "source": "European Central Bank",
+        "url": "https://data.ecb.europa.eu/data/datasets/EXR",
+        "attribution": "Source: ECB euro foreign exchange reference rates",
+        "sample": false,
+        "stale": false
+      }
+    },
+    "statsAsOf": "2026-12-17",
+    "statsSample": false
   },
-  "nameIn": "Japan",
-  "moodReason": "Pay rises are only matching price rises, so most workers' buying power is roughly unchanged."
- },
- {
-  "iso_n3": "410",
-  "name": "South Korea",
-  "region": "Asia-Pacific",
-  "currency": "KRW",
-  "topic": "Housing",
-  "mood": "mixed",
-  "headline": "South Korea tightens mortgage rules as Seoul flat prices climb",
-  "summary": "Financial regulators lowered loan limits for buyers in parts of Seoul after apartment prices kept rising, while prices outside the capital stayed flat. Supporters say the curbs reduce household debt risk; critics say they make it harder for first-time buyers to get onto the ladder.",
-  "impacts": [
-   "If you plan to buy in Seoul, you may need a larger deposit than before.",
-   "Your jeonse (a large lump-sum deposit paid instead of monthly rent) or monthly rent could rise as fewer people manage to buy homes.",
-   "If you own a home outside the capital, its value is likely holding steady."
-  ],
-  "stats": {
-   "inflation": 2.1,
-   "policyRate": 2.5,
-   "unemployment": 2.8,
-   "fxYoY": -1.5
+  {
+    "iso_n3": "410",
+    "name": "South Korea",
+    "region": "Asia-Pacific",
+    "currency": "KRW",
+    "topic": "Housing",
+    "mood": "mixed",
+    "headline": "South Korea tightens mortgage rules as Seoul flat prices climb",
+    "summary": "Financial regulators lowered loan limits for buyers in parts of Seoul after apartment prices kept rising, while prices outside the capital stayed flat. Supporters say the curbs reduce household debt risk; critics say they make it harder for first-time buyers to get onto the ladder.",
+    "impacts": [
+      "If you plan to buy in Seoul, you may need a larger deposit than before.",
+      "Your jeonse (a large lump-sum deposit paid instead of monthly rent) or monthly rent could rise as fewer people manage to buy homes.",
+      "If you own a home outside the capital, its value is likely holding steady."
+    ],
+    "stats": {
+      "inflation": 2.7,
+      "policyRate": 3.25,
+      "unemployment": 2.5,
+      "fxYoY": 8.9
+    },
+    "nameIn": "South Korea",
+    "moodReason": "Tighter loan limits may cool Seoul flat prices but make buying a home harder for some.",
+    "stats_meta": {
+      "inflation": {
+        "value": 2.7,
+        "period": "2026-11",
+        "asOf": "2026-12-17",
+        "source": "OECD",
+        "url": "https://data-explorer.oecd.org/",
+        "attribution": "Source: OECD Data Explorer (CC BY 4.0)",
+        "sample": false,
+        "stale": false
+      },
+      "policyRate": {
+        "value": 3.25,
+        "period": "2026-11",
+        "asOf": "2026-12-17",
+        "source": "Bank for International Settlements",
+        "url": "https://data.bis.org/topics/CBPOL",
+        "attribution": "Source: BIS, central bank policy rates",
+        "sample": false,
+        "stale": false
+      },
+      "unemployment": {
+        "value": 2.5,
+        "period": "2026-10",
+        "asOf": "2026-12-17",
+        "source": "OECD",
+        "url": "https://data-explorer.oecd.org/",
+        "attribution": "Source: OECD Data Explorer (CC BY 4.0)",
+        "sample": false,
+        "stale": false
+      },
+      "fxYoY": {
+        "value": 8.9,
+        "period": "2026-11",
+        "asOf": "2026-12-17",
+        "source": "European Central Bank",
+        "url": "https://data.ecb.europa.eu/data/datasets/EXR",
+        "attribution": "Source: ECB euro foreign exchange reference rates",
+        "sample": false,
+        "stale": false
+      }
+    },
+    "statsAsOf": "2026-12-17",
+    "statsSample": false
   },
-  "nameIn": "South Korea",
-  "moodReason": "Tighter loan limits may cool Seoul flat prices but make buying a home harder for some."
- },
- {
-  "iso_n3": "360",
-  "name": "Indonesia",
-  "region": "Asia-Pacific",
-  "currency": "IDR",
-  "topic": "Currency",
-  "mood": "mixed",
-  "headline": "Indonesia's rupiah slips, and the central bank steps in to steady it",
-  "summary": "The rupiah weakened about 2% against the US dollar this year as investors moved money toward safer markets. Bank Indonesia sold dollars and held its policy rate at 4.75% to limit the slide, while keeping inflation near 2.6%.",
-  "impacts": [
-   "Your cost for imported goods, such as phones and some medicines, may edge higher.",
-   "If you travel or study abroad, your rupiah buys fewer US dollars than a year ago.",
-   "If you work in an export industry like palm oil or coal, your employer may benefit."
-  ],
-  "stats": {
-   "inflation": 2.6,
-   "policyRate": 4.75,
-   "unemployment": 4.8,
-   "fxYoY": -2
+  {
+    "iso_n3": "360",
+    "name": "Indonesia",
+    "region": "Asia-Pacific",
+    "currency": "IDR",
+    "topic": "Currency",
+    "mood": "mixed",
+    "headline": "Indonesia's rupiah slips, and the central bank steps in to steady it",
+    "summary": "The rupiah weakened about 2% against the US dollar this year as investors moved money toward safer markets. Bank Indonesia sold dollars and held its policy rate at 4.75% to limit the slide, while keeping inflation near 2.6%.",
+    "impacts": [
+      "Your cost for imported goods, such as phones and some medicines, may edge higher.",
+      "If you travel or study abroad, your rupiah buys fewer US dollars than a year ago.",
+      "If you work in an export industry like palm oil or coal, your employer may benefit."
+    ],
+    "stats": {
+      "inflation": 3.0,
+      "policyRate": 6.0,
+      "unemployment": 4.9,
+      "fxYoY": -8.4
+    },
+    "nameIn": "Indonesia",
+    "moodReason": "A slightly weaker rupiah can raise import prices, though the central bank is acting to steady it.",
+    "stats_meta": {
+      "inflation": {
+        "value": 3.0,
+        "period": "2026-11",
+        "asOf": "2026-12-17",
+        "source": "OECD",
+        "url": "https://data-explorer.oecd.org/",
+        "attribution": "Source: OECD Data Explorer (CC BY 4.0)",
+        "sample": false,
+        "stale": false
+      },
+      "policyRate": {
+        "value": 6.0,
+        "period": "2026-11",
+        "asOf": "2026-12-17",
+        "source": "Bank for International Settlements",
+        "url": "https://data.bis.org/topics/CBPOL",
+        "attribution": "Source: BIS, central bank policy rates",
+        "sample": false,
+        "stale": false
+      },
+      "unemployment": {
+        "value": 4.9,
+        "period": "2025",
+        "asOf": "2026-12-17",
+        "source": "IMF World Economic Outlook",
+        "url": "https://www.imf.org/external/datamapper/LUR@WEO",
+        "attribution": "Source: International Monetary Fund, World Economic Outlook",
+        "sample": false,
+        "stale": false
+      },
+      "fxYoY": {
+        "value": -8.4,
+        "period": "2026-11",
+        "asOf": "2026-12-17",
+        "source": "European Central Bank",
+        "url": "https://data.ecb.europa.eu/data/datasets/EXR",
+        "attribution": "Source: ECB euro foreign exchange reference rates",
+        "sample": false,
+        "stale": false
+      }
+    },
+    "statsAsOf": "2026-12-17",
+    "statsSample": false
   },
-  "nameIn": "Indonesia",
-  "moodReason": "A slightly weaker rupiah can raise import prices, though the central bank is acting to steady it."
- },
- {
-  "iso_n3": "608",
-  "name": "Philippines",
-  "region": "Asia-Pacific",
-  "currency": "PHP",
-  "topic": "Remittances",
-  "mood": "positive",
-  "headline": "Holiday money from Filipinos abroad rises ahead of Christmas",
-  "summary": "The central bank said cash sent home by overseas Filipino workers grew about 3% from a year earlier, with the usual December surge underway. These transfers make up close to a tenth of the economy and support spending in many households.",
-  "impacts": [
-   "If family abroad sends money, a steady peso means each transfer converts to a predictable amount.",
-   "Your local shops may see busier holiday trade, which can support seasonal jobs.",
-   "If you send money home, compare transfer fees, as costs vary widely between services."
-  ],
-  "stats": {
-   "inflation": 2,
-   "policyRate": 4.5,
-   "unemployment": 4,
-   "fxYoY": -1.5
+  {
+    "iso_n3": "608",
+    "name": "Philippines",
+    "region": "Asia-Pacific",
+    "currency": "PHP",
+    "topic": "Remittances",
+    "mood": "positive",
+    "headline": "Holiday money from Filipinos abroad rises ahead of Christmas",
+    "summary": "The central bank said cash sent home by overseas Filipino workers grew about 3% from a year earlier, with the usual December surge underway. These transfers make up close to a tenth of the economy and support spending in many households.",
+    "impacts": [
+      "If family abroad sends money, a steady peso means each transfer converts to a predictable amount.",
+      "Your local shops may see busier holiday trade, which can support seasonal jobs.",
+      "If you send money home, compare transfer fees, as costs vary widely between services."
+    ],
+    "stats": {
+      "inflation": 1.7,
+      "policyRate": 5.5,
+      "unemployment": 4.2,
+      "fxYoY": -7.4
+    },
+    "nameIn": "the Philippines",
+    "moodReason": "More money sent home by workers abroad boosts family spending ahead of Christmas.",
+    "stats_meta": {
+      "inflation": {
+        "value": 1.7,
+        "period": "2025",
+        "asOf": "2026-12-17",
+        "source": "IMF World Economic Outlook",
+        "url": "https://www.imf.org/external/datamapper/PCPIPCH@WEO",
+        "attribution": "Source: International Monetary Fund, World Economic Outlook",
+        "sample": false,
+        "stale": false
+      },
+      "policyRate": {
+        "value": 5.5,
+        "period": "2026-11",
+        "asOf": "2026-12-17",
+        "source": "Bank for International Settlements",
+        "url": "https://data.bis.org/topics/CBPOL",
+        "attribution": "Source: BIS, central bank policy rates",
+        "sample": false,
+        "stale": false
+      },
+      "unemployment": {
+        "value": 4.2,
+        "period": "2025",
+        "asOf": "2026-12-17",
+        "source": "IMF World Economic Outlook",
+        "url": "https://www.imf.org/external/datamapper/LUR@WEO",
+        "attribution": "Source: International Monetary Fund, World Economic Outlook",
+        "sample": false,
+        "stale": false
+      },
+      "fxYoY": {
+        "value": -7.4,
+        "period": "2026-11",
+        "asOf": "2026-12-17",
+        "source": "European Central Bank",
+        "url": "https://data.ecb.europa.eu/data/datasets/EXR",
+        "attribution": "Source: ECB euro foreign exchange reference rates",
+        "sample": false,
+        "stale": false
+      }
+    },
+    "statsAsOf": "2026-12-17",
+    "statsSample": false
   },
-  "nameIn": "the Philippines",
-  "moodReason": "More money sent home by workers abroad boosts family spending ahead of Christmas."
- },
- {
-  "iso_n3": "704",
-  "name": "Vietnam",
-  "region": "Asia-Pacific",
-  "currency": "VND",
-  "topic": "Trade",
-  "mood": "mixed",
-  "headline": "Vietnam's exports grow, though higher US tariffs weigh on factories",
-  "summary": "Customs data show exports of electronics, clothing and furniture rose about 8% this year, helped by foreign factories moving production to Vietnam. US tariffs on some goods have squeezed margins, and some manufacturers have slowed hiring as a result.",
-  "impacts": [
-   "If you work in a factory making goods for export, overtime may be less steady than last year.",
-   "Your dong buys slightly fewer dollars, making imported goods a little more expensive.",
-   "If you are looking for work, electronics plants in the north are still hiring most actively."
-  ],
-  "stats": {
-   "inflation": 3.3,
-   "policyRate": 4.5,
-   "unemployment": 2.2,
-   "fxYoY": -2.5
+  {
+    "iso_n3": "704",
+    "name": "Vietnam",
+    "region": "Asia-Pacific",
+    "currency": "VND",
+    "topic": "Trade",
+    "mood": "mixed",
+    "headline": "Vietnam's exports grow, though higher US tariffs weigh on factories",
+    "summary": "Customs data show exports of electronics, clothing and furniture rose about 8% this year, helped by foreign factories moving production to Vietnam. US tariffs on some goods have squeezed margins, and some manufacturers have slowed hiring as a result.",
+    "impacts": [
+      "If you work in a factory making goods for export, overtime may be less steady than last year.",
+      "Your dong buys slightly fewer dollars, making imported goods a little more expensive.",
+      "If you are looking for work, electronics plants in the north are still hiring most actively."
+    ],
+    "stats": {
+      "inflation": 3.3,
+      "policyRate": 4.5,
+      "unemployment": 2.2,
+      "fxYoY": -2.5
+    },
+    "nameIn": "Vietnam",
+    "moodReason": "Exports and factory jobs are growing, but higher US tariffs put some of those jobs under pressure.",
+    "stats_meta": {
+      "inflation": {
+        "value": 3.3,
+        "period": "2025",
+        "asOf": "2026-12-17",
+        "source": "IMF World Economic Outlook",
+        "url": "https://www.imf.org/external/datamapper/PCPIPCH@WEO",
+        "attribution": "Source: International Monetary Fund, World Economic Outlook",
+        "sample": false,
+        "stale": false
+      },
+      "policyRate": {
+        "value": 4.5,
+        "period": null,
+        "asOf": null,
+        "source": null,
+        "url": null,
+        "attribution": null,
+        "sample": true,
+        "stale": false
+      },
+      "unemployment": {
+        "value": 2.2,
+        "period": "2025",
+        "asOf": "2026-12-17",
+        "source": "IMF World Economic Outlook",
+        "url": "https://www.imf.org/external/datamapper/LUR@WEO",
+        "attribution": "Source: International Monetary Fund, World Economic Outlook",
+        "sample": false,
+        "stale": false
+      },
+      "fxYoY": {
+        "value": -2.5,
+        "period": null,
+        "asOf": null,
+        "source": null,
+        "url": null,
+        "attribution": null,
+        "sample": true,
+        "stale": false
+      }
+    },
+    "statsAsOf": "2026-12-17",
+    "statsSample": true
   },
-  "nameIn": "Vietnam",
-  "moodReason": "Exports and factory jobs are growing, but higher US tariffs put some of those jobs under pressure."
- },
- {
-  "iso_n3": "764",
-  "name": "Thailand",
-  "region": "Asia-Pacific",
-  "currency": "THB",
-  "topic": "Debt relief",
-  "mood": "mixed",
-  "headline": "Thailand extends help for households struggling with loan repayments",
-  "summary": "The government and the Bank of Thailand extended a scheme that lowers payments for borrowers behind on small home, car and personal loans. Household debt is near 87% of economic output, and supporters say relief prevents defaults, while critics warn it may encourage more borrowing.",
-  "impacts": [
-   "If you are behind on a small loan, you may qualify for lower payments for up to three years.",
-   "Your new loan applications may face stricter checks as banks stay cautious.",
-   "Your everyday prices are nearly flat, with inflation close to zero this year."
-  ],
-  "stats": {
-   "inflation": 0.2,
-   "policyRate": 1.25,
-   "unemployment": 0.9,
-   "fxYoY": 1
+  {
+    "iso_n3": "764",
+    "name": "Thailand",
+    "region": "Asia-Pacific",
+    "currency": "THB",
+    "topic": "Debt relief",
+    "mood": "mixed",
+    "headline": "Thailand extends help for households struggling with loan repayments",
+    "summary": "The government and the Bank of Thailand extended a scheme that lowers payments for borrowers behind on small home, car and personal loans. Household debt is near 87% of economic output, and supporters say relief prevents defaults, while critics warn it may encourage more borrowing.",
+    "impacts": [
+      "If you are behind on a small loan, you may qualify for lower payments for up to three years.",
+      "Your new loan applications may face stricter checks as banks stay cautious.",
+      "Your everyday prices are nearly flat, with inflation close to zero this year."
+    ],
+    "stats": {
+      "inflation": -0.1,
+      "policyRate": 1.0,
+      "unemployment": 1.0,
+      "fxYoY": -4.2
+    },
+    "nameIn": "Thailand",
+    "moodReason": "Extended loan help eases payments for struggling borrowers, but household debt remains very high.",
+    "stats_meta": {
+      "inflation": {
+        "value": -0.1,
+        "period": "2025",
+        "asOf": "2026-12-17",
+        "source": "IMF World Economic Outlook",
+        "url": "https://www.imf.org/external/datamapper/PCPIPCH@WEO",
+        "attribution": "Source: International Monetary Fund, World Economic Outlook",
+        "sample": false,
+        "stale": false
+      },
+      "policyRate": {
+        "value": 1.0,
+        "period": "2026-11",
+        "asOf": "2026-12-17",
+        "source": "Bank for International Settlements",
+        "url": "https://data.bis.org/topics/CBPOL",
+        "attribution": "Source: BIS, central bank policy rates",
+        "sample": false,
+        "stale": false
+      },
+      "unemployment": {
+        "value": 1.0,
+        "period": "2025",
+        "asOf": "2026-12-17",
+        "source": "IMF World Economic Outlook",
+        "url": "https://www.imf.org/external/datamapper/LUR@WEO",
+        "attribution": "Source: International Monetary Fund, World Economic Outlook",
+        "sample": false,
+        "stale": false
+      },
+      "fxYoY": {
+        "value": -4.2,
+        "period": "2026-11",
+        "asOf": "2026-12-17",
+        "source": "European Central Bank",
+        "url": "https://data.ecb.europa.eu/data/datasets/EXR",
+        "attribution": "Source: ECB euro foreign exchange reference rates",
+        "sample": false,
+        "stale": false
+      }
+    },
+    "statsAsOf": "2026-12-17",
+    "statsSample": false
   },
-  "nameIn": "Thailand",
-  "moodReason": "Extended loan help eases payments for struggling borrowers, but household debt remains very high."
- },
- {
-  "iso_n3": "050",
-  "name": "Bangladesh",
-  "region": "Asia-Pacific",
-  "currency": "BDT",
-  "topic": "Inflation",
-  "mood": "mixed",
-  "headline": "Bangladesh inflation slows to 8% but food costs remain high",
-  "summary": "The statistics bureau said consumer prices rose 8% from a year earlier, down from double digits in 2024. Bangladesh Bank has kept its policy rate at 10% to bring prices down further, which has also made borrowing expensive for businesses.",
-  "impacts": [
-   "Your rice, fish and cooking oil still cost noticeably more than two years ago.",
-   "If you have a business loan, high interest rates keep your repayments heavy.",
-   "Your savings certificates and bank deposits now pay rates closer to inflation."
-  ],
-  "stats": {
-   "inflation": 8,
-   "policyRate": 10,
-   "unemployment": 4.6,
-   "fxYoY": -1
+  {
+    "iso_n3": "050",
+    "name": "Bangladesh",
+    "region": "Asia-Pacific",
+    "currency": "BDT",
+    "topic": "Inflation",
+    "mood": "mixed",
+    "headline": "Bangladesh inflation slows to 8% but food costs remain high",
+    "summary": "The statistics bureau said consumer prices rose 8% from a year earlier, down from double digits in 2024. Bangladesh Bank has kept its policy rate at 10% to bring prices down further, which has also made borrowing expensive for businesses.",
+    "impacts": [
+      "Your rice, fish and cooking oil still cost noticeably more than two years ago.",
+      "If you have a business loan, high interest rates keep your repayments heavy.",
+      "Your savings certificates and bank deposits now pay rates closer to inflation."
+    ],
+    "stats": {
+      "inflation": 10.0,
+      "policyRate": 10,
+      "unemployment": 4.6,
+      "fxYoY": -1
+    },
+    "nameIn": "Bangladesh",
+    "moodReason": "Inflation is slowing, but food remains expensive and high interest rates keep borrowing costly.",
+    "stats_meta": {
+      "inflation": {
+        "value": 10.0,
+        "period": "2025",
+        "asOf": "2026-12-17",
+        "source": "IMF World Economic Outlook",
+        "url": "https://www.imf.org/external/datamapper/PCPIPCH@WEO",
+        "attribution": "Source: International Monetary Fund, World Economic Outlook",
+        "sample": false,
+        "stale": false
+      },
+      "policyRate": {
+        "value": 10,
+        "period": null,
+        "asOf": null,
+        "source": null,
+        "url": null,
+        "attribution": null,
+        "sample": true,
+        "stale": false
+      },
+      "unemployment": {
+        "value": 4.6,
+        "period": null,
+        "asOf": null,
+        "source": null,
+        "url": null,
+        "attribution": null,
+        "sample": true,
+        "stale": false
+      },
+      "fxYoY": {
+        "value": -1,
+        "period": null,
+        "asOf": null,
+        "source": null,
+        "url": null,
+        "attribution": null,
+        "sample": true,
+        "stale": false
+      }
+    },
+    "statsAsOf": "2026-12-17",
+    "statsSample": true
   },
-  "nameIn": "Bangladesh",
-  "moodReason": "Inflation is slowing, but food remains expensive and high interest rates keep borrowing costly."
- },
- {
-  "iso_n3": "036",
-  "name": "Australia",
-  "region": "Asia-Pacific",
-  "currency": "AUD",
-  "topic": "Rates",
-  "mood": "mixed",
-  "headline": "Australia's central bank holds rates as inflation stays near 3%",
-  "summary": "The Reserve Bank of Australia kept its cash rate at 3.6% at its final meeting of the year. It said inflation has not yet settled within its 2% to 3% target range, so further cuts would depend on new data.",
-  "impacts": [
-   "Your variable mortgage repayments are likely to stay the same into early next year.",
-   "If you are saving, bank deposit rates should hold near current levels for now.",
-   "Your rent may keep rising, as housing supply remains tight in major cities."
-  ],
-  "stats": {
-   "inflation": 3,
-   "policyRate": 3.6,
-   "unemployment": 4.4,
-   "fxYoY": 2
+  {
+    "iso_n3": "036",
+    "name": "Australia",
+    "region": "Asia-Pacific",
+    "currency": "AUD",
+    "topic": "Rates",
+    "mood": "mixed",
+    "headline": "Australia's central bank holds rates as inflation stays near 3%",
+    "summary": "The Reserve Bank of Australia kept its cash rate at 3.6% at its final meeting of the year. It said inflation has not yet settled within its 2% to 3% target range, so further cuts would depend on new data.",
+    "impacts": [
+      "Your variable mortgage repayments are likely to stay the same into early next year.",
+      "If you are saving, bank deposit rates should hold near current levels for now.",
+      "Your rent may keep rising, as housing supply remains tight in major cities."
+    ],
+    "stats": {
+      "inflation": 4.9,
+      "policyRate": 4.85,
+      "unemployment": 4.9,
+      "fxYoY": 4.3
+    },
+    "nameIn": "Australia",
+    "moodReason": "Rates are on hold, so mortgage payments stay steady while inflation has not yet fully settled.",
+    "stats_meta": {
+      "inflation": {
+        "value": 4.9,
+        "period": "2026-10",
+        "asOf": "2026-12-17",
+        "source": "OECD",
+        "url": "https://data-explorer.oecd.org/",
+        "attribution": "Source: OECD Data Explorer (CC BY 4.0)",
+        "sample": false,
+        "stale": false
+      },
+      "policyRate": {
+        "value": 4.85,
+        "period": "2026-11",
+        "asOf": "2026-12-17",
+        "source": "Bank for International Settlements",
+        "url": "https://data.bis.org/topics/CBPOL",
+        "attribution": "Source: BIS, central bank policy rates",
+        "sample": false,
+        "stale": false
+      },
+      "unemployment": {
+        "value": 4.9,
+        "period": "2026-10",
+        "asOf": "2026-12-17",
+        "source": "OECD",
+        "url": "https://data-explorer.oecd.org/",
+        "attribution": "Source: OECD Data Explorer (CC BY 4.0)",
+        "sample": false,
+        "stale": false
+      },
+      "fxYoY": {
+        "value": 4.3,
+        "period": "2026-11",
+        "asOf": "2026-12-17",
+        "source": "European Central Bank",
+        "url": "https://data.ecb.europa.eu/data/datasets/EXR",
+        "attribution": "Source: ECB euro foreign exchange reference rates",
+        "sample": false,
+        "stale": false
+      }
+    },
+    "statsAsOf": "2026-12-17",
+    "statsSample": false
   },
-  "nameIn": "Australia",
-  "moodReason": "Rates are on hold, so mortgage payments stay steady while inflation has not yet fully settled."
- },
- {
-  "iso_n3": "554",
-  "name": "New Zealand",
-  "region": "Asia-Pacific",
-  "currency": "NZD",
-  "topic": "Jobs",
-  "mood": "negative",
-  "headline": "New Zealand unemployment edges up as employers slow hiring",
-  "summary": "Statistics New Zealand said the jobless rate rose to 5.3%, its highest level in about nine years. Lower interest rates are starting to help, but construction and retail employers remain cautious after a long slowdown.",
-  "impacts": [
-   "If you are job hunting, expect more competition, especially in construction and retail.",
-   "Your mortgage costs may fall as fixed-rate deals roll onto lower rates.",
-   "Your pay rise this year may be smaller as employers have less pressure to compete."
-  ],
-  "stats": {
-   "inflation": 2.9,
-   "policyRate": 2.25,
-   "unemployment": 5.3,
-   "fxYoY": -1
+  {
+    "iso_n3": "554",
+    "name": "New Zealand",
+    "region": "Asia-Pacific",
+    "currency": "NZD",
+    "topic": "Jobs",
+    "mood": "negative",
+    "headline": "New Zealand unemployment edges up as employers slow hiring",
+    "summary": "Statistics New Zealand said the jobless rate rose to 5.3%, its highest level in about nine years. Lower interest rates are starting to help, but construction and retail employers remain cautious after a long slowdown.",
+    "impacts": [
+      "If you are job hunting, expect more competition, especially in construction and retail.",
+      "Your mortgage costs may fall as fixed-rate deals roll onto lower rates.",
+      "Your pay rise this year may be smaller as employers have less pressure to compete."
+    ],
+    "stats": {
+      "inflation": 2.8,
+      "policyRate": 2.75,
+      "unemployment": 5.3,
+      "fxYoY": -2.1
+    },
+    "nameIn": "New Zealand",
+    "moodReason": "Unemployment is at a nine-year high, making jobs harder to find for many workers.",
+    "stats_meta": {
+      "inflation": {
+        "value": 2.8,
+        "period": "2025",
+        "asOf": "2026-12-17",
+        "source": "IMF World Economic Outlook",
+        "url": "https://www.imf.org/external/datamapper/PCPIPCH@WEO",
+        "attribution": "Source: International Monetary Fund, World Economic Outlook",
+        "sample": false,
+        "stale": false
+      },
+      "policyRate": {
+        "value": 2.75,
+        "period": "2026-11",
+        "asOf": "2026-12-17",
+        "source": "Bank for International Settlements",
+        "url": "https://data.bis.org/topics/CBPOL",
+        "attribution": "Source: BIS, central bank policy rates",
+        "sample": false,
+        "stale": false
+      },
+      "unemployment": {
+        "value": 5.3,
+        "period": "2025",
+        "asOf": "2026-12-17",
+        "source": "IMF World Economic Outlook",
+        "url": "https://www.imf.org/external/datamapper/LUR@WEO",
+        "attribution": "Source: International Monetary Fund, World Economic Outlook",
+        "sample": false,
+        "stale": false
+      },
+      "fxYoY": {
+        "value": -2.1,
+        "period": "2026-11",
+        "asOf": "2026-12-17",
+        "source": "European Central Bank",
+        "url": "https://data.ecb.europa.eu/data/datasets/EXR",
+        "attribution": "Source: ECB euro foreign exchange reference rates",
+        "sample": false,
+        "stale": false
+      }
+    },
+    "statsAsOf": "2026-12-17",
+    "statsSample": false
   },
-  "nameIn": "New Zealand",
-  "moodReason": "Unemployment is at a nine-year high, making jobs harder to find for many workers."
- },
- {
-  "iso_n3": "458",
-  "name": "Malaysia",
-  "region": "Asia-Pacific",
-  "currency": "MYR",
-  "topic": "Energy",
-  "mood": "mixed",
-  "headline": "Malaysia narrows its petrol subsidy to target lower-income drivers",
-  "summary": "The government now sells subsidised RON95 petrol only to eligible citizens, with others paying a higher market-based price. Supporters say it saves public money for other needs; critics say the middle class and small businesses carry more of the cost.",
-  "impacts": [
-   "If you are an eligible citizen, your pump price stays low when you show your identity card.",
-   "If you are not eligible, your petrol costs more per litre than before.",
-   "Your delivery and transport fares could rise slightly if operators pass on fuel costs."
-  ],
-  "stats": {
-   "inflation": 1.5,
-   "policyRate": 2.75,
-   "unemployment": 3,
-   "fxYoY": 3
-  },
-  "nameIn": "Malaysia",
-  "moodReason": "Lower-income drivers keep cheaper petrol, but others now pay more at the pump."
- }
+  {
+    "iso_n3": "458",
+    "name": "Malaysia",
+    "region": "Asia-Pacific",
+    "currency": "MYR",
+    "topic": "Energy",
+    "mood": "mixed",
+    "headline": "Malaysia narrows its petrol subsidy to target lower-income drivers",
+    "summary": "The government now sells subsidised RON95 petrol only to eligible citizens, with others paying a higher market-based price. Supporters say it saves public money for other needs; critics say the middle class and small businesses carry more of the cost.",
+    "impacts": [
+      "If you are an eligible citizen, your pump price stays low when you show your identity card.",
+      "If you are not eligible, your petrol costs more per litre than before.",
+      "Your delivery and transport fares could rise slightly if operators pass on fuel costs."
+    ],
+    "stats": {
+      "inflation": 1.4,
+      "policyRate": 2.75,
+      "unemployment": 3.0,
+      "fxYoY": 1.5
+    },
+    "nameIn": "Malaysia",
+    "moodReason": "Lower-income drivers keep cheaper petrol, but others now pay more at the pump.",
+    "stats_meta": {
+      "inflation": {
+        "value": 1.4,
+        "period": "2025",
+        "asOf": "2026-12-17",
+        "source": "IMF World Economic Outlook",
+        "url": "https://www.imf.org/external/datamapper/PCPIPCH@WEO",
+        "attribution": "Source: International Monetary Fund, World Economic Outlook",
+        "sample": false,
+        "stale": false
+      },
+      "policyRate": {
+        "value": 2.75,
+        "period": "2026-11",
+        "asOf": "2026-12-17",
+        "source": "Bank for International Settlements",
+        "url": "https://data.bis.org/topics/CBPOL",
+        "attribution": "Source: BIS, central bank policy rates",
+        "sample": false,
+        "stale": false
+      },
+      "unemployment": {
+        "value": 3.0,
+        "period": "2025",
+        "asOf": "2026-12-17",
+        "source": "IMF World Economic Outlook",
+        "url": "https://www.imf.org/external/datamapper/LUR@WEO",
+        "attribution": "Source: International Monetary Fund, World Economic Outlook",
+        "sample": false,
+        "stale": false
+      },
+      "fxYoY": {
+        "value": 1.5,
+        "period": "2026-11",
+        "asOf": "2026-12-17",
+        "source": "European Central Bank",
+        "url": "https://data.ecb.europa.eu/data/datasets/EXR",
+        "attribution": "Source: ECB euro foreign exchange reference rates",
+        "sample": false,
+        "stale": false
+      }
+    },
+    "statsAsOf": "2026-12-17",
+    "statsSample": false
+  }
 ]
