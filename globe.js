@@ -3,7 +3,7 @@
 import * as THREE from 'three';
 
 const D2R = Math.PI / 180;
-const TEAL = [0.184, 0.839, 0.788];   // #2fd6c9
+const TEAL = [0.961, 0.761, 0.106];   // #f5c21b (story countries)
 const ALERT = [1.0, 0.604, 0.322];    // #ff9a52
 const idle = (fn) => (window.requestIdleCallback ? requestIdleCallback(fn, { timeout: 400 }) : setTimeout(fn, 16));
 const nextIdle = () => new Promise((r) => idle(r));
@@ -58,7 +58,7 @@ export async function createGlobe(o) {
     vertexShader: `varying vec3 vN; varying vec3 vV;
       void main(){ vec4 mv = modelViewMatrix*vec4(position,1.0); vN = normalize(normalMatrix*normal); vV = normalize(-mv.xyz); gl_Position = projectionMatrix*mv; }`,
     fragmentShader: `varying vec3 vN; varying vec3 vV;
-      void main(){ float f = pow(1.0 - max(dot(vN, vV), 0.0), 2.5) * 0.12; gl_FragColor = vec4(vec3(0.0235,0.0784,0.102) + vec3(0.184,0.839,0.788) * f, 1.0); }`,
+      void main(){ float f = pow(1.0 - max(dot(vN, vV), 0.0), 2.5) * 0.35; gl_FragColor = vec4(vec3(0.02,0.025,0.04) + vec3(0.45,0.62,0.95) * f, 1.0); }`,
   }));
   sphere.renderOrder = 0;
   globe.add(sphere);
@@ -67,11 +67,11 @@ export async function createGlobe(o) {
   const atmo = new THREE.Mesh(new THREE.SphereGeometry(1.14, 64, 48), new THREE.ShaderMaterial({
     vertexShader: `varying vec3 vNormal; void main(){ vNormal = normalize(normalMatrix*normal); gl_Position = projectionMatrix*modelViewMatrix*vec4(position,1.0); }`,
     fragmentShader: `varying vec3 vNormal;
-      void main(){ float i = pow(max(0.68 - dot(vNormal, vec3(0.0,0.0,1.0)), 0.0), 3.0); gl_FragColor = vec4(mix(vec3(0.06,0.43,0.55), vec3(0.18,0.84,0.79), clamp(i,0.0,1.0)), 1.0) * i; }`,
+      void main(){ float i = pow(max(0.68 - dot(vNormal, vec3(0.0,0.0,1.0)), 0.0), 3.0) * 0.75; gl_FragColor = vec4(mix(vec3(0.25,0.45,0.85), vec3(1.0,0.86,0.55), clamp(i,0.0,1.0)), 1.0) * i; }`,
     side: THREE.BackSide, blending: THREE.AdditiveBlending, transparent: true, depthWrite: false,
   }));
   atmo.renderOrder = 1;
-  // no glowing halo (calm design): the atmosphere is built but not shown
+  scene.add(atmo); // a thin blue-white rim, like a planet seen from space
 
   /* ---------- graticule (every 15°) ---------- */
   {
@@ -84,7 +84,7 @@ export async function createGlobe(o) {
     g.setAttribute('aA', new THREE.Float32BufferAttribute(a, 1));
     const m = new THREE.LineSegments(g, new THREE.ShaderMaterial({
       vertexShader: `attribute float aA; varying float vA; void main(){ vA = aA; gl_Position = projectionMatrix*modelViewMatrix*vec4(position,1.0); }`,
-      fragmentShader: `varying float vA; void main(){ gl_FragColor = vec4(0.184,0.839,0.788, vA); }`,
+      fragmentShader: `varying float vA; void main(){ gl_FragColor = vec4(1.0,1.0,1.0, vA * 0.55); }`,
       transparent: true, depthWrite: false,
     }));
     m.renderOrder = 2; globe.add(m);
@@ -115,7 +115,7 @@ export async function createGlobe(o) {
     fragmentShader: `varying float vA; varying float vHot;
       void main(){
         float a = 1.0 - smoothstep(0.35, 0.5, length(gl_PointCoord - 0.5));
-        vec3 c = mix(vec3(0.373,0.827,0.788), vec3(0.561,0.961,0.925), vHot);
+        vec3 c = mix(vec3(0.78,0.80,0.84), vec3(0.961,0.761,0.106), vHot);
         gl_FragColor = vec4(c, a * mix(0.85, 1.0, vHot) * vA);
       }`,
     transparent: true, depthTest: false, depthWrite: false,
@@ -154,7 +154,7 @@ export async function createGlobe(o) {
         float base = uHover > 0.5 ? (vHi > 0.5 ? 0.6 : 0.08) : 0.22;
         float head = uStatic > 0.5 ? 0.0 : 1.0 - smoothstep(0.0, 0.12, abs(fract(uTime / 6.0 + vSeed) - vT));
         if (uHover > 0.5 && vHi < 0.5) head *= 0.15;
-        vec3 c = mix(vec3(0.184,0.839,0.788), vec3(0.788,1.0,0.976), head);
+        vec3 c = mix(vec3(0.961,0.761,0.106), vec3(1.0,0.95,0.8), head);
         gl_FragColor = vec4(c, (base + head * 0.8) * mix(0.0, 1.0, smoothstep(-0.12, 0.12, vFace)));
       }`,
     transparent: true, depthWrite: false, blending: THREE.AdditiveBlending,
@@ -193,7 +193,7 @@ export async function createGlobe(o) {
         float d = length(vUv - 0.5) * 2.0;
         float core = 1.0 - smoothstep(0.4 - 2.0 / vPx, 0.4, d);
         float halo = 0.12 * pow(max(0.0, 1.0 - d), 2.0);
-        vec3 c = mix(vec3(0.184,0.839,0.788), vec3(0.788,1.0,0.976), core);
+        vec3 c = mix(vec3(0.961,0.761,0.106), vec3(1.0,0.95,0.8), core);
         float a = max(core, halo) * smoothstep(0.05, 0.2, vFace);
         if (a < 0.003) discard;
         gl_FragColor = vec4(c, a);

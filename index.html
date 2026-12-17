@@ -23,8 +23,8 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin>
-<link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Newsreader:opsz,wght@6..72,500;6..72,600&display=swap" onload="this.onload=null;this.rel='stylesheet'">
-<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Newsreader:opsz,wght@6..72,500;6..72,600&display=swap"></noscript>
+<link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" onload="this.onload=null;this.rel='stylesheet'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"></noscript>
 <!-- three.js 0.187.0 (MIT). three.module.min.js imports "./three.core.js"; that URL is remapped to the minified core so the 1.4 MB unminified file is never fetched. -->
 <script type="importmap">{
   "imports": {
@@ -43,18 +43,18 @@
 --surface:light-dark(#ffffff,#0e161d);--surface-2:light-dark(#eaf0f2,#131e27);
 --line:light-dark(#d5dee3,#1f2c36);--line-2:light-dark(#b9c6cd,#2c3d4a);
 --ink:light-dark(#0d1a21,#e6eef2);--body:light-dark(#1b2a32,#d3dee4);--soft:light-dark(#465862,#9db0bc);--faint:light-dark(#566974,#72889a);
---accent:light-dark(#0b7a80,#2fd6c9);--accent-text:light-dark(#0a6a70,#5fe3d8);--on-accent:light-dark(#ffffff,#04201e);
---accent-soft:light-dark(rgba(11,122,128,.08),rgba(47,214,201,.10));--accent-line:light-dark(rgba(11,122,128,.30),rgba(47,214,201,.28));
+--accent:light-dark(#0b7a80,#f5c21b);--accent-text:light-dark(#0a6a70,#5fe3d8);--on-accent:light-dark(#ffffff,#04201e);
+--accent-soft:light-dark(rgba(11,122,128,.08),rgba(245,194,27,.10));--accent-line:light-dark(rgba(11,122,128,.30),rgba(245,194,27,.28));
 --focus:light-dark(#0a6a70,#7ff0e6);
 --alert:light-dark(#b04a06,#ff9a52);--alert-soft:light-dark(rgba(176,74,6,.08),rgba(255,154,82,.10));--on-alert:light-dark(#ffffff,#1a0d03);
 --good:light-dark(#1f7a5c,#4fd69c);--bad:light-dark(#b3261e,#ff7a6b);--mixed:light-dark(#8a5d00,#f2c14e);
 --good-soft:light-dark(rgba(31,122,92,.10),rgba(79,214,156,.12));--bad-soft:light-dark(rgba(179,38,30,.08),rgba(255,122,107,.12));--mixed-soft:light-dark(rgba(138,93,0,.10),rgba(242,193,78,.12));
 --glass:light-dark(rgba(255,255,255,.66),rgba(10,18,24,.62));--glass-strong:light-dark(rgba(255,255,255,.86),rgba(9,16,22,.84));
---glass-edge:light-dark(rgba(255,255,255,.8),rgba(255,255,255,.07));--glass-border:light-dark(rgba(13,26,33,.10),rgba(127,240,230,.12));
+--glass-edge:light-dark(rgba(255,255,255,.8),rgba(255,255,255,.07));--glass-border:light-dark(rgba(13,26,33,.10),rgba(255,255,255,.12));
 --glass-blur:blur(18px) saturate(150%);
 --shadow:0 12px 36px light-dark(rgba(13,26,33,.10),rgba(0,0,0,.45));
 --art-bg:light-dark(#e3eaee,#0a1218);--art-land:light-dark(#cfd9de,#16242d);
---c-Economy:light-dark(#0a6a70,#2fd6c9);--c-World:light-dark(#1d5fbf,#6fb3ff);--c-Politics:light-dark(#6a3dcc,#b89cff);--c-Tech:light-dark(#44566a,#a9bccb);
+--c-Economy:light-dark(#0a6a70,#f5c21b);--c-World:light-dark(#1d5fbf,#6fb3ff);--c-Politics:light-dark(#6a3dcc,#b89cff);--c-Tech:light-dark(#44566a,#a9bccb);
 --c-Climate:light-dark(#3d6b1e,#9ad97a);--c-Health:light-dark(#b0306c,#ff8fc0);--c-Business:light-dark(#7a5d14,#d9bf84);--c-Science:light-dark(#0b6587,#7ee0ff);--c-Energy:light-dark(#6f5e00,#e9d36a);
 --sans:Inter,-apple-system,BlinkMacSystemFont,"Segoe UI",system-ui,sans-serif;
 --ease:cubic-bezier(.2,.8,.2,1);
@@ -66,7 +66,7 @@
 @media(min-width:1280px){:root{--t-hero:40px;--t-h1:44px;--t-stat:36px;--t-h2:24px;--t-dek:19px;--navh:64px;--gap:64px;--pad:32px;--cardpad:20px}}
 html.has-dev{--devh:44px}
 /* fallback: no light-dark() */
-@supports not (color:light-dark(#000,#fff)){:root{--bg:#060a0e;--bg-2:#0a1016;--surface:#0e161d;--surface-2:#131e27;--line:#1f2c36;--line-2:#2c3d4a;--ink:#e6eef2;--body:#d3dee4;--soft:#9db0bc;--faint:#72889a;--accent:#2fd6c9;--accent-text:#5fe3d8;--on-accent:#04201e;--accent-soft:rgba(47,214,201,.10);--accent-line:rgba(47,214,201,.28);--focus:#7ff0e6;--alert:#ff9a52;--alert-soft:rgba(255,154,82,.10);--on-alert:#1a0d03;--good:#4fd69c;--bad:#ff7a6b;--mixed:#f2c14e;--good-soft:rgba(79,214,156,.12);--bad-soft:rgba(255,122,107,.12);--mixed-soft:rgba(242,193,78,.12);--glass:rgba(10,18,24,.62);--glass-strong:rgba(9,16,22,.84);--glass-edge:rgba(255,255,255,.07);--glass-border:rgba(127,240,230,.12);--art-bg:#0a1218;--art-land:#16242d;--c-Economy:#2fd6c9;--c-World:#6fb3ff;--c-Politics:#b89cff;--c-Tech:#a9bccb;--c-Climate:#9ad97a;--c-Health:#ff8fc0;--c-Business:#d9bf84;--c-Science:#7ee0ff;--c-Energy:#e9d36a}:root[data-theme=light]{--bg:#f4f7f8;--bg-2:#eaf0f2;--surface:#ffffff;--surface-2:#eaf0f2;--line:#d5dee3;--line-2:#b9c6cd;--ink:#0d1a21;--body:#1b2a32;--soft:#465862;--faint:#566974;--accent:#0b7a80;--accent-text:#0a6a70;--on-accent:#ffffff;--accent-soft:rgba(11,122,128,.08);--accent-line:rgba(11,122,128,.30);--focus:#0a6a70;--alert:#b04a06;--alert-soft:rgba(176,74,6,.08);--on-alert:#ffffff;--good:#1f7a5c;--bad:#b3261e;--mixed:#8a5d00;--good-soft:rgba(31,122,92,.10);--bad-soft:rgba(179,38,30,.08);--mixed-soft:rgba(138,93,0,.10);--glass:rgba(255,255,255,.66);--glass-strong:rgba(255,255,255,.86);--glass-edge:rgba(255,255,255,.8);--glass-border:rgba(13,26,33,.10);--art-bg:#e3eaee;--art-land:#cfd9de;--c-Economy:#0a6a70;--c-World:#1d5fbf;--c-Politics:#6a3dcc;--c-Tech:#44566a;--c-Climate:#3d6b1e;--c-Health:#b0306c;--c-Business:#7a5d14;--c-Science:#0b6587;--c-Energy:#6f5e00}.hero{--bg:#060a0e;--bg-2:#0a1016;--surface:#0e161d;--surface-2:#131e27;--line:#1f2c36;--line-2:#2c3d4a;--ink:#e6eef2;--body:#d3dee4;--soft:#9db0bc;--faint:#72889a;--accent:#2fd6c9;--accent-text:#5fe3d8;--on-accent:#04201e;--accent-soft:rgba(47,214,201,.10);--accent-line:rgba(47,214,201,.28);--focus:#7ff0e6;--alert:#ff9a52;--alert-soft:rgba(255,154,82,.10);--on-alert:#1a0d03;--good:#4fd69c;--bad:#ff7a6b;--mixed:#f2c14e;--good-soft:rgba(79,214,156,.12);--bad-soft:rgba(255,122,107,.12);--mixed-soft:rgba(242,193,78,.12);--glass:rgba(10,18,24,.62);--glass-strong:rgba(9,16,22,.84);--glass-edge:rgba(255,255,255,.07);--glass-border:rgba(127,240,230,.12);--art-bg:#0a1218;--art-land:#16242d;--c-Economy:#2fd6c9;--c-World:#6fb3ff;--c-Politics:#b89cff;--c-Tech:#a9bccb;--c-Climate:#9ad97a;--c-Health:#ff8fc0;--c-Business:#d9bf84;--c-Science:#7ee0ff;--c-Energy:#e9d36a}}
+@supports not (color:light-dark(#000,#fff)){:root{--bg:#060a0e;--bg-2:#0a1016;--surface:#0e161d;--surface-2:#131e27;--line:#1f2c36;--line-2:#2c3d4a;--ink:#e6eef2;--body:#d3dee4;--soft:#9db0bc;--faint:#72889a;--accent:#f5c21b;--accent-text:#5fe3d8;--on-accent:#04201e;--accent-soft:rgba(245,194,27,.10);--accent-line:rgba(245,194,27,.28);--focus:#7ff0e6;--alert:#ff9a52;--alert-soft:rgba(255,154,82,.10);--on-alert:#1a0d03;--good:#4fd69c;--bad:#ff7a6b;--mixed:#f2c14e;--good-soft:rgba(79,214,156,.12);--bad-soft:rgba(255,122,107,.12);--mixed-soft:rgba(242,193,78,.12);--glass:rgba(10,18,24,.62);--glass-strong:rgba(9,16,22,.84);--glass-edge:rgba(255,255,255,.07);--glass-border:rgba(255,255,255,.12);--art-bg:#0a1218;--art-land:#16242d;--c-Economy:#f5c21b;--c-World:#6fb3ff;--c-Politics:#b89cff;--c-Tech:#a9bccb;--c-Climate:#9ad97a;--c-Health:#ff8fc0;--c-Business:#d9bf84;--c-Science:#7ee0ff;--c-Energy:#e9d36a}:root[data-theme=light]{--bg:#f4f7f8;--bg-2:#eaf0f2;--surface:#ffffff;--surface-2:#eaf0f2;--line:#d5dee3;--line-2:#b9c6cd;--ink:#0d1a21;--body:#1b2a32;--soft:#465862;--faint:#566974;--accent:#0b7a80;--accent-text:#0a6a70;--on-accent:#ffffff;--accent-soft:rgba(11,122,128,.08);--accent-line:rgba(11,122,128,.30);--focus:#0a6a70;--alert:#b04a06;--alert-soft:rgba(176,74,6,.08);--on-alert:#ffffff;--good:#1f7a5c;--bad:#b3261e;--mixed:#8a5d00;--good-soft:rgba(31,122,92,.10);--bad-soft:rgba(179,38,30,.08);--mixed-soft:rgba(138,93,0,.10);--glass:rgba(255,255,255,.66);--glass-strong:rgba(255,255,255,.86);--glass-edge:rgba(255,255,255,.8);--glass-border:rgba(13,26,33,.10);--art-bg:#e3eaee;--art-land:#cfd9de;--c-Economy:#0a6a70;--c-World:#1d5fbf;--c-Politics:#6a3dcc;--c-Tech:#44566a;--c-Climate:#3d6b1e;--c-Health:#b0306c;--c-Business:#7a5d14;--c-Science:#0b6587;--c-Energy:#6f5e00}.hero{--bg:#060a0e;--bg-2:#0a1016;--surface:#0e161d;--surface-2:#131e27;--line:#1f2c36;--line-2:#2c3d4a;--ink:#e6eef2;--body:#d3dee4;--soft:#9db0bc;--faint:#72889a;--accent:#f5c21b;--accent-text:#5fe3d8;--on-accent:#04201e;--accent-soft:rgba(245,194,27,.10);--accent-line:rgba(245,194,27,.28);--focus:#7ff0e6;--alert:#ff9a52;--alert-soft:rgba(255,154,82,.10);--on-alert:#1a0d03;--good:#4fd69c;--bad:#ff7a6b;--mixed:#f2c14e;--good-soft:rgba(79,214,156,.12);--bad-soft:rgba(255,122,107,.12);--mixed-soft:rgba(242,193,78,.12);--glass:rgba(10,18,24,.62);--glass-strong:rgba(9,16,22,.84);--glass-edge:rgba(255,255,255,.07);--glass-border:rgba(255,255,255,.12);--art-bg:#0a1218;--art-land:#16242d;--c-Economy:#f5c21b;--c-World:#6fb3ff;--c-Politics:#b89cff;--c-Tech:#a9bccb;--c-Climate:#9ad97a;--c-Health:#ff8fc0;--c-Business:#d9bf84;--c-Science:#7ee0ff;--c-Energy:#e9d36a}}
 
 
 /* ===== base ===== */
@@ -113,7 +113,7 @@ a.chip:hover{border-color:var(--accent-line);color:var(--ink)}
 .cat{position:relative;display:inline-flex;align-items:center;min-height:44px;padding:0 12px;font:600 15px/1 var(--sans);color:var(--soft);text-decoration:none;white-space:nowrap;transition:color .12s}
 .cat::after{content:"";position:absolute;left:12px;right:12px;bottom:6px;height:2px;border-radius:2px;background:var(--accent);opacity:0;transition:opacity .12s}
 .cat:hover,.cat[aria-current=page]{color:var(--ink)}
-.cat:hover::after,.cat[aria-current=page]::after{opacity:1;box-shadow:0 0 12px light-dark(rgba(11,122,128,.35),rgba(47,214,201,.5))}
+.cat:hover::after,.cat[aria-current=page]::after{opacity:1;box-shadow:0 0 12px light-dark(rgba(11,122,128,.35),rgba(245,194,27,.5))}
 .nav-r{display:flex;align-items:center;gap:8px;justify-self:end}
 .nbtn{display:inline-flex;align-items:center;justify-content:center;gap:8px;height:40px;min-width:40px;padding:0 10px;border-radius:999px;border:1px solid var(--line-2);background:transparent;color:var(--ink);text-decoration:none;font:600 15px/1 var(--sans)}
 .nbtn:hover{border-color:var(--accent-line);background:var(--accent-soft)}
@@ -178,7 +178,7 @@ main{display:block;min-height:70vh}
 #g2d .hot{cursor:pointer}
 #g3d{opacity:0;transition:opacity .4s var(--ease);touch-action:pan-y}
 .gmsg{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);max-width:300px;text-align:center;font:500 15px/1.45 var(--sans);color:var(--hsoft)}
-.zhint{position:absolute;left:50%;top:18px;transform:translateX(-50%);z-index:3;padding:8px 14px;border-radius:999px;background:rgba(9,16,22,.84);border:1px solid rgba(127,240,230,.18);font:600 13px/1 var(--sans);color:var(--hink);opacity:0;transition:opacity .2s;pointer-events:none}
+.zhint{position:absolute;left:50%;top:18px;transform:translateX(-50%);z-index:3;padding:8px 14px;border-radius:999px;background:rgba(9,16,22,.84);border:1px solid rgba(255,255,255,.18);font:600 13px/1 var(--sans);color:var(--hink);opacity:0;transition:opacity .2s;pointer-events:none}
 .zhint.on{opacity:1}
 .hlead{position:relative;z-index:2;grid-row:2;grid-column:1;background:#0b1319;padding:20px 16px;display:grid;gap:12px;align-content:start}
 .hlead .krow{display:flex;flex-wrap:wrap;align-items:center;gap:6px 10px}
@@ -193,8 +193,8 @@ main{display:block;min-height:70vh}
 .hlead .mrow{display:flex;flex-wrap:wrap;align-items:center;gap:6px 12px;color:var(--hsoft);font:500 13px/1.4 var(--sans)}
 .hlead .btns{display:flex;flex-wrap:wrap;gap:10px;margin-top:4px}
 .stats{position:relative;z-index:2;grid-row:3;grid-column:1;display:grid;grid-template-columns:1fr 1fr;gap:8px;padding:0 16px 20px;background:#0b1319}
-.stat{display:grid;gap:4px;align-content:start;padding:14px 16px;border-radius:var(--r-md);background:rgba(9,16,22,.84);-webkit-backdrop-filter:var(--glass-blur);backdrop-filter:var(--glass-blur);border:1px solid rgba(127,240,230,.12);box-shadow:0 1px 0 rgba(255,255,255,.07) inset;text-decoration:none;color:var(--hink);transition:border-color .12s}
-.stat:hover{border-color:rgba(127,240,230,.32)}
+.stat{display:grid;gap:4px;align-content:start;padding:14px 16px;border-radius:var(--r-md);background:rgba(9,16,22,.84);-webkit-backdrop-filter:var(--glass-blur);backdrop-filter:var(--glass-blur);border:1px solid rgba(255,255,255,.12);box-shadow:0 1px 0 rgba(255,255,255,.07) inset;text-decoration:none;color:var(--hink);transition:border-color .12s}
+.stat:hover{border-color:rgba(255,255,255,.32)}
 .stat .kick{color:var(--hsoft)}
 .stat .n{font:600 var(--t-stat)/1 var(--sans);letter-spacing:-.01em;font-variant-numeric:tabular-nums;color:var(--hink)}
 .stat .n{white-space:nowrap}
@@ -207,16 +207,16 @@ main{display:block;min-height:70vh}
 .gstrip .ghint,.gstrip .legend{display:none}
 .legend{display:flex;flex-wrap:wrap;align-items:center;gap:4px 14px}
 .legend span{display:inline-flex;align-items:center;gap:6px}
-.legend i{width:8px;height:8px;border-radius:50%;background:#c9fff9;box-shadow:0 0 0 3px rgba(47,214,201,.35)}
+.legend i{width:8px;height:8px;border-radius:50%;background:#f5c21b;box-shadow:0 0 0 3px rgba(245,194,27,.35)}
 .legend i.d{background:#ff9a52;box-shadow:0 0 0 3px rgba(255,154,82,.3)}
-.legend i.l{width:16px;height:1px;border-radius:0;background:rgba(47,214,201,.8);box-shadow:none}
+.legend i.l{width:16px;height:1px;border-radius:0;background:rgba(245,194,27,.8);box-shadow:none}
 .gctl{display:flex;gap:6px}
-.gbtn{position:relative;width:36px;height:36px;border-radius:50%;border:1px solid rgba(127,240,230,.16);background:rgba(9,16,22,.72);-webkit-backdrop-filter:var(--glass-blur);backdrop-filter:var(--glass-blur);color:var(--hink);display:grid;place-items:center;padding:0}
+.gbtn{position:relative;width:36px;height:36px;border-radius:50%;border:1px solid rgba(255,255,255,.16);background:rgba(9,16,22,.72);-webkit-backdrop-filter:var(--glass-blur);backdrop-filter:var(--glass-blur);color:var(--hink);display:grid;place-items:center;padding:0}
 .gbtn::before{content:"";position:absolute;inset:-4px}
-.gbtn:hover{border-color:rgba(127,240,230,.4);color:#fff}
+.gbtn:hover{border-color:rgba(255,255,255,.4);color:#fff}
 .gbtn svg{width:16px;height:16px}
 .gbtn[hidden]{display:none}
-.gtip{position:absolute;z-index:40;left:0;top:0;width:max-content;max-width:min(320px,calc(100% - 24px));padding:14px 16px;border-radius:var(--r-md);background:rgba(9,16,22,.84);-webkit-backdrop-filter:var(--glass-blur);backdrop-filter:var(--glass-blur);border:1px solid rgba(127,240,230,.18);box-shadow:0 12px 40px rgba(0,0,0,.45);color:var(--hink);opacity:0;visibility:hidden;transition:opacity .12s,visibility 0s .12s}
+.gtip{position:absolute;z-index:40;left:0;top:0;width:max-content;max-width:min(320px,calc(100% - 24px));padding:14px 16px;border-radius:var(--r-md);background:rgba(9,16,22,.84);-webkit-backdrop-filter:var(--glass-blur);backdrop-filter:var(--glass-blur);border:1px solid rgba(255,255,255,.18);box-shadow:0 12px 40px rgba(0,0,0,.45);color:var(--hink);opacity:0;visibility:hidden;transition:opacity .12s,visibility 0s .12s}
 .gtip.on{opacity:1;visibility:visible;transition:opacity .12s}
 .gtip .tt{display:flex;align-items:center;justify-content:space-between;gap:12px;font:600 15px/1.2 var(--sans);padding-right:4px}
 .gtip .cnt{font:600 12px/1 var(--sans);padding:4px 8px;border-radius:999px;background:var(--accent-soft);color:var(--accent-text);white-space:nowrap}
@@ -231,10 +231,10 @@ main{display:block;min-height:70vh}
 .gtip.pinned .tt{padding-right:36px}
 @media(min-width:768px){
  .hero-wrap{padding:24px var(--pad) 0}
- .hero{border-radius:var(--r-xl);border:1px solid rgba(127,240,230,.10)}
+ .hero{border-radius:var(--r-xl);border:1px solid rgba(255,255,255,.10)}
  .stage{height:480px}
  .stats{grid-row:1;align-self:end;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;padding:12px;background:none}
- .gstrip{grid-row:2;align-self:center;justify-self:stretch;justify-content:space-between;margin:0;padding:12px 24px;background:#0b1319;border-top:1px solid rgba(127,240,230,.08)}
+ .gstrip{grid-row:2;align-self:center;justify-self:stretch;justify-content:space-between;margin:0;padding:12px 24px;background:#0b1319;border-top:1px solid rgba(255,255,255,.08)}
  .gstrip .legend{display:flex}
  .hlead{grid-row:3;padding:24px;border-radius:0 0 var(--r-xl) var(--r-xl)}
 }
@@ -243,9 +243,9 @@ main{display:block;min-height:70vh}
     Nothing sits on top of the globe, so every marker can be seen and clicked. */
  .hero{min-height:clamp(600px,78vh,760px);grid-template-columns:repeat(12,minmax(0,1fr));grid-template-rows:minmax(min-content,1fr) auto;gap:16px 24px;padding:40px 40px 20px}
  .stage{position:absolute;inset:0;height:auto;z-index:0;grid-row:auto;grid-column:auto}
- .hlead{grid-row:1;grid-column:1/7;align-self:center;max-width:540px;padding:28px;border-radius:var(--r-lg);background:rgba(9,16,22,.84);-webkit-backdrop-filter:var(--glass-blur);backdrop-filter:var(--glass-blur);border:1px solid rgba(127,240,230,.12);box-shadow:0 1px 0 rgba(255,255,255,.07) inset,0 12px 40px rgba(0,0,0,.45)}
+ .hlead{grid-row:1;grid-column:1/7;align-self:center;max-width:540px;padding:28px;border-radius:var(--r-lg);background:rgba(9,16,22,.84);-webkit-backdrop-filter:var(--glass-blur);backdrop-filter:var(--glass-blur);border:1px solid rgba(255,255,255,.12);box-shadow:0 1px 0 rgba(255,255,255,.07) inset,0 12px 40px rgba(0,0,0,.45)}
  .stats{grid-row:2;grid-column:1/9;align-self:end;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;padding:0;background:none}
- .gstrip{grid-row:2;grid-column:9/13;align-self:stretch;justify-self:stretch;margin:0;display:grid;grid-template-columns:minmax(0,1fr) auto;grid-template-areas:"lg lg" "hint ctl";align-content:space-between;gap:10px 12px;padding:14px 16px;border-radius:var(--r-md);background:rgba(9,16,22,.84);-webkit-backdrop-filter:var(--glass-blur);backdrop-filter:var(--glass-blur);border:1px solid rgba(127,240,230,.12);box-shadow:0 1px 0 rgba(255,255,255,.07) inset}
+ .gstrip{grid-row:2;grid-column:9/13;align-self:stretch;justify-self:stretch;margin:0;display:grid;grid-template-columns:minmax(0,1fr) auto;grid-template-areas:"lg lg" "hint ctl";align-content:space-between;gap:10px 12px;padding:14px 16px;border-radius:var(--r-md);background:rgba(9,16,22,.84);-webkit-backdrop-filter:var(--glass-blur);backdrop-filter:var(--glass-blur);border:1px solid rgba(255,255,255,.12);box-shadow:0 1px 0 rgba(255,255,255,.07) inset}
  .gstrip .legend{grid-area:lg}
  .gstrip .ghint{display:block;grid-area:hint;align-self:center;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
  .gstrip .gctl{grid-area:ctl}
@@ -594,7 +594,7 @@ dialog.sheet .in>.btn{position:sticky;bottom:calc(12px + env(safe-area-inset-bot
 }
 /* ===== animated background: one fixed canvas behind all content (z-index -1, never interactive). The gradient on .bgfx is
    the static fallback (motion off, reduced motion, no canvas); the canvas adds slow ripples, drifting light and motes. ===== */
-.bgfx{position:fixed;inset:0;z-index:-1;pointer-events:none;overflow:hidden;contain:strict;background:radial-gradient(60% 50% at 12% 8%,rgba(47,214,201,.04),transparent 70%),radial-gradient(55% 45% at 92% 96%,rgba(111,179,255,.035),transparent 70%)}
+.bgfx{position:fixed;inset:0;z-index:-1;pointer-events:none;overflow:hidden;contain:strict;background:radial-gradient(60% 50% at 12% 8%,rgba(245,194,27,.04),transparent 70%),radial-gradient(55% 45% at 92% 96%,rgba(111,179,255,.035),transparent 70%)}
 :root[data-theme=light] .bgfx{background:radial-gradient(60% 50% at 12% 8%,rgba(11,122,128,.025),transparent 70%),radial-gradient(55% 45% at 92% 96%,rgba(29,95,191,.02),transparent 70%)}
 .bgfx canvas{position:absolute;inset:0;width:100%;height:100%;display:block;visibility:hidden}
 .bgfx.on{background:none}.bgfx.on canvas{visibility:visible}
@@ -687,6 +687,72 @@ dialog.sheet .in>.btn{position:sticky;bottom:calc(12px + env(safe-area-inset-bot
 .tgrid .card .fy,.tgrid .card .meta,.tgrid .card .fy b{color:#b5c4cc!important}
 .tgrid .card:first-child h3{font-size:28px!important;line-height:1.12!important}
 .tgrid .card .cb::after{content:"\2192";position:absolute;right:18px;bottom:16px;color:#eef3f5;font-weight:600}
+
+/* ===== new look (2026-12-17): dark = black panels with a warm yellow accent; light = clean white pages.
+   Sans-serif headlines, spaced capital labels, thin-bordered panels, small corners. ===== */
+:root{
+ --bg:light-dark(#f3f3f1,#0a0a0b);--bg-2:light-dark(#ebebe8,#101011);--surface:light-dark(#ffffff,#141415);--surface-2:light-dark(#f6f6f4,#1b1b1d);
+ --line:light-dark(#e1e1dd,#262628);--line-2:light-dark(#cbcbc6,#38383b);
+ --ink:light-dark(#121212,#f3f3f1);--body:light-dark(#252525,#dadad6);--soft:light-dark(#555553,#a6a6a2);--faint:light-dark(#686865,#82827e);
+ --accent:#f5c21b;--accent-text:light-dark(#7d5a00,#f5c21b);--on-accent:#141414;
+ --accent-soft:light-dark(rgba(245,194,27,.16),rgba(245,194,27,.10));--accent-line:light-dark(rgba(125,90,0,.35),rgba(245,194,27,.35));
+ --focus:light-dark(#7d5a00,#ffd84d);--art-bg:light-dark(#e7e7e3,#101012);--art-land:light-dark(#d2d2cd,#232326);
+ --c-Economy:light-dark(#7d5a00,#f5c21b);
+ --serif:var(--sans);
+ --r-sm:4px;--r-md:6px;--r-lg:8px;--r-xl:10px;
+}
+body{background:var(--bg)}
+.hlead h2,.amain h1,.spage h1,.cpage h1,.about h1,.nf h1,.sh h2,.card h3,.end h2,.dlg h2,.moodcard h2,.rrow h3,.tool h3,.email h2,.lrow a{letter-spacing:-.02em!important}
+.btn{border-radius:4px}
+.nbtn,.pick,.sbox{border-radius:6px}
+.kick,.wx .k,.aside .blk>h2,.fgroup legend,.fgroup>.lbl{text-transform:uppercase!important;letter-spacing:.12em!important;font-size:11px!important;font-weight:600}
+.tagline{text-transform:uppercase;letter-spacing:.14em;font-size:12px;color:var(--soft)}
+.tagline b{font:inherit;font-weight:600;color:var(--ink)}
+/* the dark top area (always dark, like a night sky) */
+.hero{background:#070708!important;border-color:#1d1d1f!important}
+.hlead,.stats,.gstrip{background:#070708!important}
+.stat{background:#101011!important;border-color:#232325!important}
+.stat:hover{border-color:#3a3a3d!important}
+.hlead .foryou{background:rgba(245,194,27,.08);border-left-color:#f5c21b}
+.hlead .foryou b{color:#f5c21b}
+.hlead .kick{color:#f5c21b!important}
+.hlead h2{padding-bottom:0}
+.hlead h2::after{display:none}
+.hlead .krow{position:relative;padding-bottom:18px;margin-bottom:4px}
+.hlead .krow::after{content:"";position:absolute;left:0;bottom:0;width:28px;height:3px;background:#f5c21b}
+.hlead .btns .btn:first-child{background:none;border:0;color:#f3f3f1;padding:0 6px 0 0;gap:12px}
+.hlead .btns .btn:first-child::after{content:none}
+.hlead .btns .btn:first-child::before{content:"\2192";display:grid;place-items:center;width:38px;height:38px;border-radius:50%;background:#f5c21b;color:#141414;font-weight:700}
+.hlead .btns .btn:first-child:hover{text-decoration:underline;text-underline-offset:4px}
+@media(min-width:1280px){.hlead h2{font-size:60px!important;font-weight:600!important;line-height:1.02!important}}
+/* panels: each part of the page sits in a thin-bordered box with its title on top */
+.duo>section,#for-you,#topics,#regions,#wide,#make-sense,#where{background:var(--surface);border:1px solid var(--line);border-radius:var(--r-lg);padding:18px 18px 22px}
+@media(min-width:768px){.duo>section,#for-you,#topics,#regions,#wide,#make-sense,#where{padding:22px 28px 28px}}
+.sh{border-bottom:1px solid var(--line);padding-bottom:14px;margin-bottom:18px}
+.sh h2{font-size:clamp(22px,2.4vw,30px)!important;font-weight:500!important}
+.latest{background:transparent;border:0;padding:0}
+.tab{border-radius:0;border:0;border-bottom:2px solid transparent;min-height:36px;padding:0 4px;margin-right:14px;background:none!important}
+.tab[aria-selected=true]{border-bottom-color:var(--accent);color:var(--ink)}
+.tab[aria-selected=true] b{color:var(--ink)}
+.card{border-radius:var(--r-md)}
+.tgrid .card{background:#0e0e10;border-color:#232325}
+.tgrid .card .cb{background:linear-gradient(to top,rgba(8,8,9,.97) 55%,rgba(8,8,9,0))}
+.tgrid .card .kick{color:#f5c21b!important}
+.lrow::after{color:var(--line-2)}
+.ticker{background:var(--surface)}
+.cat[aria-current=page]::after{background:var(--accent)!important}
+/* the map of where today's stories are */
+#where .mapbox{position:relative;border:1px solid var(--line);border-radius:var(--r-md);background:light-dark(#efefec,#0c0c0d);overflow:hidden}
+#where svg{display:block;width:100%;height:auto}
+#where .land{fill:light-dark(#d9d9d4,#232326)}
+#where .hotc{fill:light-dark(rgba(245,194,27,.45),rgba(245,194,27,.22))}
+#where .route{fill:none;stroke:light-dark(#9a7300,#f5c21b);stroke-width:1.4;stroke-dasharray:3 5;opacity:.85}
+#where .pin circle{fill:#f5c21b;stroke:light-dark(#fff,#0c0c0d);stroke-width:2}
+#where .pin text{font:600 12px/1 var(--sans);fill:var(--ink);paint-order:stroke;stroke:light-dark(#efefec,#0c0c0d);stroke-width:4px;stroke-linejoin:round}
+#where .pin{cursor:pointer}
+#where .pin:hover text,#where .pin:focus text{text-decoration:underline}
+#where .pin:focus{outline:none}
+#where .pin:focus circle{stroke:var(--focus);stroke-width:3}
 </style>
 </head>
 <body>
@@ -788,6 +854,11 @@ dialog.sheet .in>.btn{position:sticky;bottom:calc(12px + env(safe-area-inset-bot
      <div class="latest" id="latest-box"><div class="skel" style="height:420px;margin:10px 0"></div></div>
     </section>
    </div>
+
+   <section class="sec" id="where" aria-labelledby="wh-h" hidden>
+    <div class="sh"><h2 id="wh-h" tabindex="-1">Where today's stories are</h2><span class="meta" id="wh-meta"></span></div>
+    <div class="mapbox" id="where-map"></div>
+   </section>
 
    <section class="sec" id="for-you" aria-labelledby="fy-h">
     <div class="sh"><h2 id="fy-h" tabindex="-1" data-edit="home.you" data-edit-label="Title of this part">What it means for you</h2><span class="meta" id="fy-meta"></span></div>
@@ -1032,7 +1103,7 @@ const BG = (() => {
   }
   function draw(now) {
     const light = root.dataset.theme === 'light', k = (light ? .55 : 1) * (calm ? .55 : 1);
-    const rgb = light ? '11,122,128' : '47,214,201', rgb2 = light ? '29,95,191' : '111,179,255';
+    const rgb = light ? '11,122,128' : '245,194,27', rgb2 = light ? '29,95,191' : '111,179,255';
     const M = Math.max(W, H), T = now / 1000;
     cx.clearRect(0, 0, W, H);
     // drifting light: two big soft pools on slow, out-of-step orbits
@@ -1142,7 +1213,7 @@ function sparkline() {
   const end = Date.parse(NEWS.updatedAt) || Date.now(), bins = new Array(24).fill(0);
   ARTS.forEach((a) => { const h = Math.floor((end - Date.parse(a.publishedAt)) / 3600000); if (h >= 0 && h < 24) bins[23 - h]++; });
   const max = Math.max(1, ...bins);
-  return `<svg class="spark" viewBox="0 0 96 20" width="96" height="20" aria-hidden="true">${bins.map((n, i) => `<rect x="${i * 4}" y="${20 - Math.max(1, (n / max) * 20)}" width="2" height="${Math.max(1, (n / max) * 20)}" rx=".5" fill="rgba(47,214,201,${n ? '.6' : '.16'})"/>`).join('')}</svg>`;
+  return `<svg class="spark" viewBox="0 0 96 20" width="96" height="20" aria-hidden="true">${bins.map((n, i) => `<rect x="${i * 4}" y="${20 - Math.max(1, (n / max) * 20)}" width="2" height="${Math.max(1, (n / max) * 20)}" rx=".5" fill="rgba(245,194,27,${n ? '.6' : '.16'})"/>`).join('')}</svg>`;
 }
 function renderStats() {
   const n = ARTS.length, today = fresh();
@@ -1844,9 +1915,8 @@ function layoutGlobe() {
     const stripTop = Math.min(sb.height ? sb.top : Infinity, gb.height ? gb.top : Infinity);
     const bottom = Number.isFinite(stripTop) ? stripTop - st.top - 14 : h - 24;
     const top = 22, right = w - 40;
-    const r = Math.max(140, Math.min(0.42 * h, (bottom - top) / 2, (right - leadRight - 32) / 2));
-    const cx = leadRight + 32 + r + Math.max(0, (right - leadRight - 32 - 2 * r) / 2);
-    return { w, h, cx, cy: (top + bottom) / 2, r };
+    const r = Math.max(160, Math.min(0.62 * h, (w - leadRight - 24) / 1.55));
+    return { w, h, cx: w - 0.78 * r, cy: Math.max(top + r * 0.5, (top + bottom) / 2 + 0.06 * h), r };
   }
   if (innerWidth >= 768) {
     const sh = $('#stats').getBoundingClientRect().height || 96;
@@ -1922,18 +1992,18 @@ function build2D() {
   const svg = $('#g2d');
   svg.innerHTML = `<defs>
     <radialGradient id="g2-sph" cx="45%" cy="40%" r="65%"><stop offset="0" stop-color="#0c2a30"/><stop offset="1" stop-color="#06141a"/></radialGradient>
-    <radialGradient id="g2-atm"><stop offset="0.86" stop-color="rgba(47,214,201,.35)"/><stop offset="0.93" stop-color="rgba(47,214,201,.12)"/><stop offset="1" stop-color="rgba(47,214,201,0)"/></radialGradient>
-    <radialGradient id="g2-rim" cx="50%" cy="50%" r="50%"><stop offset=".72" stop-color="rgba(47,214,201,0)"/><stop offset="1" stop-color="rgba(47,214,201,.35)"/></radialGradient>
-    <pattern id="g2-dot" width="4.2" height="4.2" patternUnits="userSpaceOnUse"><circle cx="2.1" cy="2.1" r=".95" fill="#5fd3c9" fill-opacity=".62"/></pattern>
-    <pattern id="g2-hot" width="4.2" height="4.2" patternUnits="userSpaceOnUse"><circle cx="2.1" cy="2.1" r="1.15" fill="#8ff5ec"/></pattern>
+    <radialGradient id="g2-atm"><stop offset="0.86" stop-color="rgba(245,194,27,.35)"/><stop offset="0.93" stop-color="rgba(245,194,27,.12)"/><stop offset="1" stop-color="rgba(245,194,27,0)"/></radialGradient>
+    <radialGradient id="g2-rim" cx="50%" cy="50%" r="50%"><stop offset=".72" stop-color="rgba(245,194,27,0)"/><stop offset="1" stop-color="rgba(245,194,27,.35)"/></radialGradient>
+    <pattern id="g2-dot" width="4.2" height="4.2" patternUnits="userSpaceOnUse"><circle cx="2.1" cy="2.1" r=".95" fill="#c9ccd0" fill-opacity=".62"/></pattern>
+    <pattern id="g2-hot" width="4.2" height="4.2" patternUnits="userSpaceOnUse"><circle cx="2.1" cy="2.1" r="1.15" fill="#f5c21b"/></pattern>
     <filter id="g2-glow" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="2.2"/></filter>
   </defs>
-  <circle class="atm" fill="url(#g2-atm)"/><path class="sph" fill="url(#g2-sph)"/><path class="grat" fill="none" stroke="rgba(47,214,201,.12)" stroke-width=".6"/>
+  <circle class="atm" fill="url(#g2-atm)"/><path class="sph" fill="url(#g2-sph)"/><path class="grat" fill="none" stroke="rgba(245,194,27,.12)" stroke-width=".6"/>
   <path class="landf" fill="rgba(95,211,201,.05)"/><path class="land" fill="url(#g2-dot)"/><g class="hots"></g><path class="rim" fill="url(#g2-rim)" pointer-events="none"/>
-  <path class="arcs" fill="none" stroke="rgba(47,214,201,.45)" stroke-width="1"/><g class="mks"></g>`;
+  <path class="arcs" fill="none" stroke="rgba(245,194,27,.45)" stroke-width="1"/><g class="mks"></g>`;
   const hots = svg.querySelector('.hots');
   hots.innerHTML = hotFeatures.map((f) => `<path class="hot" data-iso="${esc(f.id)}" fill="url(#g2-hot)" stroke="rgba(143,245,236,.35)" stroke-width=".5"/>`).join('');
-  svg.querySelector('.mks').innerHTML = markers.map((m) => `<g data-iso="${esc(m.iso)}"><circle class="halo" r="${(3 + Math.min(m.count, 5)) * 2}" fill="${m.dev ? '#ff9a52' : '#2fd6c9'}" fill-opacity=".22" filter="url(#g2-glow)"/><circle r="${3 + Math.min(m.count, 5) + 4}" fill="none" stroke="${m.dev ? '#ff9a52' : '#2fd6c9'}" stroke-opacity=".5"/><circle r="${3 + Math.min(m.count, 5)}" fill="#c9fff9"/></g>`).join('');
+  svg.querySelector('.mks').innerHTML = markers.map((m) => `<g data-iso="${esc(m.iso)}"><circle class="halo" r="${(3 + Math.min(m.count, 5)) * 2}" fill="${m.dev ? '#ff9a52' : '#f5c21b'}" fill-opacity=".22" filter="url(#g2-glow)"/><circle r="${3 + Math.min(m.count, 5) + 4}" fill="none" stroke="${m.dev ? '#ff9a52' : '#f5c21b'}" stroke-opacity=".5"/><circle r="${3 + Math.min(m.count, 5)}" fill="#f5c21b"/></g>`).join('');
   g2 = { svg, grat: d3.geoGraticule10(), arcs: { type: 'MultiLineString', coordinates: arcsLL.map(([a, b]) => [[a.lon, a.lat], [b.lon, b.lat]]) } };
   draw2D();
   // interaction: drag to turn, hover and click like the WebGL globe
@@ -2117,7 +2187,7 @@ function renderAll() {
   countriesDone.then(() => { const cs = COUNTRIES.some(figSample), ms = NEWS.marketsSample ?? NEWS.sample;
     $('#fine-note').textContent = NEWS.sample ? 'Prototype: all stories and figures are samples, not live news'
       : 'Stories written with AI from official and public sources, then checked.' + (cs || ms ? ` ${[cs && 'Some country figures', ms && 'market numbers'].filter(Boolean).join(' and ')} are still samples.` : ' Figures come from official sources, named next to each one.'); });
-  fillArt();
+  fillArt(); renderWhere();
 }
 function loadNews() {
   return get('data/news.json').then((n) => {
@@ -2138,13 +2208,31 @@ function loadCountries() {
 }
 let worldReq = null; // fetched straight away, in parallel with the stories; parsed once d3 + topojson are in
 const fetchWorld = () => (worldReq = get('data/world-110m.json'));
+/* a flat map with a pin for each country in today's stories; dotted lines join countries in the same story */
+function renderWhere() {
+  const box = $('#where-map'); if (!box || !world || !D || typeof d3 === 'undefined') return;
+  const ids = [...D.countryCount.keys()].filter((iso) => worldById.has(iso));
+  $('#where').hidden = !ids.length; if (!ids.length) return;
+  const W = 1000, H = 470, proj = d3.geoNaturalEarth1().fitExtent([[10, 10], [W - 10, H - 10]], { type: 'Sphere' }), path = d3.geoPath(proj).digits(1);
+  const pt = {}; ids.forEach((iso) => { const c = proj(d3.geoCentroid(mainland(worldById.get(iso)))); if (c && isFinite(c[0])) pt[iso] = c; });
+  const pairs = new Set(); FRONT.forEach((a) => { const cs = (a.countries || []).filter((c) => pt[c]); for (let i = 0; i < cs.length; i++) for (let j = i + 1; j < cs.length; j++) pairs.add([cs[i], cs[j]].sort().join('-')); });
+  const route = (k) => { const [a, b] = k.split('-').map((x) => pt[x]), mx = (a[0] + b[0]) / 2, my = (a[1] + b[1]) / 2 - Math.hypot(b[0] - a[0], b[1] - a[1]) * 0.25; return `<path class="route" d="M${a[0].toFixed(1)},${a[1].toFixed(1)}Q${mx.toFixed(1)},${my.toFixed(1)} ${b[0].toFixed(1)},${b[1].toFixed(1)}"/>`; };
+  const pins = Object.entries(pt).sort((a, b) => (D.countryCount.get(b[0]) || 0) - (D.countryCount.get(a[0]) || 0));
+  box.innerHTML = `<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="Map of the countries in today's stories">
+    <path class="land" d="${path(landFeature)}"/>${ids.map((iso) => `<path class="hotc" d="${path(worldById.get(iso))}"/>`).join('')}
+    ${[...pairs].map(route).join('')}
+    ${pins.map(([iso, [x, y]], i) => { const n = D.countryCount.get(iso) || 0, right = x < W - 160;
+      return `<a class="pin" href="#country-${esc(iso)}" aria-label="${esc(countryName(iso))}: ${n} ${n === 1 ? 'story' : 'stories'}"><circle cx="${x.toFixed(1)}" cy="${y.toFixed(1)}" r="6"/>${i < 10 ? `<text x="${(x + (right ? 11 : -11)).toFixed(1)}" y="${(y + 4).toFixed(1)}" text-anchor="${right ? 'start' : 'end'}">${esc(countryName(iso))}${n > 1 ? ` · ${n}` : ''}</text>` : ''}</a>`; }).join('')}
+  </svg>`;
+  $('#wh-meta').textContent = `${ids.length} ${ids.length === 1 ? 'country' : 'countries'} · tap one to see its stories`;
+}
 function loadMap() {
   if (!hasMap()) return globeFailed();
   return (worldReq || fetchWorld()).then((topo) => {
     world = topojson.feature(topo, topo.objects.countries).features.filter((f) => f.id !== '010');
     worldById = new Map(world.map((f) => [f.id, f]));
     landFeature = topojson.feature(topo, topo.objects.land);
-    fillArt(); startGlobe();
+    fillArt(); startGlobe(); renderWhere();
   }).catch((e) => { console.error(e); worldReq = null; globeFailed(); });
 }
 /* a deep link (story, search, country) shows a skeleton, not the homepage, until the data arrives */
