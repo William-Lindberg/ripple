@@ -1,7 +1,7 @@
 /* Ripple's service worker: lets people install the site as an app and read the last edition offline.
    News must be fresh, so pages and data are always fetched from the network first; the saved copy is only
    used when there is no connection. Files from other sites (the 3D globe library) are left to the browser. */
-const CACHE = 'ripple-v1';
+const CACHE = 'ripple-v2';
 const SHELL = ['./', './index.html', './globe.js', './manifest.webmanifest', './icons/icon-192.png',
   './data/news.json', './data/countries.json', './data/site.json', './data/world-110m.json'];
 

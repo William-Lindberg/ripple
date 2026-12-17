@@ -644,7 +644,8 @@ dialog.sheet .in>.btn{position:sticky;bottom:calc(12px + env(safe-area-inset-bot
 .tabbar{border-color:var(--line-2)!important}
 .tagline{margin:0;padding:14px var(--pad) 12px;font:400 16px/1.45 var(--sans);color:var(--soft)}
 .tagline b{font-family:var(--serif);font-weight:600;font-size:17px;color:var(--ink)}
-@media(max-width:767.98px){.hlead{grid-row:1!important}.stage{grid-row:2!important;height:250px!important}.stats{grid-row:3!important;padding-top:4px}}
+@media(max-width:767.98px){.hlead{grid-row:1!important}.stage{grid-row:2!important;height:250px!important}.gstrip{grid-row:2!important}.stats{grid-row:3!important;padding-top:4px}}
+#g2d .atm{display:none}
 .duo:has(>section[hidden]){grid-template-columns:minmax(0,1fr)!important}
 </style>
 </head>
@@ -1081,7 +1082,7 @@ function renderLead() {
     <p class="dek">${esc(a.dek)}</p>
     ${line ? `<p class="foryou"><b>${lbl}:</b> ${esc(line)}</p>` : ''}
     <div class="mrow">${timeEl(a.publishedAt, ago(a.publishedAt))}<span aria-hidden="true">·</span><span>${esc(a.readMin)} min read</span>${NEWS.sample && !a.byHand ? '<span class="chip">Sample stories</span>' : ''}</div>
-    <div class="btns"><a class="btn" href="#${esc(a.id)}">Read the story</a><a class="btn ghost" href="#top-stories">All top stories</a></div>`;
+    <div class="btns"><a class="btn" href="#${esc(a.id)}">Read the story</a>${FRONT.length > 1 ? '<a class="btn ghost" href="#top-stories">All top stories</a>' : ''}</div>`;
 }
 function sameLocalDay(iso) { const d = new Date(iso), n = new Date(); return d.getFullYear() === n.getFullYear() && d.getMonth() === n.getMonth() && d.getDate() === n.getDate(); }
 /* "today" is only said when the edition really is from today; otherwise the page says "this edition" */
@@ -1916,7 +1917,7 @@ function draw2D() {
   proj2 = d3.geoOrthographic().rotate(rot).translate([L.cx, L.cy]).scale(r).clipAngle(90).precision(0.6);
   const path = d3.geoPath(proj2);
   svg.setAttribute('viewBox', `0 0 ${L.w} ${L.h}`);
-  const atm = svg.querySelector('.atm'); atm.setAttribute('cx', L.cx); atm.setAttribute('cy', L.cy); atm.setAttribute('r', r * 1.12);
+  const atm = svg.querySelector('.atm'); atm.setAttribute('cx', L.cx); atm.setAttribute('cy', L.cy); atm.setAttribute('r', Math.max(0, r * 1.12));
   const sph = path({ type: 'Sphere' });
   svg.querySelector('.sph').setAttribute('d', sph); svg.querySelector('.rim').setAttribute('d', sph);
   svg.querySelector('.grat').setAttribute('d', path(g2.grat) || '');
