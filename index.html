@@ -811,6 +811,44 @@ body{background:var(--bg)}
 .part[open] summary::after{content:"\2212"}
 .part summary:hover h2{text-decoration:underline;text-underline-offset:4px}
 .part .body{padding-bottom:14px}
+/* ---------- laws and elections ---------- */
+.pol{max-width:900px;margin:0 auto;padding:24px var(--pad) var(--gap)}
+.pol h1{font:700 clamp(30px,5vw,46px)/1.06 var(--sans);letter-spacing:-.03em;margin:8px 0 0}
+.pol>.lede{margin:10px 0 0;font-size:17px;line-height:1.5;color:var(--soft);max-width:60ch}
+.ptabs{display:flex;gap:8px;margin:20px 0 4px;flex-wrap:wrap}
+.ptabs a{display:inline-flex;align-items:center;min-height:44px;padding:0 18px;border:1px solid var(--line-2);border-radius:4px;font:600 15px/1 var(--sans);color:var(--ink);text-decoration:none}
+.ptabs a:hover{border-color:var(--accent-line)}
+.ptabs a[aria-current]{background:var(--accent);border-color:var(--accent);color:var(--on-accent)}
+.pol #law-more{margin:6px 0 24px}
+.pbar{display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin:16px 0}
+.law{border:1px solid var(--line);border-radius:var(--r-md);background:var(--surface);padding:20px;margin:0 0 14px}
+.law .where{display:flex;gap:6px 12px;flex-wrap:wrap;align-items:baseline;font:600 13px/1.3 var(--sans);color:var(--accent-text)}
+.law .where span{color:var(--soft);font-weight:400}
+.law h2{font:650 clamp(20px,2.6vw,25px)/1.2 var(--sans);letter-spacing:-.015em;margin:8px 0 0;text-wrap:balance}
+.law ul{margin:12px 0 0;padding-left:20px;color:var(--body);font-size:16px;line-height:1.5}
+.law li+li{margin-top:6px}
+.law dl{display:grid;gap:12px;margin:16px 0 0;padding:14px 0 0;border-top:1px solid var(--line)}
+.law dt{font:600 13px/1.3 var(--sans);color:var(--soft)}
+.law dd{margin:3px 0 0;font-size:15px;line-height:1.45;color:var(--ink)}
+.law .src{margin:14px 0 0;font-size:13px;color:var(--soft)}
+@media(min-width:640px){.law{padding:24px}.law dl{grid-template-columns:1fr 1fr;gap:20px}}
+.prow{display:grid;gap:2px;padding:12px 0;border-top:1px solid var(--line)}
+.prow a{color:var(--ink);font:600 16px/1.35 var(--sans);text-decoration:none}
+.prow a:hover{text-decoration:underline;text-underline-offset:4px}
+.prow .meta{font-size:13px}
+.vote{display:grid;grid-template-columns:72px 1fr;gap:4px 16px;padding:16px 0;border-top:1px solid var(--line)}
+.vote .d{font:700 26px/1 var(--sans);letter-spacing:-.03em;color:var(--ink)}
+.vote .d small{display:block;margin-top:5px;font:600 13px/1 var(--sans);letter-spacing:0;color:var(--accent-text)}
+.vote h2,.vote h3{font:650 19px/1.25 var(--sans);margin:0}
+.vote p{margin:3px 0 0;font-size:15px;line-height:1.45;color:var(--body)}
+.vote .tag{display:inline-block;margin-top:6px;padding:4px 8px;border:1px solid var(--line-2);border-radius:4px;font:600 12px/1.2 var(--sans);color:var(--soft)}
+.vote ul{margin:4px 0 8px;padding-left:20px;font-size:15px;line-height:1.5;color:var(--body)}
+.phome{display:grid;gap:16px}
+@media(min-width:900px){.phome{grid-template-columns:3fr 2fr}}
+.phome>div{padding:18px 20px 12px}
+.phome h2{font:700 22px/1.2 var(--sans);letter-spacing:-.02em;margin:0 0 8px}
+.phome .prow a{min-height:24px}
+.phome .seeall{display:inline-flex;align-items:center;min-height:44px}
 .allparts{margin:4px 0 20px}
 @media(max-width:767px){
  .fp-chart>.tabs{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;gap:0}
@@ -910,6 +948,11 @@ body{background:var(--bg)}
     <details class="fp-more"><summary>Where these figures come from</summary><p class="based" id="based"></p></details>
    </section>
 
+   <section class="fp-sec phome" id="politics" aria-label="Laws and elections" hidden>
+    <div class="fp-panel"><h2 tabindex="-1" data-edit="home.laws" data-edit-label="Title of this part">New laws, in plain words</h2><div id="pol-laws"></div><a class="seeall" href="#laws">All new laws</a></div>
+    <div class="fp-panel"><h2 data-edit="home.votes" data-edit-label="Title of this part">Who votes next</h2><div id="pol-votes"></div><a class="seeall" href="#elections">All coming elections</a></div>
+   </section>
+
    <section class="fp-sec fp-panel fp-notes" id="topics" aria-labelledby="tp-h" hidden>
     <div class="fp-nh"><h2 id="tp-h" tabindex="-1" data-edit="home.topics" data-edit-label="Title of this part">Browse by topic</h2>
      <div class="tabs" id="ttabs" role="tablist" aria-label="Topics"></div>
@@ -970,6 +1013,7 @@ body{background:var(--bg)}
  <div class="view" id="v-article" hidden></div>
  <div class="view" id="v-search" hidden></div>
  <div class="view" id="v-country" hidden></div>
+ <div class="view" id="v-laws" hidden></div>
  <div class="view" id="v-about" hidden></div>
  <div class="view" id="v-404" hidden></div>
 </main>
@@ -1031,7 +1075,7 @@ const slug = (s) => String(s ?? '').toLowerCase().normalize('NFD').replace(/[̀-
 const tslug = slug, rslug = slug;
 const rname = (r) => (r === 'Global' ? 'Worldwide' : r);
 const cvar = (t) => (KNOWN_TOPICS.has(t) ? `var(--c-${t})` : 'var(--accent-text)');
-const HOME_SECTIONS = ['top-stories', 'latest', 'today', 'markets', 'words', 'for-you', 'topics', 'regions', 'make-sense', 'countries'];
+const HOME_SECTIONS = ['politics', 'top-stories', 'latest', 'today', 'markets', 'words', 'for-you', 'topics', 'regions', 'make-sense', 'countries'];
 const MOOD = { positive: ['Good for household budgets', 'Good'], negative: ['Bad for household budgets', 'Bad'], mixed: ['Mixed for household budgets', 'Mixed'] };
 const moodOf = (m) => MOOD[m] || MOOD.mixed;
 const moodKey = (m) => (MOOD[m] ? m : 'mixed');
@@ -1218,13 +1262,13 @@ const BG = (() => {
 
 /* ================= nav ================= */
 /* the menu is always the same, whatever stories are in the edition */
-const MENU = [['top', 'Top stories'], ['for-you', 'Your money'], ['topics', 'Topics'], ['regions', 'Regions'], ['countries', 'Countries'], ['about', 'How it works']];
+const MENU = [['top', 'Top stories'], ['for-you', 'Your money'], ['topics', 'Topics'], ['laws', 'Laws & elections'], ['countries', 'Countries'], ['about', 'How it works']];
 function renderNav() {
   const links = MENU.map(([h, t]) => `<a class="cat" href="#${h}" data-menu="${h}">${t}</a>`).join('');
   ['#cats1', '#cats2', '#cats3'].forEach((s) => { $(s).innerHTML = links; });
 }
 function markNav(r) {
-  const cur = r.v === 'about' ? 'about' : r.v === 'home' ? (r.sec && MENU.some(([h]) => h === r.sec) ? r.sec : 'top') : '';
+  const cur = r.v === 'about' || r.v === 'laws' ? r.v : r.v === 'home' ? (r.sec && MENU.some(([h]) => h === r.sec) ? r.sec : 'top') : '';
   $$('.cat').forEach((a) => { if (a.dataset.menu === cur) a.setAttribute('aria-current', 'page'); else a.removeAttribute('aria-current'); });
   const s = $('#nav-search'); if (r.v === 'search' && !r.topic && !r.region) s.setAttribute('aria-current', 'page'); else s.removeAttribute('aria-current');
   const tab = r.v === 'search' ? 'search' : r.v === 'home' ? (r.sec === 'topics' ? 'topics' : r.sec === 'for-you' ? 'for-you' : 'home') : '';
@@ -1874,6 +1918,7 @@ function renderCountry(iso) {
       ${countryMoney(c, mine)}
       <div>${mine ? '<p class="meta">This is your country.</p>' : `<button class="btn ghost" type="button" data-setme="${esc(iso)}">I live in ${esc(where(c))}</button>`}</div>` : ''}
     ${list.length ? `<section><h2 class="subh">Stories about ${esc(c ? where(c) : name)}</h2><ol class="res">${list.map((a) => resultRow(a, [])).join('')}</ol></section>` : '<p class="meta">No stories about this country in this edition.</p>'}
+    ${countryPolitics(iso)}
     ${c && COUNTRIES.some((x) => x !== c && x.region === c.region) ? `<section><h2 class="subh">More countries in ${esc(rname(c.region))}</h2><div class="cchips">${COUNTRIES.filter((x) => x !== c && x.region === c.region).map((x) => `<a class="cchip" href="#country-${esc(x.iso_n3)}">${esc(x.name)}</a>`).join('')}</div></section>` : ''}
     ${relC.size ? `<section><h2 class="subh">Countries in the same stories</h2><div class="cchips">${[...relC.entries()].sort((a, b) => b[1] - a[1] || countryName(a[0]).localeCompare(countryName(b[0]))).map(([x, n]) => `<a class="cchip" href="#country-${esc(x)}">${esc(countryName(x))} <b>· ${n}</b></a>`).join('')}</div></section>` : ''}
   </div>`;
@@ -1886,6 +1931,85 @@ document.addEventListener('click', (e) => {
   const m = e.target.closest('[data-measure]'); if (m) return openMeasure(m.dataset.measure);
   if (e.target.closest('[data-paycheck]')) setTimeout(() => $('#pay').focus({ preventScroll: true }), 450);
 });
+
+/* ================= laws and elections (data/laws.json, data/elections.json) ================= */
+let LAWS = null, VOTES = null, lawCty = '', lawN = 6;
+const LANGS = { de: 'German', es: 'Spanish', pl: 'Polish', sv: 'Swedish', da: 'Danish', ja: 'Japanese', it: 'Italian', pt: 'Portuguese', he: 'Hebrew' };
+const isoDay = (d) => `${d}T12:00:00`;
+const today = () => { const n = new Date(); return `${n.getFullYear()}-${String(n.getMonth() + 1).padStart(2, '0')}-${String(n.getDate()).padStart(2, '0')}`; };
+const lawDate = (x) => `${x.dateKind === 'signed' ? 'Signed' : 'Published'} ${dateLong(isoDay(x.date))}`;
+const lawStart = (x) => x.card && x.card.starts ? x.card.starts : x.startsOn ? `${x.startsOn > today() ? 'Starts' : 'Started'} on ${dateLong(isoDay(x.startsOn))}.` : 'See the official text.';
+const out = (u, t) => `<a href="${esc(u)}" target="_blank" rel="noopener">${t}</a>`;
+const explained = () => (LAWS ? LAWS.laws.filter((x) => x.card) : []);
+const comingVotes = () => (VOTES ? VOTES.elections.filter((v) => v.date.padEnd(10, '~') >= today()) : []);
+const inWords = (d) => { const n = Math.round((Date.parse(isoDay(d)) - Date.parse(isoDay(today()))) / 864e5); return n === 0 ? 'today' : n === 1 ? 'tomorrow' : n < 60 ? `in ${n} days` : `in ${Math.round(n / 30.4)} months`; };
+const choosing = (o) => `Choosing: ${o[0].toLowerCase() + o.slice(1)}`.replace(/\b(senate|congress|sejm)\b/g, (w) => w[0].toUpperCase() + w.slice(1));
+function lawCard(x) {
+  return `<article class="law"><div class="where">${esc(x.country)}<span>${esc(lawDate(x))}</span></div><h2 id="law-${esc(x.id)}">${esc(x.card.headline)}</h2>
+    <ul>${x.card.changes.map((c) => `<li>${esc(c)}</li>`).join('')}</ul>
+    <dl>${x.card.who ? `<div><dt>Who it touches</dt><dd>${esc(x.card.who)}</dd></div>` : ''}<div><dt>When it starts</dt><dd>${esc(lawStart(x))}</dd></div></dl>
+    <p class="src">${out(x.url, `Read the official text${LANGS[x.lang] ? ` (in ${LANGS[x.lang]})` : ''}`)} · ${esc(x.source)}${x.card.part ? '<br>This is a long law. We show only its main points.' : ''}</p></article>`;
+}
+const lawRow = (x) => `<div class="prow">${out(x.url, esc(x.plainTitle))}<span class="meta">${esc(x.country)} · ${esc(lawDate(x))}${LANGS[x.lang] ? ` · official text in ${LANGS[x.lang]}` : ''}</span></div>`;
+function voteRow(v, h = 'h2') {
+  const full = v.date.length === 10, [y, m] = v.date.split('-');
+  const mon = m ? new Date(+y, +m - 1, 1).toLocaleDateString('en-GB', { month: 'short' }) : '';
+  const tag = v.status === 'unsure' ? 'This vote was postponed. The date is not certain.' : v.status === 'expected' ? (full ? 'Expected date, not confirmed' : m ? 'Exact day not set yet' : '') : '';
+  return `<div class="vote"><div class="d">${full ? +v.date.slice(8) : mon || y}${full ? `<small>${mon} ${y}</small>` : m ? `<small>${y}</small>` : ''}</div><div><${h}>${v.iso && (byId.has(v.iso) || worldById.has(v.iso)) ? `<a href="#country-${esc(v.iso)}" style="color:inherit">${esc(v.country)}</a>` : esc(v.country)}${full && v.status !== 'unsure' ? ` <span class="meta" style="font-size:14px;font-weight:400">${inWords(v.date)}</span>` : ''}</${h}>
+    <p>${esc(v.card && v.card.what ? v.card.what : choosing(v.office))}</p>${tag ? `<span class="tag">${tag}</span>` : ''}
+    ${v.card ? `<details class="fp-more"><summary>How the vote works</summary><ul>${v.card.how.map((h) => `<li>${esc(h)}</li>`).join('')}</ul></details>` : ''}
+    ${full ? `<p class="meta" style="font-size:13px">${v.ref ? out(v.ref, `Source for the date: ${esc(hostOf(v.ref.replace(/^https?:\/\/web\.archive\.org\/web\/\d+\//, '')))}`) : ''}</p>` : ''}</div></div>`;
+}
+function renderLaws(tab) {
+  const el = $('#v-laws'), laws = tab === 'laws';
+  const head = `<a class="back" href="#top" data-back>${use('i-chev')}Back</a>
+    <h1 tabindex="-1" id="view-h">${laws ? 'New laws around the world' : 'Who votes next'}</h1>
+    <p class="lede">${laws ? 'What changes, who it touches and when it starts. Taken from official texts, with no opinions.' : 'Coming national elections, and how each vote works.'}</p>
+    <nav class="ptabs" aria-label="Laws and elections"><a href="#laws"${laws ? ' aria-current="page"' : ''}>New laws</a><a href="#elections"${laws ? '' : ' aria-current="page"'}>Next elections</a></nav>`;
+  if (laws ? !LAWS : !VOTES) { el.innerHTML = `<div class="pol">${head}<p class="meta" style="margin-top:20px">${polFailed ? "Couldn't load this list. Please try again in a moment." : 'Loading…'}</p></div>`; return; }
+  el.innerHTML = `<div class="pol">${head}${laws ? lawsBody() : votesBody()}</div>`;
+}
+function lawsBody() {
+  const has = [...new Map(LAWS.laws.map((x) => [x.iso, x.country])).entries()].sort((a, b) => a[1].localeCompare(b[1]));
+  if (lawCty && !has.some(([i]) => i === lawCty)) lawCty = '';
+  const mine = (x) => !lawCty || x.iso === lawCty, cards = explained().filter(mine), rest = LAWS.laws.filter((x) => !x.card && mine(x));
+  return `<div class="pbar"><label class="pick"><span>Show:</span><select id="law-cty" aria-label="Choose a country"><option value="">All countries</option>${has.map(([i, n]) => `<option value="${esc(i)}"${i === lawCty ? ' selected' : ''}>${esc(n)}</option>`).join('')}</select></label></div>
+    ${cards.slice(0, lawN).map(lawCard).join('') || '<p class="meta">No law explained here yet. The newest ones are in the list below.</p>'}
+    ${cards.length > lawN ? '<button class="btn ghost" type="button" id="law-more">Show more laws</button>' : ''}
+    ${rest.length ? `<details class="part"${cards.length ? '' : ' open'}><summary><h2 class="subh">${rest.length} other new laws</h2></summary><div class="body"><p class="meta">Only the subject, in our words. Each link opens the official page.</p>${rest.slice(0, 60).map(lawRow).join('')}${rest.length > 60 ? '<p class="meta" style="margin-top:12px">These are the newest 60. Choose a country above to see more.</p>' : ''}</div></details>` : ''}
+    <details class="part"><summary><h2 class="subh">How we make this list</h2></summary><div class="body"><p>Every day we read the official law sites below. AI writes the explanations from the official text. A second AI check compares each line with that text, and lines we can't prove are taken out. This is not legal advice.</p><p class="meta">${LAWS.sources.filter((s) => s.ok).map((s) => `${esc(s.country)}: ${esc(s.source)}`).join(' · ')}</p><p class="meta">A country is missing? Its official site doesn't let us read it automatically, or we haven't added it yet.</p></div></details>`;
+}
+function votesBody() {
+  const all = comingVotes(), dated = all.filter((v) => v.date.length > 4), open = all.filter((v) => v.date.length === 4);
+  const near = dated.slice(0, 8), later = dated.slice(8);
+  return `<div style="margin-top:20px">${near.map((v) => voteRow(v)).join('')}</div>
+    ${later.length ? `<details class="part"><summary><h2 class="subh">${later.length} later votes</h2></summary><div class="body">${later.map((v) => voteRow(v, 'h3')).join('')}</div></details>` : ''}
+    ${open.length ? `<details class="part"><summary><h2 class="subh">${open.length} votes without a date yet</h2></summary><div class="body"><p>Expected in ${esc(open[0].date)}: ${open.map((v) => esc(v.country)).join(', ')}.</p></div></details>` : ''}
+    <details class="part"><summary><h2 class="subh">Where this comes from</h2></summary><div class="body"><p>The dates come from ${out(VOTES.sourceUrl, 'Wikipedia’s list of national elections')} (${esc(VOTES.license)}), which names a source for most of them. Dates can change. We leave out elections where parliament, not the people, chooses.</p></div></details>`;
+}
+function renderPolHome() {
+  const sec = $('#politics'), L = explained().filter((x, i, a) => a.findIndex((y) => y.iso === x.iso) === i).slice(0, 3), V = comingVotes().filter((v) => v.date.length === 10 && v.status !== 'unsure').slice(0, 3);
+  sec.hidden = !(L.length && V.length); if (sec.hidden) return;
+  $('#pol-laws').innerHTML = L.map((x) => `<div class="prow"><a href="#laws">${esc(x.card.headline)}</a><span class="meta">${esc(x.country)} · ${esc(lawDate(x))}</span></div>`).join('');
+  $('#pol-votes').innerHTML = V.map((v) => `<div class="prow"><a href="#elections">${esc(v.country)}</a><span class="meta">${esc(choosing(v.office))} · ${dateShort(isoDay(v.date))}, ${inWords(v.date)}</span></div>`).join('');
+}
+function countryPolitics(iso) {
+  const L = LAWS ? LAWS.laws.filter((x) => x.iso === iso).sort((a, b) => !!b.card - !!a.card).slice(0, 4) : [], v = comingVotes().find((x) => x.iso === iso);
+  return (v ? `<section><h2 class="subh">Next national vote</h2>${voteRow(v, 'h3')}</section>` : '')
+    + (L.length ? `<section><h2 class="subh">New laws</h2>${L.map((x) => x.card ? `<div class="prow"><a href="#laws" data-law="${esc(iso)}">${esc(x.card.headline)}</a><span class="meta">${esc(lawDate(x))}</span></div>` : lawRow(x)).join('')}<a class="seeall" href="#laws" data-law="${esc(iso)}" style="display:inline-flex;align-items:center;min-height:44px">All new laws here</a></section>` : '');
+}
+let polFailed = false;
+function loadPolitics() {
+  return Promise.allSettled([get('data/laws.json').then((x) => { LAWS = x; }), get('data/elections.json').then((x) => { VOTES = x; })]).then(() => {
+    polFailed = !LAWS || !VOTES; renderPolHome();
+    if (currentRoute.v === 'laws') renderLaws(currentRoute.tab); else if (currentRoute.v === 'country') renderCountry(currentRoute.iso);
+  });
+}
+document.addEventListener('change', (e) => { if (e.target.id === 'law-cty') { lawCty = e.target.value; lawN = 6; renderLaws('laws'); $('#law-cty').focus(); } });
+document.addEventListener('click', (e) => {
+  if (e.target.id === 'law-more') { const n = lawN; lawN += 6; renderLaws('laws'); const h = $$('.law h2')[n]; if (h) { h.tabIndex = -1; h.focus(); } }
+  const a = e.target.closest('a[href="#laws"]'); if (a) lawCty = a.dataset.law || '';
+}, true);
 
 /* ================= about + 404 ================= */
 /* Words the owner changed in the admin (data/site.json). Plain text only; without an entry the page keeps its own words. */
@@ -1922,7 +2046,7 @@ function render404() {
 
 /* ================= router ================= */
 history.scrollRestoration = 'manual';
-const RESERVED = new Set(['', 'top', 'search', 'about', ...HOME_SECTIONS]);
+const RESERVED = new Set(['', 'top', 'search', 'about', 'laws', 'elections', 'politics', ...HOME_SECTIONS]);
 let currentRoute = { v: 'boot' }, booted = false, clickedTop = false, pendingSec = null;
 function parseRoute() {
   let h = location.hash.replace(/^#/, ''); try { h = decodeURIComponent(h); } catch {}
@@ -1930,6 +2054,7 @@ function parseRoute() {
   if (HOME_SECTIONS.includes(h)) return { v: 'home', sec: h };
   if (h === 'search') return { v: 'search' };
   if (h === 'about') return { v: 'about' };
+  if (h === 'laws' || h === 'elections') return { v: 'laws', tab: h };
   const m = /^country-(\d{3})$/.exec(h);
   if (m) return byId.has(m[1]) || D.countryCount.has(m[1]) || worldById.has(m[1]) ? { v: 'country', iso: m[1] } : { v: '404' };
   if (artById(h)) return { v: 'article', id: h };
@@ -1960,6 +2085,7 @@ function route() {
     if (r.v === 'article') { const a = artById(r.id); renderArticle(a); title = `${a.headline} · Ripple`; }
     else if (r.v === 'search') { renderSearchView(r); title = `${r.topic || (r.region ? rname(r.region) : 'Search')} · Ripple`; }
     else if (r.v === 'country') { renderCountry(r.iso); title = `${countryName(r.iso)} · Ripple`; }
+    else if (r.v === 'laws') { renderLaws(r.tab); title = `${r.tab === 'laws' ? 'New laws around the world' : 'Who votes next'} · Ripple`; }
     else if (r.v === 'about') { renderAbout(); title = 'How Ripple works · Ripple'; }
     else if (r.v === '404') { render404(); title = 'Page not found · Ripple'; }
     // coming back to the homepage: mark the stories read since it was drawn
@@ -2136,7 +2262,7 @@ window.addEventListener('beforeinstallprompt', (e) => { e.preventDefault(); inst
 $('#app-go').addEventListener('click', async () => { if (!installEvt) return; installEvt.prompt(); await installEvt.userChoice.catch(() => {}); installEvt = null; $('#app-install').hidden = true; });
 window.addEventListener('appinstalled', () => { $('#app-install').hidden = true; });
 if ('serviceWorker' in navigator && location.protocol === 'https:') navigator.serviceWorker.register('sw.js').catch(() => {});  // installable app, offline reading
-loadNews();
+loadNews().then(loadPolitics);
 fetchWorld().catch(() => {});
 if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', loadMap); else loadMap();
 })();

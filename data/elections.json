@@ -1,0 +1,530 @@
+{
+  "updatedAt": "2026-12-17T19:19:18Z",
+  "source": "Wikipedia: national electoral calendar",
+  "license": "CC BY-SA 4.0",
+  "sourceUrl": "https://en.wikipedia.org/wiki/2027_national_electoral_calendar",
+  "elections": [
+    {
+      "id": "serbia-2026-serbian-presidential-election",
+      "country": "Serbia",
+      "iso": "688",
+      "date": "2026-12-27",
+      "status": "set",
+      "office": "President",
+      "article": "https://en.wikipedia.org/wiki/2026_Serbian_presidential_election",
+      "ref": "https://en.wikipedia.org/wiki/2026_Serbian_presidential_election",
+      "card": {
+        "what": "Voters choose the president of Serbia, who serves a five-year term.",
+        "how": [
+          "A candidate wins if they get more than half of the votes cast.",
+          "If no one does, a second round is held within 15 days. The top two candidates take part, and the one with the most votes wins.",
+          "Every adult citizen can vote, unless a court has fully taken away their right to make legal decisions."
+        ]
+      }
+    },
+    {
+      "id": "nigeria-2027-nigerian-general-election",
+      "country": "Nigeria",
+      "iso": "566",
+      "date": "2027-01-16",
+      "status": "set",
+      "office": "President, Senate and House of Representatives",
+      "article": "https://en.wikipedia.org/wiki/2027_Nigerian_general_election",
+      "ref": "https://en.wikipedia.org/wiki/2027_Nigerian_general_election",
+      "card": {
+        "what": "Voters choose the president and vice president, and members of the Senate and House of Representatives.",
+        "how": [
+          "To win the presidency in round one, a candidate needs the most votes. They also need at least 25% in two-thirds of the 36 states and the capital area.",
+          "If no one does, a second round uses the same rule. If that also fails, a third round needs only a majority of the votes.",
+          "The 109 senators and 360 House members each represent one local area. The candidate with the most votes there wins."
+        ]
+      }
+    },
+    {
+      "id": "kyrgyzstan-2027-kyrgyz-presidential-election",
+      "country": "Kyrgyzstan",
+      "iso": "417",
+      "date": "2027-01-27",
+      "status": "set",
+      "office": "President",
+      "article": "https://en.wikipedia.org/wiki/2027_Kyrgyz_presidential_election",
+      "ref": "https://timesca.com/kyrgyzstan-sets-date-for-2027-presidential-election/",
+      "card": {
+        "what": "Voters choose the president, who serves five years and can be elected at most twice.",
+        "how": [
+          "If no one wins more than half the votes, the top two candidates meet in a second round.",
+          "Citizens aged 18 or over can vote, within limits set by law."
+        ]
+      }
+    },
+    {
+      "id": "cameroon-2026-cameroonian-parliamentary-election",
+      "country": "Cameroon",
+      "iso": "120",
+      "date": "2027-02-07",
+      "status": "set",
+      "office": "Parliament",
+      "article": "https://en.wikipedia.org/wiki/2026_Cameroonian_parliamentary_election",
+      "ref": "https://allafrica.com/view/group/main/main/id/00098784.html",
+      "card": {
+        "what": "",
+        "how": [
+          "In areas with one seat, the candidate with the most votes wins.",
+          "In areas with several seats, people vote for party lists. A party with over 50% of the vote there wins all the seats.",
+          "Otherwise, the top party gets half the seats. Other parties with over 5% share the rest by their votes."
+        ]
+      }
+    },
+    {
+      "id": "south-sudan-2027-south-sudanese-general-election",
+      "country": "South Sudan",
+      "iso": "728",
+      "date": "2027-02-11",
+      "status": "set",
+      "office": "President, Assembly and Council of States",
+      "article": "https://en.wikipedia.org/wiki/2027_South_Sudanese_general_election",
+      "ref": "https://www.aljazeera.com/news/2026/11/14/south-sudan-postpones-first-ever-national-elections-until-february",
+      "card": {
+        "what": "Voters choose a president and a national parliament. It is the first general election since independence.",
+        "how": [
+          "A president needs over half the valid votes to win. If no one gets that, the top two meet in a second round within 60 days.",
+          "Each voter gets three ballots: one for a local seat, one for women-only party lists, and one for general party lists.",
+          "List seats are shared out by share of the vote. A list needs at least 4% of valid votes to get any of these seats."
+        ]
+      }
+    },
+    {
+      "id": "mongolia-2027-mongolian-presidential-election",
+      "country": "Mongolia",
+      "iso": "496",
+      "date": "2027-02-25",
+      "status": "set",
+      "office": "President",
+      "article": "https://en.wikipedia.org/wiki/2027_Mongolian_presidential_election",
+      "ref": "https://montsame.mn/en/article/ESWlbzg_KGS70s3nbTHr4",
+      "card": {
+        "what": "Voters choose a president, who will serve a six-year term.",
+        "how": [
+          "A candidate needs more than half the votes to win. If no one gets that, the top two meet in a run-off, a second round.",
+          "If no one gets more than half of all votes in the run-off, a fresh election is held.",
+          "Mongolians living abroad can vote early at their nearest embassy office on 13-14 February 2027."
+        ]
+      }
+    },
+    {
+      "id": "el-salvador-2027-salvadoran-presidential-election",
+      "country": "El Salvador",
+      "iso": "222",
+      "date": "2027-02-28",
+      "status": "set",
+      "office": "President and Legislative Assembly",
+      "article": "https://en.wikipedia.org/wiki/2027_Salvadoran_presidential_election",
+      "ref": "https://lanoticiasv.com/el-tse-reafirma-que-las-elecciones-de-2027-se-realizaran-el-28-de-febrero/",
+      "card": {
+        "what": "Voters choose a president and vice president as a pair. Elections for parliament and local councils are held the same day.",
+        "how": [
+          "To win, a candidate only needs the most votes. They do not need more than half.",
+          "The president's term is now six years. There is no longer a limit on how many terms a president can serve.",
+          "Salvadorans living abroad can vote online from 30 January to 28 February."
+        ]
+      }
+    },
+    {
+      "id": "micronesia-2027-micronesian-general-election",
+      "country": "Micronesia",
+      "iso": "583",
+      "date": "2027-03-02",
+      "status": "set",
+      "office": "Parliament",
+      "article": "https://en.wikipedia.org/wiki/2027_Micronesian_general_election",
+      "ref": "https://en.wikipedia.org/wiki/2027_Micronesian_general_election",
+      "card": {
+        "what": "Voters choose members of Congress, the national parliament, which has 14 members.",
+        "how": [
+          "Ten members are elected every two years. Each area elects one member, and the candidate with the most votes wins.",
+          "Four senators, one for each of the four states, are elected every four years."
+        ]
+      }
+    },
+    {
+      "id": "estonia-next-estonian-parliamentary-election",
+      "country": "Estonia",
+      "iso": "233",
+      "date": "2027-03-07",
+      "status": "set",
+      "office": "Parliament",
+      "article": "https://en.wikipedia.org/wiki/Next_Estonian_parliamentary_election",
+      "ref": "https://en.wikipedia.org/wiki/Next_Estonian_parliamentary_election",
+      "card": {
+        "what": "Voters choose all 101 members of the Riigikogu, Estonia's parliament.",
+        "how": [
+          "Seats are first filled in 12 voting areas. Each area has 5 to 16 seats, based on how many people live there.",
+          "Leftover seats go to parties with over 5% of the vote. This makes each party's seat share closer to its vote share.",
+          "Voters can also pick one candidate from the list they vote for."
+        ]
+      }
+    },
+    {
+      "id": "gambia-2027-gambian-parliamentary-election",
+      "country": "Gambia",
+      "iso": "270",
+      "date": "2027-04-10",
+      "status": "set",
+      "office": "Parliament",
+      "article": "https://en.wikipedia.org/wiki/2027_Gambian_parliamentary_election",
+      "ref": "https://www.africa-press.net/gambia/all-news/iec-announces-2026-2027-election-dates",
+      "card": {
+        "what": "Voters elect 53 of the 58 members of the National Assembly, The Gambia's parliament.",
+        "how": [
+          "Each voting area elects one member. The candidate with the most votes wins.",
+          "The President picks the other five members. This includes the Speaker, who runs the meetings, and the Speaker's deputies."
+        ]
+      }
+    },
+    {
+      "id": "france-2027-french-presidential-election",
+      "country": "France",
+      "iso": "250",
+      "date": "2027-04-18",
+      "status": "set",
+      "office": "President",
+      "article": "https://en.wikipedia.org/wiki/2027_French_presidential_election",
+      "ref": "https://www.service-public.gouv.fr/particuliers/vosdroits/F34852/5_0?lang=en",
+      "card": {
+        "what": "Voters choose France's president for a five-year term.",
+        "how": [
+          "A candidate who gets more than half of the votes in the first round wins straight away.",
+          "If nobody gets more than half, the top two candidates face each other in a second round two weeks later."
+        ]
+      }
+    },
+    {
+      "id": "finland-2027-finnish-parliamentary-election",
+      "country": "Finland",
+      "iso": "246",
+      "date": "2027-04-18",
+      "status": "set",
+      "office": "Parliament",
+      "article": "https://en.wikipedia.org/wiki/2027_Finnish_parliamentary_election",
+      "ref": "https://vaalit.fi/en/schedule-in-the-parliamentary-elections",
+      "card": {
+        "what": "Voters choose the 200 members of Finland's parliament, called the Eduskunta.",
+        "how": [
+          "Voters pick a candidate on a party list. Seats in 13 voting areas are shared by vote share, using a maths formula.",
+          "The number of seats in each area depends on its population six months before the vote.",
+          "The region of Åland elects one member and has its own parties."
+        ]
+      }
+    },
+    {
+      "id": "burundi-2027-burundian-presidential-election",
+      "country": "Burundi",
+      "iso": "108",
+      "date": "2027-05-03",
+      "status": "set",
+      "office": "President",
+      "article": "https://en.wikipedia.org/wiki/2027_Burundian_presidential_election",
+      "ref": "https://burundi-news.com/articles/en/ceni-unveils-2027-presidential-election-calendar.html"
+    },
+    {
+      "id": "mexico-2027-mexican-legislative-election",
+      "country": "Mexico",
+      "iso": "484",
+      "date": "2027-06-06",
+      "status": "set",
+      "office": "Chamber of Deputies",
+      "article": "https://en.wikipedia.org/wiki/2027_Mexican_legislative_election",
+      "ref": "https://www.infobae.com/mexico/2025/12/08/elecciones-2027-estos-son-los-perfiles-que-comienzan-a-perfilarse-como-favoritos/"
+    },
+    {
+      "id": "guatemala-2027-guatemalan-general-election",
+      "country": "Guatemala",
+      "iso": "320",
+      "date": "2027-06-27",
+      "status": "set",
+      "office": "President and Congress",
+      "article": "https://en.wikipedia.org/wiki/2027_Guatemalan_general_election",
+      "ref": "https://www.prensalibre.com/guatemala/politica/elecciones-2027-cuando-sera-la-primera-y-segunda-vuelta-cuando-aplicara-la-ley-seca-y-otras-fechas-importantes/"
+    },
+    {
+      "id": "montenegro-2027-montenegrin-parliamentary-election",
+      "country": "Montenegro",
+      "iso": "499",
+      "date": "2027-06-30",
+      "status": "expected",
+      "office": "Parliament",
+      "article": "https://en.wikipedia.org/wiki/2027_Montenegrin_parliamentary_election",
+      "ref": ""
+    },
+    {
+      "id": "haiti-2027-haitian-general-election",
+      "country": "Haiti",
+      "iso": "332",
+      "date": "2027-07-18",
+      "status": "unsure",
+      "office": "President, Senate and Chamber of Deputies",
+      "article": "https://en.wikipedia.org/wiki/2027_Haitian_general_election",
+      "ref": "https://web.archive.org/web/20261007085133/https://www.france24.com/en/americas/20261007-haiti-postpones-elections-indefinitely-as-gang-violence-hampers-preparations"
+    },
+    {
+      "id": "kenya-2027-kenyan-general-election",
+      "country": "Kenya",
+      "iso": "404",
+      "date": "2027-08-10",
+      "status": "set",
+      "office": "President, National Assembly and Senate",
+      "article": "https://en.wikipedia.org/wiki/2027_Kenyan_general_election",
+      "ref": "https://hivileo.co.ke/iebc-announces-2027-election-date-and-campaign-schedule/"
+    },
+    {
+      "id": "angola-2027-angolan-general-election",
+      "country": "Angola",
+      "iso": "024",
+      "date": "2027-08-24",
+      "status": "set",
+      "office": "Parliament",
+      "article": "https://en.wikipedia.org/wiki/2027_Angolan_general_election",
+      "ref": "https://vozdeangola.com/politica/item/10135-angolanas-e-angolanos-todos-ao-voto-e-o-lema-das-eleicoes-gerais-de-2027"
+    },
+    {
+      "id": "palestine-2027-palestinian-presidential-election",
+      "country": "Palestine",
+      "iso": "275",
+      "date": "2027-09-11",
+      "status": "set",
+      "office": "President and Parliament",
+      "article": "https://en.wikipedia.org/wiki/2027_Palestinian_presidential_election",
+      "ref": "https://www.timesofisrael.com/liveblog_entry/abbas-scraps-legislative-election-sets-nov-2027-for-palestinians-to-elect-president-and-legislature/"
+    },
+    {
+      "id": "slovakia-2027-slovak-parliamentary-election",
+      "country": "Slovakia",
+      "iso": "703",
+      "date": "2027-09-25",
+      "status": "expected",
+      "office": "Parliament",
+      "article": "https://en.wikipedia.org/wiki/2027_Slovak_parliamentary_election",
+      "ref": ""
+    },
+    {
+      "id": "madagascar-2027-malagasy-presidential-election",
+      "country": "Madagascar",
+      "iso": "450",
+      "date": "2027-09",
+      "status": "expected",
+      "office": "President",
+      "article": "https://en.wikipedia.org/wiki/2027_Malagasy_presidential_election",
+      "ref": ""
+    },
+    {
+      "id": "argentina-2027-argentine-general-election",
+      "country": "Argentina",
+      "iso": "032",
+      "date": "2027-10-24",
+      "status": "expected",
+      "office": "President, Senate and Chamber of Deputies",
+      "article": "https://en.wikipedia.org/wiki/2027_Argentine_general_election",
+      "ref": ""
+    },
+    {
+      "id": "switzerland-2027-swiss-federal-election",
+      "country": "Switzerland",
+      "iso": "756",
+      "date": "2027-10-24",
+      "status": "set",
+      "office": "Council of States and National Council",
+      "article": "https://en.wikipedia.org/wiki/2027_Swiss_federal_election",
+      "ref": "https://web.archive.org/web/20200812183940/https://www.bk.admin.ch/ch/f/pore/va/vab_1_3_3_1.html"
+    },
+    {
+      "id": "marshall-islands-2027-marshallese-general-election",
+      "country": "Marshall Islands",
+      "iso": "584",
+      "date": "2027-11",
+      "status": "expected",
+      "office": "Parliament",
+      "article": "https://en.wikipedia.org/wiki/2027_Marshallese_general_election",
+      "ref": ""
+    },
+    {
+      "id": "tunisia-2027-tunisian-parliamentary-election",
+      "country": "Tunisia",
+      "iso": "788",
+      "date": "2027-12",
+      "status": "expected",
+      "office": "Parliament",
+      "article": "https://en.wikipedia.org/wiki/2027_Tunisian_parliamentary_election",
+      "ref": ""
+    },
+    {
+      "id": "andorra-2027-andorran-parliamentary-election",
+      "country": "Andorra",
+      "iso": "020",
+      "date": "2027",
+      "status": "expected",
+      "office": "Parliament",
+      "article": "https://en.wikipedia.org/wiki/2027_Andorran_parliamentary_election",
+      "ref": ""
+    },
+    {
+      "id": "bahrain-next-bahraini-general-election",
+      "country": "Bahrain",
+      "iso": "048",
+      "date": "2027",
+      "status": "expected",
+      "office": "Parliament",
+      "article": "https://en.wikipedia.org/wiki/Next_Bahraini_general_election",
+      "ref": ""
+    },
+    {
+      "id": "equatorial-guinea-parliament",
+      "country": "Equatorial Guinea",
+      "iso": "226",
+      "date": "2027",
+      "status": "expected",
+      "office": "Parliament",
+      "article": "",
+      "ref": ""
+    },
+    {
+      "id": "fiji-next-fijian-general-election",
+      "country": "Fiji",
+      "iso": "242",
+      "date": "2027",
+      "status": "expected",
+      "office": "Parliament and Constitutional referendum",
+      "article": "https://en.wikipedia.org/wiki/Next_Fijian_general_election",
+      "ref": "https://fijisun.com.fj/news/nation/fiji-referendum-vote-set-for-december-9"
+    },
+    {
+      "id": "greece-next-greek-parliamentary-election",
+      "country": "Greece",
+      "iso": "300",
+      "date": "2027",
+      "status": "expected",
+      "office": "Parliament",
+      "article": "https://en.wikipedia.org/wiki/Next_Greek_parliamentary_election",
+      "ref": ""
+    },
+    {
+      "id": "italy-2027-italian-general-election",
+      "country": "Italy",
+      "iso": "380",
+      "date": "2027",
+      "status": "expected",
+      "office": "Chamber of Deputies and Senate",
+      "article": "https://en.wikipedia.org/wiki/2027_Italian_general_election",
+      "ref": ""
+    },
+    {
+      "id": "libya-next-libyan-presidential-election",
+      "country": "Libya",
+      "iso": "434",
+      "date": "2027",
+      "status": "expected",
+      "office": "President and Parliament",
+      "article": "https://en.wikipedia.org/wiki/Next_Libyan_presidential_election",
+      "ref": ""
+    },
+    {
+      "id": "lesotho-next-lesotho-general-election",
+      "country": "Lesotho",
+      "iso": "426",
+      "date": "2027",
+      "status": "expected",
+      "office": "Parliament",
+      "article": "https://en.wikipedia.org/wiki/Next_Lesotho_general_election",
+      "ref": ""
+    },
+    {
+      "id": "papua-new-guinea-next-papua-new-guinean-general-election",
+      "country": "Papua New Guinea",
+      "iso": "598",
+      "date": "2027",
+      "status": "expected",
+      "office": "Parliament",
+      "article": "https://en.wikipedia.org/wiki/Next_Papua_New_Guinean_general_election",
+      "ref": ""
+    },
+    {
+      "id": "poland-next-polish-parliamentary-election",
+      "country": "Poland",
+      "iso": "616",
+      "date": "2027",
+      "status": "expected",
+      "office": "Sejm and Senate",
+      "article": "https://en.wikipedia.org/wiki/Next_Polish_parliamentary_election",
+      "ref": ""
+    },
+    {
+      "id": "oman-2027-omani-general-election",
+      "country": "Oman",
+      "iso": "512",
+      "date": "2027",
+      "status": "expected",
+      "office": "Parliament",
+      "article": "https://en.wikipedia.org/wiki/2027_Omani_general_election",
+      "ref": ""
+    },
+    {
+      "id": "republic-of-the-congo-2027-republic-of-the-congo-parliamentary-election",
+      "country": "Republic of the Congo",
+      "iso": "178",
+      "date": "2027",
+      "status": "expected",
+      "office": "Parliament",
+      "article": "https://en.wikipedia.org/wiki/2027_Republic_of_the_Congo_parliamentary_election",
+      "ref": ""
+    },
+    {
+      "id": "saint-kitts-and-nevis-parliament",
+      "country": "Saint Kitts and Nevis",
+      "iso": "",
+      "date": "2027",
+      "status": "expected",
+      "office": "Parliament",
+      "article": "",
+      "ref": ""
+    },
+    {
+      "id": "slovenia-2027-slovenian-presidential-election",
+      "country": "Slovenia",
+      "iso": "705",
+      "date": "2027",
+      "status": "expected",
+      "office": "President",
+      "article": "https://en.wikipedia.org/wiki/2027_Slovenian_presidential_election",
+      "ref": ""
+    },
+    {
+      "id": "tajikistan-2027-tajik-presidential-election",
+      "country": "Tajikistan",
+      "iso": "762",
+      "date": "2027",
+      "status": "expected",
+      "office": "President",
+      "article": "https://en.wikipedia.org/wiki/2027_Tajik_presidential_election",
+      "ref": ""
+    },
+    {
+      "id": "timor-leste-2027-east-timorese-presidential-election",
+      "country": "Timor-Leste",
+      "iso": "626",
+      "date": "2027",
+      "status": "expected",
+      "office": "President",
+      "article": "https://en.wikipedia.org/wiki/2027_East_Timorese_presidential_election",
+      "ref": ""
+    },
+    {
+      "id": "united-arab-emirates-2027-emirati-parliamentary-election",
+      "country": "United Arab Emirates",
+      "iso": "784",
+      "date": "2027",
+      "status": "expected",
+      "office": "Parliament",
+      "article": "https://en.wikipedia.org/wiki/2027_Emirati_parliamentary_election",
+      "ref": ""
+    }
+  ]
+}
