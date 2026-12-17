@@ -647,6 +647,46 @@ dialog.sheet .in>.btn{position:sticky;bottom:calc(12px + env(safe-area-inset-bot
 @media(max-width:767.98px){.hlead{grid-row:1!important}.stage{grid-row:2!important;height:250px!important}.gstrip{grid-row:2!important}.stats{grid-row:3!important;padding-top:4px}}
 #g2d .atm{display:none}
 .duo:has(>section[hidden]){grid-template-columns:minmax(0,1fr)!important}
+
+/* ===== home page, mixed look (2026-12-17): fixed menu, market ticker, big headline, numbered latest list, story tiles ===== */
+.cats{gap:2px}
+.cat[aria-current=page]{color:var(--ink)}
+.ticker{border-bottom:1px solid var(--line);background:var(--bg-2)}
+.ticker .wrap{display:flex;gap:28px;overflow-x:auto;scrollbar-width:none;padding-top:10px;padding-bottom:10px;white-space:nowrap}
+.ticker .wrap::-webkit-scrollbar{display:none}
+.tk{display:inline-flex;align-items:baseline;gap:8px;font:500 13px/1.3 var(--sans);color:var(--soft);text-decoration:none;flex:none}
+.tk b{font:600 15px/1.3 var(--sans);color:var(--ink);font-variant-numeric:tabular-nums}
+.tk .up{color:var(--good);font-weight:600}.tk .dn{color:var(--bad);font-weight:600}
+.tk .src{color:var(--faint);font-size:12px}
+.hlead .kick{letter-spacing:.14em!important;text-transform:uppercase!important;font-size:12px!important}
+.hlead h2{position:relative;padding-bottom:18px}
+.hlead h2::after{content:"";position:absolute;left:0;bottom:0;width:44px;height:3px;border-radius:2px;background:var(--accent)}
+.hlead .btns .btn:first-child::after{content:"\2192";font-weight:600}
+@media(min-width:1280px){
+ .hlead{background:transparent!important;border:0!important;box-shadow:none!important;padding:8px 0 8px 8px!important;max-width:600px!important}
+ .hlead h2{font-size:58px!important;line-height:1.04!important;letter-spacing:-.015em!important}
+ .hlead .dek{font-size:19px}
+ .hero{background:radial-gradient(70% 90% at 75% 50%,#0e2229 0%,#0a161b 60%)!important}
+}
+/* numbered latest list */
+.latest ol{counter-reset:n}
+.lrow{position:relative;counter-increment:n;grid-template-columns:minmax(0,1fr) 44px!important;padding:14px 0!important}
+.lrow>time{display:none}
+.lrow>div{grid-column:1}
+.lrow::after{content:counter(n);grid-column:2;grid-row:1;align-self:center;justify-self:end;font:600 34px/1 var(--serif);color:var(--line-2)}
+.lrow a{font-family:var(--serif)!important;font-size:17px!important;font-weight:600!important}
+/* story tiles: the picture fills the tile, the words sit on a dark band at the bottom */
+@media(min-width:768px){
+ .tgrid{grid-template-columns:repeat(2,minmax(0,1fr))!important;grid-auto-rows:minmax(230px,auto)}
+ .tgrid .card:first-child{grid-row:span 2}
+}
+.tgrid .card{background:#0d181d;border-color:#1d2c34;color-scheme:dark;min-height:230px}
+.tgrid .card .art{position:absolute!important;inset:0!important;height:100%!important;aspect-ratio:auto!important;border-radius:0!important;opacity:.75}
+.tgrid .card .cb{position:relative;z-index:1;margin-top:auto;background:linear-gradient(to top,rgba(7,14,18,.97) 55%,rgba(7,14,18,0));padding-top:48px}
+.tgrid .card h3,.tgrid .card h3 a{color:#eef3f5!important}
+.tgrid .card .fy,.tgrid .card .meta,.tgrid .card .fy b{color:#b5c4cc!important}
+.tgrid .card:first-child h3{font-size:28px!important;line-height:1.12!important}
+.tgrid .card .cb::after{content:"\2192";position:absolute;right:18px;bottom:16px;color:#eef3f5;font-weight:600}
 </style>
 </head>
 <body>
@@ -696,6 +736,7 @@ dialog.sheet .in>.btn{position:sticky;bottom:calc(12px + env(safe-area-inset-bot
  <div class="cats2"><nav class="wrap catsrow" id="cats2" aria-label="Topics"></nav></div>
 </header>
 
+<div class="ticker" id="ticker" hidden><div class="wrap" id="ticker-in" aria-label="Money markets"></div></div>
 <div class="sitenote" id="sitenote" role="note" hidden><p class="wrap" data-edit="notice.text"></p></div>
 <div class="devbar" id="devbar" hidden><div class="wrap"><div class="line"><span class="skel ph" aria-hidden="true"></span></div></div></div>
 <nav class="mcats" id="cats3" aria-label="Topics"></nav>
@@ -1050,12 +1091,15 @@ const BG = (() => {
 })();
 
 /* ================= nav ================= */
+/* the menu is always the same, whatever stories are in the edition */
+const MENU = [['top', 'Top stories'], ['for-you', 'Your money'], ['topics', 'Topics'], ['regions', 'Regions'], ['countries', 'Countries'], ['about', 'How it works']];
 function renderNav() {
-  const links = D.topics.map((t) => `<a class="cat" href="#${esc(tslug(t))}" data-topic="${esc(t)}">${esc(t)}</a>`).join('');
+  const links = MENU.map(([h, t]) => `<a class="cat" href="#${h}" data-menu="${h}">${t}</a>`).join('');
   ['#cats1', '#cats2', '#cats3'].forEach((s) => { $(s).innerHTML = links; });
 }
 function markNav(r) {
-  $$('.cat').forEach((a) => { if (r.v === 'search' && r.topic === a.dataset.topic) a.setAttribute('aria-current', 'page'); else a.removeAttribute('aria-current'); });
+  const cur = r.v === 'about' ? 'about' : r.v === 'home' ? (r.sec && MENU.some(([h]) => h === r.sec) ? r.sec : 'top') : '';
+  $$('.cat').forEach((a) => { if (a.dataset.menu === cur) a.setAttribute('aria-current', 'page'); else a.removeAttribute('aria-current'); });
   const s = $('#nav-search'); if (r.v === 'search' && !r.topic && !r.region) s.setAttribute('aria-current', 'page'); else s.removeAttribute('aria-current');
   const tab = r.v === 'search' ? 'search' : r.v === 'home' ? (r.sec === 'topics' ? 'topics' : r.sec === 'for-you' ? 'for-you' : 'home') : '';
   $$('#tabbar a').forEach((a) => { if (a.dataset.tab === tab) a.setAttribute('aria-current', 'page'); else a.removeAttribute('aria-current'); });
@@ -1191,7 +1235,7 @@ function renderTop() {
   $('#tgrid').innerHTML = FRONT.slice(1, 5).map((a) => card(a)).join('');
   // with only a few stories, don't show empty boxes or the same story three times
   $('#top-stories').hidden = FRONT.length < 2;
-  $('#latest').hidden = FRONT.length < 6;
+  $('#latest').hidden = FRONT.length < 4;
   $('#stats').hidden = FRONT.length < 3;
   renderProgress();
 }
@@ -1302,8 +1346,15 @@ function focusPicker() {
   s.focus({ preventScroll: true }); try { s.showPicker(); } catch {}
 }
 let MK = [];
+function renderTicker() {
+  const m = (NEWS.markets || []).filter((x) => !x.sample && x.value);
+  $('#ticker').hidden = !m.length;
+  const per = { day: 'today', week: 'this week', month: 'this month', year: 'this year' };
+  $('#ticker-in').innerHTML = m.map((x) => `<a class="tk" href="#for-you">${esc(x.label)} <b>${esc(x.value)}</b>${typeof x.change === 'number' ? ` <span class="${x.change > 0 ? 'up' : x.change < 0 ? 'dn' : ''}">${x.change > 0 ? '▲' : x.change < 0 ? '▼' : ''} ${esc(Math.abs(x.change))}%</span> <span class="src">${esc(per[x.changePeriod] || '')}</span>` : ''}</a>`).join('');
+}
 function renderMarkets() {
   if (!NEWS) return;
+  renderTicker();
   const mkSample = NEWS.marketsSample ?? NEWS.sample;
   MK = (NEWS.markets || []).slice(0, 4).map((m) => ({ ...m, sample: m.sample ?? mkSample }));
   if (me && me.currency !== 'USD' && MK.length === 4) {
