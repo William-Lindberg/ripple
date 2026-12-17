@@ -710,16 +710,19 @@ body{background:var(--bg)}
  .hx>.stats{grid-template-columns:repeat(4,minmax(0,1fr))!important;gap:12px!important;padding:20px 32px 28px!important}
 }
 @media(min-width:1024px){
- .hx{grid-template-columns:minmax(0,8fr) minmax(0,4fr);grid-template-areas:"main side" "stats stats"}
- .hx.solo{grid-template-areas:"main main" "stats stats"}
- .hx-main{min-height:clamp(520px,72vh,680px);justify-content:center}
- .hx-art{position:absolute;inset:0 0 0 42%;aspect-ratio:auto;background:transparent;opacity:.75}
- .hx.solo .hx-art{left:50%}
- .hx-art::after{content:"";position:absolute;inset:0;z-index:1;pointer-events:none;background:linear-gradient(90deg,#070708 0%,rgba(7,7,8,.92) 22%,rgba(7,7,8,.35) 50%,rgba(7,7,8,0) 75%),linear-gradient(0deg,#070708 0%,rgba(7,7,8,0) 30%),linear-gradient(180deg,#070708 0%,rgba(7,7,8,0) 18%)}
- .hx-art .cap{left:auto;right:20px;bottom:20px;z-index:2}
- .hx .hlead{position:relative;z-index:2;max-width:600px!important;padding:44px 40px!important}
- .hx-side{border-top:0;border-left:1px solid #1d1d1f;padding:12px 28px 24px}
- .hx>.stats{padding:20px 40px 28px!important}
+/* computers: headline on the left and the map of where it happened on the right (no overlap),
+    then the latest stories as a numbered row underneath, then the counts */
+ .hx-main{display:grid;grid-template-columns:minmax(0,11fr) minmax(0,10fr);align-items:center;min-height:clamp(460px,62vh,600px)}
+ .hx.solo .hx-main{min-height:clamp(420px,56vh,560px)}
+ .hx-art{grid-column:2;grid-row:1;align-self:stretch;aspect-ratio:auto;background:transparent}
+ .hx-art::after{content:"";position:absolute;inset:0;z-index:1;pointer-events:none;background:linear-gradient(90deg,#070708 0%,rgba(7,7,8,0) 22%),linear-gradient(0deg,#070708 0%,rgba(7,7,8,0) 18%),linear-gradient(180deg,#070708 0%,rgba(7,7,8,0) 14%)}
+ .hx-art .cap{left:auto;right:20px;bottom:20px;z-index:2}
+ .hx .hlead{grid-column:1!important;grid-row:1!important;position:relative;z-index:2;padding:44px 24px 40px 44px!important}
+ .hx .hlead h2{font-size:clamp(40px,3.5vw,54px)!important;line-height:1.05!important}
+ .hx-side{border-top:1px solid #1d1d1f;padding:4px 44px 20px}
+ .hx .latest ol{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));column-gap:36px}
+ .hx .lrow{border-top:0!important;border-bottom:1px solid #232326}
+ .hx>.stats{padding:20px 44px 28px!important}
 }
 /* story tiles below the hero: the layout follows how many there are, so there is never an empty gap */
 .duo.solo{grid-template-columns:minmax(0,1fr)!important}
@@ -1254,7 +1257,7 @@ function artStep() {
     if (needsMap && !world && !mapFailed) continue; // drawn again once the map arrives
     const r = el.getBoundingClientRect(), h = r.width ? Math.round((640 * r.height) / r.width / 10) * 10 : 360;
     const hero = el.dataset.kind === 'hero', key = `${a.id}|${h}|${needsMap && world ? 1 : 0}|${hero ? 'h' : ''}`;
-    if (!artCache.has(key)) artCache.set(key, needsMap && world ? mapArt(a, 640, h, hero ? 0.3 : 0.16) : ringsArt(640, h));
+    if (!artCache.has(key)) artCache.set(key, needsMap && world ? mapArt(a, 640, h, hero && h >= 512 ? 0.3 : 0.14) : ringsArt(640, h));
     el.classList.remove('skel');
     el.innerHTML = artCache.get(key) + `<span class="cap">${esc(el.dataset.cap || capFor(a))}</span>`;
     delete el.dataset.art;
