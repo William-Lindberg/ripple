@@ -1287,6 +1287,28 @@ function renderDevBar() {
 }
 
 /* ================= front page ================= */
+/* The order of the day. Stories: how important (a score Claude gives after each news run, data/news.json "importance")
+   minus a little for every hour after the first half day, so big news stays on top and old news sinks. */
+const ageH = (t) => Math.max(0, (Date.now() - Date.parse(t)) / 36e5);
+const storyScore = (a) => (Number.isFinite(a.importance) ? a.importance : 50) - Math.max(0, ageH(a.updatedAt || a.publishedAt) - 12) * 0.6;
+const rankFront = (list) => list.map((a, i) => [a, storyScore(a), i]).sort((p, q) => q[1] - p[1] || p[2] - q[2]).map((x) => x[0]);
+/* news words: the ones in today's stories first */
+function rankTerms(gloss, arts) {
+  const text = arts.map((a) => [a.headline, a.dek, a.whyItMatters, ...(a.keyPoints || []), ...(a.body || [])].join(' ')).join(' ').toLowerCase();
+  const hits = (g) => text.split(String(g.term).toLowerCase()).length - 1;
+  return gloss.map((g, i) => [g, hits(g), i]).sort((p, q) => q[1] - p[1] || p[2] - q[2]).map((x) => x[0]);
+}
+/* prices: the one that moved most comes first. A day's move counts about as much as 4.5 times that move over a month. */
+const moveScore = (m) => Math.abs(Number(m.change) || 0) * (m.changePeriod === 'day' ? 4.5 : m.changePeriod === 'week' ? 2 : 1);
+/* the parts of the front page, in the order that fits today */
+function orderSections() {
+  const fy = $('#for-you'); if (!fy) return;
+  const soon = comingVotes().some((v) => v.date.length === 10 && v.status === 'set' && (Date.parse(isoDay(v.date)) - Date.now()) / 864e5 <= 7);
+  const fresh = explained().some((x) => (x.reach || 0) >= 70 && ageH(isoDay(x.date)) <= 48);
+  const big = (NEWS && NEWS.markets || []).some((m) => !m.stale && moveScore(m) >= 10);
+  const score = { 'for-you': 80, politics: soon ? 85 : fresh ? 75 : 40, markets: big ? 72 : 30, topics: 50 };
+  Object.keys(score).sort((p, q) => score[q] - score[p]).forEach((id) => { const el = $(`#${id}`); if (el) fy.parentElement.appendChild(el); });
+}
 const forLine = (a) => (a.impacts && a.impacts.length ? ['What it means for you', a.impacts[0]] : ['Why it matters', a.whyItMatters]);
 /* no story is shown twice: the first few go in the one-minute list, the next five are picture tiles, the rest are by topic */
 const smallEdition = () => FRONT.length < 4, inList = () => (FRONT.length >= 8 ? 5 : smallEdition() ? FRONT.length : 3);
@@ -1523,9 +1545,9 @@ function renderMarkets() {
   $('#ticker').hidden = true; // the chart further down shows the same prices
   $('#ticker-in').innerHTML = MK.map((m) => `<a class="fp-tk" href="#markets" data-mk="${esc(m.id)}">${hasHistory(m) ? sparkSvg(m.history) : '<i></i>'}<span class="l">${esc(m.label)}</span><span class="v">${esc(m.value)}</span><span class="c">${m.stale ? 'Not updated' : mkChange(m)}</span></a>`).join('');
   $('#markets').hidden = !charts.length; if (!charts.length) return;
-  const own = { GBP: 'eur_gbp' }[me && me.currency] || 'eur_usd';
+  charts.sort((p, q) => moveScore(q) - moveScore(p)); // the biggest move of the day first
   if (!charts.some((m) => m.id === mkSel)) mkSel = null;
-  const sel = mkSel || (charts.find((m) => m.id === own) || charts[0]).id;
+  const sel = mkSel || charts[0].id;
   $('#mk').innerHTML = charts.map((m) => `<button class="tab" type="button" data-mk="${esc(m.id)}" aria-pressed="${m.id === sel}">${esc(m.label)}</button>`).join('');
   const cred = MK.filter((m) => m.source).map((m) => `${m.url ? `<a href="${esc(m.url)}" rel="noopener" target="_blank">${esc(m.source)}</a>` : esc(m.source)}${m.asOf ? `, ${esc(period(m.asOf) || m.asOf)}` : ''}${m.licenseUrl ? ` (<a href="${esc(m.licenseUrl)}" rel="noopener" target="_blank">licence</a>)` : ''}`);
   $('#mk-credit').innerHTML = `Sources: ${[...new Set(cred)].join(' · ')}`;
@@ -1678,6 +1700,7 @@ function renderArticle(a) {
    <aside class="aside" aria-label="More on this story">
     <section class="blk b-rel" aria-labelledby="rel-h"><h2 id="rel-h">Read next</h2>${rel.map(relItem).join('')}</section>
     ${chips ? `<section class="blk b-cty" aria-labelledby="cty-h"><h2 id="cty-h">Countries in this story</h2><div class="cchips">${chips}</div></section>` : ''}
+    <section class="blk b-ai" aria-labelledby="ai-h"><h2 id="ai-h">Ask AI about it</h2><p class="small">Copy a ready question with this story's facts and sources, then paste it into any AI chat. Ripple sends nothing.</p><button class="btn ghost sm" type="button" data-askai="${esc(a.id)}">${use('i-link')}<span>Copy question for AI</span></button></section>
     <section class="blk b-share" aria-labelledby="sh-h"><h2 id="sh-h">Share</h2>${copyBtn('sm')}</section>
    </aside>
   </div>`;
@@ -1699,6 +1722,16 @@ document.addEventListener('click', async (e) => {
     const label = c.querySelector('span');
     try { await navigator.clipboard.writeText(shareUrl()); label.textContent = 'Link copied'; toast('Link copied'); setTimeout(() => { label.textContent = 'Copy link'; }, 2000); }
     catch { if (!c.nextElementSibling || c.nextElementSibling.tagName !== 'INPUT') c.insertAdjacentHTML('afterend', `<input readonly aria-label="Link to this story" value="${esc(shareUrl())}">`); const inp = c.nextElementSibling; inp.focus(); inp.select(); }
+    return;
+  }
+  const ask = e.target.closest('[data-askai]');
+  if (ask) {
+    const a = artById(ask.dataset.askai), label = ask.querySelector('span'); if (!a) return;
+    const q = [`Please explain this news story to me in plain English. Say what is confirmed and what is not, and what it could mean for someone like me${me ? ` in ${where(me)}` : ''}. Use these facts and sources, check the sources if you can, and tell me if you are unsure.`, '',
+      `Headline: ${a.headline}`, a.dek ? `Summary: ${a.dek}` : '', ...(a.keyPoints || []).map((k) => `- ${k}`),
+      `Published: ${String(a.publishedAt || '').slice(0, 10)} by Ripple (${shareUrlFor(a.id)})`, 'Sources:', ...(a.sources || []).map((s) => `- ${s.name || s.title || ''} ${s.url || ''}`.trim())].filter((x) => x !== '').join('\n');
+    try { await navigator.clipboard.writeText(q); label.textContent = 'Copied'; toast('Copied. Paste it into any AI chat.'); setTimeout(() => { label.textContent = 'Copy question for AI'; }, 2500); }
+    catch { if (!ask.nextElementSibling || ask.nextElementSibling.tagName !== 'TEXTAREA') ask.insertAdjacentHTML('afterend', `<textarea readonly rows="6" aria-label="Question for AI" style="width:100%;margin-top:8px">${esc(q)}</textarea>`); ask.nextElementSibling.select(); }
     return;
   }
   const s = e.target.closest('[data-share]');
@@ -1942,7 +1975,9 @@ const today = () => { const n = new Date(); return `${n.getFullYear()}-${String(
 const lawDate = (x) => `${x.dateKind === 'signed' ? 'Signed' : 'Published'} ${dateLong(isoDay(x.date))}`;
 const lawStart = (x) => x.card && x.card.starts ? x.card.starts : x.startsOn ? `${x.startsOn > today() ? 'Starts' : 'Started'} on ${dateLong(isoDay(x.startsOn))}.` : 'See the official text.';
 const out = (u, t) => `<a href="${esc(u)}" target="_blank" rel="noopener">${t}</a>`;
-const explained = () => (LAWS ? LAWS.laws.filter((x) => x.card) : []);
+/* explained laws, best first: how many people notice it, a little less for every day since it passed */
+const lawScore = (x) => (x.reach || 0) - ageH(isoDay(x.date)) / 24 * 0.7;
+const explained = () => (LAWS ? LAWS.laws.filter((x) => x.card).sort((p, q) => lawScore(q) - lawScore(p)) : []);
 const comingVotes = () => (VOTES ? VOTES.elections.filter((v) => v.date.padEnd(10, '~') >= today()) : []);
 const inWords = (d) => { const n = Math.round((Date.parse(isoDay(d)) - Date.parse(isoDay(today()))) / 864e5); return n === 0 ? 'today' : n === 1 ? 'tomorrow' : n < 60 ? `in ${n} days` : `in ${Math.round(n / 30.4)} months`; };
 const choosing = (o) => `Choosing: ${o[0].toLowerCase() + o.slice(1)}`.replace(/\b(senate|congress|sejm)\b/g, (w) => w[0].toUpperCase() + w.slice(1));
@@ -2003,7 +2038,7 @@ function countryPolitics(iso) {
 let polFailed = false;
 function loadPolitics() {
   return Promise.allSettled([get('data/laws.json').then((x) => { LAWS = x; }), get('data/elections.json').then((x) => { VOTES = x; })]).then(() => {
-    polFailed = !LAWS || !VOTES; renderPolHome();
+    polFailed = !LAWS || !VOTES; renderPolHome(); orderSections();
     if (currentRoute.v === 'laws') renderLaws(currentRoute.tab); else if (currentRoute.v === 'country') renderCountry(currentRoute.iso);
   });
 }
@@ -2198,7 +2233,7 @@ const fileMsg = location.protocol === 'file:' ? ' Open the site through a web se
 const fail = (el, msg, retry) => { el.innerHTML = `<div class="err" style="grid-column:1/-1"><span>${esc(msg + fileMsg)}</span><button class="btn ghost sm" type="button">Try again</button></div>`; el.querySelector('button').onclick = retry; };
 function renderAll() {
   derive(); buildIndex();
-  renderEditionWords(); renderNav(); renderDevBar(); renderLead(); renderCountryList(); renderTop(); renderLatest(); renderHighlights(); renderTopics(); renderRegions(); renderTerms(); renderMarkets();
+  renderEditionWords(); renderNav(); renderDevBar(); renderLead(); renderCountryList(); renderTop(); renderLatest(); renderHighlights(); renderTopics(); renderRegions(); renderTerms(); renderMarkets(); orderSections();
   countriesDone.then(() => { const cs = COUNTRIES.some(figSample), ms = NEWS.marketsSample ?? NEWS.sample;
     $('#fine-note').textContent = NEWS.sample ? 'Prototype: all stories and figures are samples, not live news'
       : 'Stories written with AI from official and public sources, then checked.' + (cs || ms ? ` ${[cs && 'Some country figures', ms && 'market numbers'].filter(Boolean).join(' and ')} are still samples.` : ' Figures come from official sources, named next to each one.'); });
@@ -2206,7 +2241,7 @@ function renderAll() {
 }
 function loadNews() {
   return get('data/news.json').then((n) => {
-    NEWS = n; ARTS = calmDev(n.articles || []); FRONT = ARTS.filter((a) => !a.offFront); GLOSS = n.glossary || [];
+    NEWS = n; ARTS = calmDev(n.articles || []); FRONT = rankFront(ARTS.filter((a) => !a.offFront)); GLOSS = rankTerms(n.glossary || [], FRONT);
     renderAll(); countriesDone.then(() => { route(); });
   }).catch((e) => { console.error(e); document.documentElement.classList.remove('loading', 'has-dev'); $('#v-home').hidden = false; $$('.vskel').forEach((x) => x.remove()); fail($('#lead'), "Couldn't load the stories.", loadNews); fail($('#tgrid'), "Couldn't load the stories.", loadNews); });
 }
