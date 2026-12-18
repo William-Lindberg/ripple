@@ -1,7 +1,268 @@
 {
-  "updatedAt": "2026-12-17T15:52:04Z",
+  "updatedAt": "2026-12-18T11:28:25Z",
   "sample": false,
   "articles": [
+    {
+      "id": "20261218-eu-fines-tiktok-1-91-billion-euros-over-design-i",
+      "topic": "Tech",
+      "sub": "Social media rules",
+      "region": "Europe",
+      "countries": [],
+      "headline": "EU fines TikTok 1.91 billion euros over design it calls addictive",
+      "dek": "EU officials say the app did not do enough to keep users safe, above all children, and must change how it works. TikTok says it will appeal.",
+      "body": [
+        "TikTok has been told to pay 1.91 billion euros (US$2 billion) for breaking EU rules on online platforms. EU officials announced the penalty on 17 December. They said the way the app is built harms users, and that TikTok had not protected them.",
+        "TikTok must also change the app or risk more fines. The EU wants endless scrolling switched off and minors kept off the platform at night. TikTok said it strongly disagrees with the decision.",
+        "The decision came from the European Commission, the EU body that proposes laws and checks that they are followed. It said TikTok did not properly assess the risks of its design, or do enough to reduce them. The commission pointed to research linking compulsive use with lost sleep and a poorer attention span.",
+        "The commission had told TikTok in February to change its design. The EU technology chief said the changes TikTok offered during the investigation were very limited. The fine is the largest yet under the Digital Services Act, an EU law used to police technology firms, the broadcaster CNA reported.",
+        "TikTok has three months to pay. It has until late May 2027 to set out how it will fix the problems the commission found. The company says it will challenge the decision in the EU courts.",
+        "TikTok also faces a separate warning about its personalised For You feed. CNA reported that the commission told the company in November that it faced penalties unless it changed the feed."
+      ],
+      "keyPoints": [
+        "The EU has fined TikTok 1.91 billion euros.",
+        "It also ordered changes to the app's design.",
+        "TikTok plans to fight the decision in court."
+      ],
+      "impacts": [
+        "If you use TikTok in the EU, the app may change: the order calls for screen time breaks and for videos not to play automatically unless you choose that.",
+        "If your child uses TikTok in the EU, they could lose access at night if the ordered changes are made."
+      ],
+      "whyItMatters": "The case shows the EU using its law to change how a social media app is built, and it has also told Meta to change the design of Facebook and Instagram.",
+      "contested": true,
+      "sources": [
+        {
+          "name": "CNA",
+          "url": "https://www.channelnewsasia.com/world/eu-fines-tiktok-harmful-impact-6723076"
+        },
+        {
+          "name": "The Hindu",
+          "url": "https://www.thehindu.com/business/eu-fines-tiktok-19-bn-euros-over-harmful-design/article71830137.ece"
+        }
+      ],
+      "readMin": 1,
+      "developing": true,
+      "publishedAt": "2026-12-18T11:28:25Z",
+      "views": {
+        "supporters": "The European Commission says TikTok's design draws people into using the app too much and puts the well-being of all users at serious risk. It says the company did not take reasonable and effective steps to reduce those risks.",
+        "critics": "TikTok says it worked with the commission in good faith and offered meaningful changes, which were ignored. It says the decision was made for political reasons and does not rest on objective evidence."
+      },
+      "format": "breaking",
+      "sections": [
+        {
+          "heading": "What happened",
+          "paragraphs": [
+            "TikTok has been told to pay 1.91 billion euros (US$2 billion) for breaking EU rules on online platforms. EU officials announced the penalty on 17 December. They said the way the app is built harms users, and that TikTok had not protected them.",
+            "TikTok must also change the app or risk more fines. The EU wants endless scrolling switched off and minors kept off the platform at night. TikTok said it strongly disagrees with the decision."
+          ]
+        },
+        {
+          "heading": "What we know",
+          "paragraphs": [
+            "The decision came from the European Commission, the EU body that proposes laws and checks that they are followed. It said TikTok did not properly assess the risks of its design, or do enough to reduce them. The commission pointed to research linking compulsive use with lost sleep and a poorer attention span.",
+            "The commission had told TikTok in February to change its design. The EU technology chief said the changes TikTok offered during the investigation were very limited. The fine is the largest yet under the Digital Services Act, an EU law used to police technology firms, the broadcaster CNA reported."
+          ]
+        },
+        {
+          "heading": "What happens next",
+          "paragraphs": [
+            "TikTok has three months to pay. It has until late May 2027 to set out how it will fix the problems the commission found. The company says it will challenge the decision in the EU courts.",
+            "TikTok also faces a separate warning about its personalised For You feed. CNA reported that the commission told the company in November that it faced penalties unless it changed the feed."
+          ]
+        }
+      ],
+      "seo": {
+        "title": "EU fines TikTok 1.91 billion euros over addictive design",
+        "description": "The EU has fined TikTok 1.91 billion euros and ordered design changes, saying the app did not do enough to protect users, above all children.",
+        "slug": "eu-fines-tiktok-billion-euros-addictive-design",
+        "keywords": [
+          "TikTok fine",
+          "EU fines TikTok",
+          "Digital Services Act",
+          "TikTok endless scrolling",
+          "TikTok minors at night",
+          "European Commission TikTok"
+        ],
+        "tags": [
+          "TikTok",
+          "social media",
+          "European Union",
+          "child safety",
+          "Digital Services Act"
+        ]
+      },
+      "imageAlt": "European Union flags flying outside the European Commission building in Brussels",
+      "checkedBy": "ai"
+    },
+    {
+      "id": "20261218-un-warns-of-catastrophe-in-yemen-s-besieged-taiz",
+      "topic": "World",
+      "sub": "Yemen conflict",
+      "region": "Middle East",
+      "countries": [
+        "887"
+      ],
+      "headline": "UN warns of catastrophe in Yemen's besieged Taiz, with one million trapped",
+      "dek": "The UN human rights chief says urgent action is needed to protect lives in the city. He wants all sides to reopen roads and let aid in.",
+      "body": [
+        "The United Nations (UN) human rights chief warned on Thursday 17 December that people in Taiz City, Yemen, are on the brink of a humanitarian catastrophe. The city is under siege. He said one million people are effectively trapped in a war zone.",
+        "Restrictions by Houthi forces have made it harder to get food, fuel, drinking water and medical supplies, according to UN News, the UN's own news service. UN aid partners say truck movements into the city have fallen by 80 per cent since early October. They say a basic food basket now costs 75 per cent more. They also warn that the risk of famine persists.",
+        "Water and health services are under strain too. The public water network reaches just one in 10 of the people it is meant to serve, UN News reported. Two dialysis centres in the wider Taiz region may soon close, the human rights chief warned. They are short of fuel, medical supplies and health workers.",
+        "The fighting is between Yemen's internationally recognised government, based in Aden, and Houthi forces in the capital, Sana'a. The Houthis are backed by Iran. The UN helped to arrange a truce, an agreement to stop fighting, in 2022. Relative calm followed, but renewed fighting has ended it, UN News reported.",
+        "The UN human rights office recorded 45 people killed and 172 injured in the Taiz region between 1 August and 30 November. The causes included gunfire, shelling, and missile and drone attacks. Women and children make up two-thirds of all the casualties the office has recorded since the fighting escalated.",
+        "The wider fighting in western Yemen has forced more than 400,000 people from their homes, the UN migration agency said. It put the figure for November alone at more than 77,000. For many of those people, it was not the first time they had fled.",
+        "The human rights chief urged all sides to protect civilians. He asked them to reopen roads to people and trade, and to allow aid into the city. He also repeated his call for the Houthi authorities to release UN and aid group staff. He says they are being held arbitrarily.",
+        "Nearly 55 metric tons of medical supplies were still waiting for delivery or approval, the UN spokesperson reported. The UN children's agency and its partners are bringing in emergency water by truck. Shortages of fuel and money, and limits on access, are holding back that work, UN News said."
+      ],
+      "keyPoints": [
+        "Far fewer trucks are reaching Taiz, and food costs much more, UN aid partners say.",
+        "Fighting in western Yemen has driven more than 400,000 people from their homes, the UN migration agency says.",
+        "Women and children are two-thirds of the casualties recorded by the UN human rights office."
+      ],
+      "impacts": [
+        "If you have family or friends in Taiz, travel and deliveries by road may be very difficult for them.",
+        "If you live outside Yemen and have no ties there, this story has little direct effect on your daily life or money."
+      ],
+      "whyItMatters": "Renewed fighting has ended the relative calm that followed the 2022 truce, and UN aid partners say the risk of famine in Taiz persists.",
+      "contested": false,
+      "sources": [
+        {
+          "name": "UN News",
+          "url": "https://news.un.org/feed/view/en/story/2026/12/1169020"
+        }
+      ],
+      "readMin": 2,
+      "developing": true,
+      "publishedAt": "2026-12-18T11:28:25Z",
+      "format": "standard",
+      "sections": [
+        {
+          "heading": "What happened",
+          "paragraphs": [
+            "The United Nations (UN) human rights chief warned on Thursday 17 December that people in Taiz City, Yemen, are on the brink of a humanitarian catastrophe. The city is under siege. He said one million people are effectively trapped in a war zone.",
+            "Restrictions by Houthi forces have made it harder to get food, fuel, drinking water and medical supplies, according to UN News, the UN's own news service. UN aid partners say truck movements into the city have fallen by 80 per cent since early October. They say a basic food basket now costs 75 per cent more. They also warn that the risk of famine persists.",
+            "Water and health services are under strain too. The public water network reaches just one in 10 of the people it is meant to serve, UN News reported. Two dialysis centres in the wider Taiz region may soon close, the human rights chief warned. They are short of fuel, medical supplies and health workers."
+          ]
+        },
+        {
+          "heading": "Background",
+          "paragraphs": [
+            "The fighting is between Yemen's internationally recognised government, based in Aden, and Houthi forces in the capital, Sana'a. The Houthis are backed by Iran. The UN helped to arrange a truce, an agreement to stop fighting, in 2022. Relative calm followed, but renewed fighting has ended it, UN News reported.",
+            "The UN human rights office recorded 45 people killed and 172 injured in the Taiz region between 1 August and 30 November. The causes included gunfire, shelling, and missile and drone attacks. Women and children make up two-thirds of all the casualties the office has recorded since the fighting escalated.",
+            "The wider fighting in western Yemen has forced more than 400,000 people from their homes, the UN migration agency said. It put the figure for November alone at more than 77,000. For many of those people, it was not the first time they had fled."
+          ]
+        },
+        {
+          "heading": "What happens next",
+          "paragraphs": [
+            "The human rights chief urged all sides to protect civilians. He asked them to reopen roads to people and trade, and to allow aid into the city. He also repeated his call for the Houthi authorities to release UN and aid group staff. He says they are being held arbitrarily.",
+            "Nearly 55 metric tons of medical supplies were still waiting for delivery or approval, the UN spokesperson reported. The UN children's agency and its partners are bringing in emergency water by truck. Shortages of fuel and money, and limits on access, are holding back that work, UN News said."
+          ]
+        }
+      ],
+      "seo": {
+        "title": "UN warns of catastrophe in Yemen's besieged Taiz City",
+        "description": "The UN human rights chief says one million people are effectively trapped in Taiz, Yemen, and urges all sides to reopen roads and let aid in.",
+        "slug": "un-warns-catastrophe-yemen-besieged-taiz",
+        "keywords": [
+          "Taiz City",
+          "Yemen",
+          "Houthi forces",
+          "UN human rights chief",
+          "risk of famine",
+          "humanitarian catastrophe"
+        ],
+        "tags": [
+          "Yemen",
+          "United Nations",
+          "humanitarian aid",
+          "conflict"
+        ]
+      },
+      "imageAlt": "Map of Yemen showing the city of Taiz, the capital Sana'a and the city of Aden",
+      "checkedBy": "ai"
+    },
+    {
+      "id": "20261218-nigeria-s-national-power-grid-fails-twice-within",
+      "topic": "Economy",
+      "sub": "Power cuts",
+      "region": "West Africa",
+      "countries": [
+        "566"
+      ],
+      "headline": "Nigeria's national power grid fails twice within 24 hours",
+      "dek": "Large parts of the country lost electricity, Africanews reported. The repeated cuts are putting growing money pressure on businesses and households.",
+      "body": [
+        "Nigeria's national electricity grid collapsed on Thursday 17 December, Africanews reported. It followed another major disruption a day earlier.",
+        "The Nigerian Independent System Operator (NISO) said a sudden loss of electricity generation triggered Thursday's failure. It said supply was widely disrupted across the country.",
+        "Work to restore power began shortly after the failure. Africanews reported that electricity was gradually returning to parts of Lagos, Abuja, Benin, Onitsha and Lokoja. It said millions of consumers were still facing outages.",
+        "The outages are raising daily costs for businesses, according to Africanews. It said many rely on petrol-powered generators to stay open. One business owner said buying fuel every day is eating into her company's profits. Africanews said the electricity sector has long-standing problems, including ageing infrastructure and too little power generation.",
+        "Investigations into the cause were still under way, Africanews reported. NISO said sabotage or outside interference could not be entirely ruled out."
+      ],
+      "keyPoints": [
+        "The grid collapsed on 17 December, a day after another major disruption.",
+        "The grid operator said a sudden loss of generation triggered it.",
+        "Power was returning to parts of Lagos, Abuja and other cities."
+      ],
+      "impacts": [
+        "If you run a business in Nigeria on a petrol generator, each day without grid power can add to your fuel costs.",
+        "If you live in Nigeria, you may have to spend more on other energy sources while the power is off."
+      ],
+      "whyItMatters": "Unreliable power is a wide problem in Nigeria: nearly 86 million people there lack access to electricity, according to the African Development Bank.",
+      "contested": false,
+      "sources": [
+        {
+          "name": "Africanews",
+          "url": "http://www.africanews.com/2026/12/18/nigerias-repeated-power-grid-failures-hit-businesses-and-households/"
+        }
+      ],
+      "readMin": 1,
+      "developing": true,
+      "publishedAt": "2026-12-18T11:28:25Z",
+      "format": "breaking",
+      "sections": [
+        {
+          "heading": "What happened",
+          "paragraphs": [
+            "Nigeria's national electricity grid collapsed on Thursday 17 December, Africanews reported. It followed another major disruption a day earlier.",
+            "The Nigerian Independent System Operator (NISO) said a sudden loss of electricity generation triggered Thursday's failure. It said supply was widely disrupted across the country."
+          ]
+        },
+        {
+          "heading": "What we know",
+          "paragraphs": [
+            "Work to restore power began shortly after the failure. Africanews reported that electricity was gradually returning to parts of Lagos, Abuja, Benin, Onitsha and Lokoja. It said millions of consumers were still facing outages.",
+            "The outages are raising daily costs for businesses, according to Africanews. It said many rely on petrol-powered generators to stay open. One business owner said buying fuel every day is eating into her company's profits. Africanews said the electricity sector has long-standing problems, including ageing infrastructure and too little power generation."
+          ]
+        },
+        {
+          "heading": "What is not yet known",
+          "paragraphs": [
+            "Investigations into the cause were still under way, Africanews reported. NISO said sabotage or outside interference could not be entirely ruled out."
+          ]
+        }
+      ],
+      "seo": {
+        "title": "Nigeria's national power grid fails twice in 24 hours",
+        "description": "Nigeria's national electricity grid failed twice within 24 hours, cutting power to large parts of the country and adding to business costs.",
+        "slug": "nigeria-national-power-grid-fails-twice",
+        "keywords": [
+          "Nigeria power grid",
+          "national electricity grid",
+          "Nigeria grid collapse",
+          "NISO",
+          "Lagos electricity",
+          "petrol-powered generators"
+        ],
+        "tags": [
+          "Nigeria",
+          "power cuts",
+          "electricity",
+          "business costs"
+        ]
+      },
+      "imageAlt": "High-voltage electricity pylons and power lines crossing open land under a clear sky",
+      "checkedBy": "ai"
+    },
     {
       "id": "20261217-bank-of-england-keeps-interest-rate-at-4-after-a",
       "topic": "Economy",
@@ -1294,6 +1555,18 @@
     {
       "term": "Bank Rate",
       "def": "The main interest rate set by the Bank of England, which affects what banks charge for loans."
+    },
+    {
+      "term": "Digital Services Act",
+      "def": "An EU law that sets rules for online platforms and allows the EU to fine companies that break them."
+    },
+    {
+      "term": "Siege",
+      "def": "A situation in which armed forces surround a place and limit the movement of people and goods in and out."
+    },
+    {
+      "term": "Dialysis",
+      "def": "A medical treatment that cleans a person's blood when their kidneys no longer work properly."
     }
   ],
   "marketsSample": false,
