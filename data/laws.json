@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T11:15:46Z",
+  "updatedAt": "2026-12-18T11:38:05Z",
   "sources": [
     {
       "iso": "840",
@@ -2344,28 +2344,6 @@
       }
     },
     {
-      "id": "at-bgbla_2026_i_96",
-      "iso": "040",
-      "country": "Austria",
-      "date": "2026-10-29",
-      "dateKind": "published",
-      "title": "Änderung des Allgemeinen Sozialversicherungsgesetzes, des Gewerblichen Sozialversicherungsgesetzes sowie des Bauern-Sozialversicherungsgesetzes",
-      "lang": "de",
-      "url": "https://www.ris.bka.gv.at/eli/bgbl/I/2026/96/20261029",
-      "source": "RIS (Federal Chancellery)",
-      "plainTitle": "Changes to social insurance laws for employees, self-employed and farmers",
-      "reach": 70,
-      "card": {
-        "headline": "Austria makes prison authorities tell social insurers when custody starts and ends",
-        "changes": [
-          "Prison authorities must tell the social insurers' umbrella body when someone's custody before trial or prison sentence starts, pauses or ends.",
-          "They must also say if the person is held at home under electronic monitoring instead of in prison."
-        ],
-        "who": "",
-        "starts": "1 November 2026."
-      }
-    },
-    {
       "id": "at-bgbla_2026_i_98",
       "iso": "040",
       "country": "Austria",
@@ -2441,6 +2419,19 @@
       "url": "https://www.ris.bka.gv.at/eli/bgbl/I/2026/99/20261029",
       "source": "RIS (Federal Chancellery)",
       "plainTitle": "Changes to the supply security law",
+      "reach": 30
+    },
+    {
+      "id": "at-bgbla_2026_i_96",
+      "iso": "040",
+      "country": "Austria",
+      "date": "2026-10-29",
+      "dateKind": "published",
+      "title": "Änderung des Allgemeinen Sozialversicherungsgesetzes, des Gewerblichen Sozialversicherungsgesetzes sowie des Bauern-Sozialversicherungsgesetzes",
+      "lang": "de",
+      "url": "https://www.ris.bka.gv.at/eli/bgbl/I/2026/96/20261029",
+      "source": "RIS (Federal Chancellery)",
+      "plainTitle": "Changes to social insurance laws for employees, self-employed and farmers",
       "reach": 30
     },
     {

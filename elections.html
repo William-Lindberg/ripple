@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; img-src 'self' https: data:; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<title>Who votes next · Ripple</title>
+<meta name="description" content="Coming national elections around the world, and how each vote works.">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<link rel="canonical" href="https://william-lindberg.github.io/ripple/elections.html">
+<meta property="og:site_name" content="Ripple">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Who votes next">
+<meta property="og:description" content="Coming national elections around the world, and how each vote works.">
+<meta property="og:locale" content="en">
+<meta property="og:url" content="https://william-lindberg.github.io/ripple/elections.html">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Who votes next">
+<meta name="twitter:description" content="Coming national elections around the world, and how each vote works.">
+<meta property="og:image" content="https://william-lindberg.github.io/ripple/share/ripple.png">
+<meta property="og:image:alt" content="Ripple">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:image" content="https://william-lindberg.github.io/ripple/share/ripple.png">
+<meta name="theme-color" content="#0a0a0b" media="(prefers-color-scheme: dark)">
+<meta name="theme-color" content="#f3f3f1" media="(prefers-color-scheme: light)">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='15' fill='%23f5c21b'/%3E%3Ccircle cx='16' cy='16' r='9.5' fill='none' stroke='%23060a0e' stroke-width='2'/%3E%3Ccircle cx='16' cy='16' r='4' fill='%23060a0e'/%3E%3C/svg%3E">
+<style>
+/* Static article page for search engines and no-JavaScript readers. Calm reading surface:
+   no glow, blur or animation behind text. Tokens follow SITE-SPEC.md section 2 (dark first). */
+:root{color-scheme:dark;
+--bg:#0a0a0b;--bg-2:#101011;--surface:#141415;--surface-2:#1b1b1d;--line:#262628;--line-2:#38383b;
+--ink:#f3f3f1;--body:#dadad6;--soft:#a6a6a2;--faint:#8c8c88;
+--accent:#f5c21b;--accent-text:#f5c21b;--accent-soft:rgba(245,194,27,.10);--focus:#ffd84d;
+--alert:#ff9a52;--alert-soft:rgba(255,154,82,.10);
+--sans:Inter,-apple-system,BlinkMacSystemFont,"Segoe UI",system-ui,sans-serif}
+@media (prefers-color-scheme: light){:root{color-scheme:light;
+--bg:#f3f3f1;--bg-2:#ebebe8;--surface:#ffffff;--surface-2:#f6f6f4;--line:#e1e1dd;--line-2:#cbcbc6;
+--ink:#121212;--body:#252525;--soft:#555553;--faint:#686865;
+--accent:#f5c21b;--accent-text:#7d5a00;--accent-soft:rgba(245,194,27,.16);--focus:#7d5a00;
+--alert:#b04a06;--alert-soft:rgba(176,74,6,.08)}}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--body);font:17px/1.65 var(--sans);font-variant-numeric:tabular-nums}
+a{color:var(--accent-text);text-underline-offset:3px}
+a:focus-visible{outline:3px solid var(--focus);outline-offset:2px;border-radius:4px}
+.top{border-bottom:1px solid var(--line);background:var(--bg-2)}
+.top .in{max-width:760px;margin:0 auto;padding:12px 20px;display:flex;align-items:center;justify-content:space-between;gap:12px}
+.logo{display:flex;align-items:center;gap:10px;color:var(--ink);font-weight:700;font-size:20px;letter-spacing:-.02em;text-decoration:none}
+.logo i{width:24px;height:24px;border-radius:50%;background:var(--accent);box-shadow:inset 0 0 0 5px var(--accent),inset 0 0 0 7px var(--bg),inset 0 0 0 9px var(--accent);display:inline-block}
+.app{font-weight:600;font-size:15px}
+main{max-width:760px;margin:0 auto;padding:28px 20px 64px}
+@media (prefers-color-scheme: light){main{background:var(--surface);border-left:1px solid var(--line);border-right:1px solid var(--line)}}
+.kicker{font-size:13px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:var(--soft);display:flex;flex-wrap:wrap;gap:6px 10px;align-items:center}
+.kicker .t{color:var(--accent-text)}
+.badge{border-radius:999px;padding:2px 10px;font-size:12px;letter-spacing:.04em}
+.dev{background:var(--alert-soft);color:var(--alert);border:1px solid var(--alert)}
+.sample{border:1px solid var(--line-2);color:var(--soft)}
+h1{color:var(--ink);font-size:clamp(30px,5vw,42px);line-height:1.15;letter-spacing:-.02em;margin:12px 0 10px;font-weight:700}
+.dek{color:var(--soft);font-size:20px;line-height:1.5;margin:0 0 18px}
+.byline{display:flex;flex-wrap:wrap;gap:4px 16px;font-size:14px;color:var(--soft);border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:12px 0;margin-bottom:24px}
+.byline b{color:var(--ink)}
+.byline .upd{color:var(--alert)}
+.box{background:var(--surface-2);border-radius:14px;padding:16px 20px;margin:20px 0}
+.box h2,.you h2{margin:0 0 6px;font-size:13px;letter-spacing:.06em;text-transform:uppercase;color:var(--soft)}
+.you{background:var(--accent-soft);border-left:3px solid var(--accent);border-radius:0 14px 14px 0;padding:16px 20px;margin:20px 0}
+.you h2{color:var(--accent-text);text-transform:none;letter-spacing:0;font-size:15px}
+ul{padding-left:1.2em;margin:0}li{margin:6px 0}
+.corr{background:var(--surface-2);border-left:3px solid var(--line-2);padding:12px 16px;margin:16px 0;font-size:15px}
+h2.s{color:var(--ink);font-size:22px;font-weight:600;margin:32px 0 8px}
+.views{display:grid;gap:14px}
+@media (min-width:768px){.views{grid-template-columns:1fr 1fr}}
+.views .box{margin:0;border-top:2px solid var(--line-2)}
+.views h3{margin:0 0 4px;font-size:15px;color:var(--ink)}
+.views p{margin:0}
+ol.src li{margin:8px 0}
+ol.src a{font-weight:600}
+.host{color:var(--faint);font-size:13px;margin-left:6px}
+.meta{color:var(--soft);font-size:14px}
+figure{margin:20px 0}
+figure img{width:100%;height:auto;border-radius:14px;display:block;background:var(--surface-2)}
+figcaption{font-size:14px;color:var(--soft);margin-top:8px}
+figcaption small{display:block;color:var(--faint);font-size:13px}
+.cta{margin-top:32px;padding-top:16px;border-top:1px solid var(--line);font-weight:600}
+.list{list-style:none;padding:0}
+.list li{border-bottom:1px solid var(--line);padding:14px 0;margin:0}
+.list a{color:var(--ink);font-weight:600;font-size:18px;text-decoration:none}
+.list a:hover{text-decoration:underline}
+.list p{margin:4px 0 0;color:var(--soft);font-size:15px}
+footer{border-top:1px solid var(--line);background:var(--bg-2);color:var(--faint);font-size:13px}
+footer .in{max-width:760px;margin:0 auto;padding:24px 20px;line-height:1.9}
+@media (forced-colors: active){.logo i{forced-color-adjust:none}}
+</style>
+
+</head>
+<body>
+<header class="top"><div class="in"><a class="logo" href="./"><i aria-hidden="true"></i>Ripple</a><a class="app" href="./">Open Ripple ›</a></div></header>
+<main id="main">
+<h1>Who votes next</h1><p class="dek">Coming national elections, and how each vote works. Dates can change.</p><p class="cta"><a href="./#elections">Open the full list</a></p><h2>Serbia: 27 Dec 2026</h2><p>Voters choose the president of Serbia, who serves a five-year term.</p><p class="meta">Expected date, not confirmed.</p><ul><li>A candidate wins if they get more than half of the votes cast.</li><li>If no one does, a second round is held within 15 days. The top two candidates take part, and the one with the most votes wins.</li><li>Every adult citizen can vote, unless a court has fully taken away their right to make legal decisions.</li></ul><h2>Nigeria: 16 Jan 2027</h2><p>Voters choose the president and vice president, and members of the Senate and House of Representatives.</p><p class="meta">Expected date, not confirmed.</p><ul><li>To win the presidency in round one, a candidate needs the most votes. They also need at least 25% in two-thirds of the 36 states and the capital area.</li><li>If no one does, a second round uses the same rule. If that also fails, a third round needs only a majority of the votes.</li><li>The 109 senators and 360 House members each represent one local area. The candidate with the most votes there wins.</li></ul><h2>Kyrgyzstan: 27 Jan 2027</h2><p>Voters choose the president, who serves five years and can be elected at most twice.</p><ul><li>If no one wins more than half the votes, the top two candidates meet in a second round.</li><li>Citizens aged 18 or over can vote, within limits set by law.</li></ul><h2>Cameroon: 7 Feb 2027</h2><p>Choosing: Parliament</p><ul><li>In areas with one seat, the candidate with the most votes wins.</li><li>In areas with several seats, people vote for party lists. A party with over 50% of the vote there wins all the seats.</li><li>Otherwise, the top party gets half the seats. Other parties with over 5% share the rest by their votes.</li></ul><h2>South Sudan: 11 Feb 2027</h2><p>Voters choose a president and a national parliament. It is the first general election since independence.</p><ul><li>A president needs over half the valid votes to win. If no one gets that, the top two meet in a second round within 60 days.</li><li>Each voter gets three ballots: one for a local seat, one for women-only party lists, and one for general party lists.</li><li>List seats are shared out by share of the vote. A list needs at least 4% of valid votes to get any of these seats.</li></ul><h2>Mongolia: 25 Feb 2027</h2><p>Voters choose a president, who will serve a six-year term.</p><ul><li>A candidate needs more than half the votes to win. If no one gets that, the top two meet in a run-off, a second round.</li><li>If no one gets more than half of all votes in the run-off, a fresh election is held.</li><li>Mongolians living abroad can vote early at their nearest embassy office on 13-14 February 2027.</li></ul><h2>El Salvador: 28 Feb 2027</h2><p>Voters choose a president and vice president as a pair. Elections for parliament and local councils are held the same day.</p><ul><li>To win, a candidate only needs the most votes. They do not need more than half.</li><li>The president&#x27;s term is now six years. There is no longer a limit on how many terms a president can serve.</li><li>Salvadorans living abroad can vote online from 30 January to 28 February.</li></ul><h2>Micronesia: 2 Mar 2027</h2><p>Voters choose members of Congress, the national parliament, which has 14 members.</p><p class="meta">Expected date, not confirmed.</p><ul><li>Ten members are elected every two years. Each area elects one member, and the candidate with the most votes wins.</li><li>Four senators, one for each of the four states, are elected every four years.</li></ul><h2>Estonia: 7 Mar 2027</h2><p>Voters choose all 101 members of the Riigikogu, Estonia&#x27;s parliament.</p><p class="meta">Expected date, not confirmed.</p><ul><li>Seats are first filled in 12 voting areas. Each area has 5 to 16 seats, based on how many people live there.</li><li>Leftover seats go to parties with over 5% of the vote. This makes each party&#x27;s seat share closer to its vote share.</li><li>Voters can also pick one candidate from the list they vote for.</li></ul><h2>Gambia: 10 Apr 2027</h2><p>Voters elect 53 of the 58 members of the National Assembly, The Gambia&#x27;s parliament.</p><ul><li>Each voting area elects one member. The candidate with the most votes wins.</li><li>The President picks the other five members. This includes the Speaker, who runs the meetings, and the Speaker&#x27;s deputies.</li></ul><h2>France: 18 Apr 2027</h2><p>Voters choose France&#x27;s president for a five-year term.</p><ul><li>A candidate who gets more than half of the votes in the first round wins straight away.</li><li>If nobody gets more than half, the top two candidates face each other in a second round two weeks later.</li></ul><h2>Finland: 18 Apr 2027</h2><p>Voters choose the 200 members of Finland&#x27;s parliament, called the Eduskunta.</p><ul><li>Voters pick a candidate on a party list. Seats in 13 voting areas are shared by vote share, using a maths formula.</li><li>The number of seats in each area depends on its population six months before the vote.</li><li>The region of Åland elects one member and has its own parties.</li></ul><h2>Burundi: 3 May 2027</h2><p>Choosing: President</p><h2>Mexico: 6 Jun 2027</h2><p>Choosing: Chamber of Deputies</p><h2>Guatemala: 27 Jun 2027</h2><p>Choosing: President and Congress</p><h2>Montenegro: 30 Jun 2027</h2><p>Choosing: Parliament</p><p class="meta">Expected date, not confirmed.</p><h2>Haiti: 18 Jul 2027</h2><p>Choosing: President, Senate and Chamber of Deputies</p><p class="meta">Postponed: the date is not certain.</p><h2>Kenya: 10 Aug 2027</h2><p>Choosing: President, National Assembly and Senate</p><h2>Angola: 24 Aug 2027</h2><p>Choosing: Parliament</p><h2>Palestine: 11 Sep 2027</h2><p>Choosing: President and Parliament</p><h2>Slovakia: 25 Sep 2027</h2><p>Choosing: Parliament</p><p class="meta">Expected date, not confirmed.</p><h2>Argentina: 24 Oct 2027</h2><p>Choosing: President, Senate and Chamber of Deputies</p><p class="meta">Expected date, not confirmed.</p><h2>Switzerland: 24 Oct 2027</h2><p>Choosing: Council of States and National Council</p><p class="meta">Dates from <a href="https://en.wikipedia.org/wiki/2027_national_electoral_calendar" rel="noopener">Wikipedia's list of national elections</a> (CC BY-SA 4.0).</p>
+</main>
+<footer><div class="in">Ripple: The day&#x27;s news in plain English, with what each story means for you. Summaries in our own words, with links to the original reporting.<br><a href="./">Front page</a> · <a href="./a/">All stories</a> · <a href="./about.html">About</a> · <a href="./privacy.html">Privacy</a> · <a href="./feed.xml">RSS feed</a></div></footer>
+</body>
+</html>

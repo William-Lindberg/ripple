@@ -599,7 +599,7 @@ body{background:var(--bg)}
 .tab[aria-selected=true]{border-bottom-color:var(--accent);color:var(--ink)}
 .tab[aria-selected=true] b{color:var(--ink)}
 .card{border-radius:var(--r-md)}
-.lrow::after{color:var(--line-2)}
+.lrow::after{color:var(--line-2)}
 /* ===== FRONT PAGE (fp-): a mix of three looks. Black panels, yellow accent and a night Earth on top; a busy news
    front with a price strip, a big photo lead and a numbered list; and Ripple's own parts (your money, your country, the map). ===== */
 #v-home{--fpline:light-dark(#dededa,#2a2a2d);--fpcard:light-dark(#fff,#111112);background-image:radial-gradient(light-dark(rgba(0,0,0,.035),rgba(255,255,255,.04)) 1px,transparent 1.2px);background-size:6px 6px}
@@ -908,7 +908,7 @@ body{background:var(--bg)}
 
 <span hidden data-edit="contact.name" data-edit-label="Name of the person or company that publishes Ripple (shown on the About page; leave empty to hide it)"></span><span hidden data-edit="contact.email" data-edit-label="Email address readers can write to (shown to everyone; leave empty to hide it)"></span>
 <div class="sitenote" id="sitenote" role="note" hidden><p class="wrap" data-edit="notice.text"></p></div>
-<div class="devbar" id="devbar" hidden><div class="wrap"><div class="line"><span class="skel ph" aria-hidden="true"></span></div></div></div>
+<section class="devbar" id="devbar" aria-label="Developing story" hidden><div class="wrap"><div class="line"><span class="skel ph" aria-hidden="true"></span></div></div></section>
 <nav class="mcats" id="cats3" aria-label="Topics"></nav>
 
 <main id="main">
@@ -1005,7 +1005,7 @@ body{background:var(--bg)}
     </section>
   </div>
   <section class="end" id="end" aria-label="End of this edition">
-   <div class="wrap"><h2 id="end-h">That's this edition's essentials.</h2><p data-edit="home.end" data-edit-label="Last line of the front page">Ripple updates every day.</p></div>
+   <div class="wrap"><h2 id="end-h">That's this edition's essentials.</h2><p data-edit="home.end" data-edit-label="Last line of the front page">New stories go up only after they pass our fact-check.</p><p class="meta" id="end-upd"></p></div>
   </section>
  </div>
 
@@ -1394,6 +1394,8 @@ function renderProgress() {
   const five = FRONT.slice(0, 5); if (!five.length) return;
   const n = five.filter((a) => read.has(a.id)).length, all = n === five.length;
   $('#prog').innerHTML = all ? `<span class="prog done">${use('i-check')} You're up to date</span>` : `<span class="prog"><span class="bar" aria-hidden="true"><i style="width:${(n / five.length) * 100}%"></i></span>${n} of ${five.length} read</span>`;
+  const newest = FRONT.reduce((m, a) => (a.publishedAt > m ? a.publishedAt : m), '');
+  $('#end-upd').innerHTML = newest ? `Newest story: ${timeEl(newest, ago(newest))}.` : '';
   $('#end-h').textContent = all ? "You're up to date." : `That's ${fresh() ? "today's" : "this edition's"} essentials.`;
 }
 /* "Today in one minute": the most important stories, headline only, and then it ends */
@@ -1964,7 +1966,7 @@ function renderLaws(tab) {
   const el = $('#v-laws'), laws = tab === 'laws';
   const head = `<a class="back" href="#top" data-back>${use('i-chev')}Back</a>
     <h1 tabindex="-1" id="view-h">${laws ? 'New laws around the world' : 'Who votes next'}</h1>
-    <p class="lede">${laws ? 'What changes, who it touches and when it starts. Taken from official texts, with no opinions.' : 'Coming national elections, and how each vote works.'}</p>
+    <p class="lede">${laws ? `What changes, who it touches and when it starts. From the official texts of ${LAWS ? LAWS.sources.filter((s) => s.ok).length : 18} law sites, mostly in Europe and English-speaking countries. No opinions, and not legal advice.` : 'Coming national elections, and how each vote works.'}</p>
     <nav class="ptabs" aria-label="Laws and elections"><a href="#laws"${laws ? ' aria-current="page"' : ''}>New laws</a><a href="#elections"${laws ? '' : ' aria-current="page"'}>Next elections</a></nav>`;
   if (laws ? !LAWS : !VOTES) { el.innerHTML = `<div class="pol">${head}<p class="meta" style="margin-top:20px">${polFailed ? "Couldn't load this list. Please try again in a moment." : 'Loading…'}</p></div>`; return; }
   el.innerHTML = `<div class="pol">${head}${laws ? lawsBody() : votesBody()}</div>`;
@@ -1991,7 +1993,7 @@ function renderPolHome() {
   const sec = $('#politics'), L = explained().filter((x, i, a) => a.findIndex((y) => y.iso === x.iso) === i).slice(0, 3), V = comingVotes().filter((v) => v.date.length === 10 && v.status !== 'unsure').slice(0, 3);
   sec.hidden = !(L.length && V.length); if (sec.hidden) return;
   $('#pol-laws').innerHTML = L.map((x) => `<div class="prow"><a href="#laws">${esc(x.card.headline)}</a><span class="meta">${esc(x.country)} · ${esc(lawDate(x))}</span></div>`).join('');
-  $('#pol-votes').innerHTML = V.map((v) => `<div class="prow"><a href="#elections">${esc(v.country)}</a><span class="meta">${esc(choosing(v.office))} · ${dateShort(isoDay(v.date))}, ${inWords(v.date)}</span></div>`).join('');
+  $('#pol-votes').innerHTML = V.map((v) => `<div class="prow"><a href="#elections">${esc(v.country)}</a><span class="meta">${esc(choosing(v.office))} · ${dateShort(isoDay(v.date))}, ${inWords(v.date)}${v.status === 'expected' ? ' · date not confirmed' : ''}</span></div>`).join('');
 }
 function countryPolitics(iso) {
   const L = LAWS ? LAWS.laws.filter((x) => x.iso === iso).sort((a, b) => !!b.card - !!a.card).slice(0, 4) : [], v = comingVotes().find((x) => x.iso === iso);
