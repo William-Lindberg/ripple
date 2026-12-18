@@ -25,7 +25,7 @@
       "inflation": {
         "value": 3.7,
         "period": "2026-11",
-        "asOf": "2026-12-17",
+        "asOf": "2026-12-18",
         "source": "OECD",
         "url": "https://data-explorer.oecd.org/",
         "attribution": "Source: OECD Data Explorer (CC BY 4.0)",
@@ -35,7 +35,7 @@
       "policyRate": {
         "value": 3.875,
         "period": "2026-11",
-        "asOf": "2026-12-17",
+        "asOf": "2026-12-18",
         "source": "Bank for International Settlements",
         "url": "https://data.bis.org/topics/CBPOL",
         "attribution": "Source: BIS, central bank policy rates",
@@ -45,7 +45,7 @@
       "unemployment": {
         "value": 4.0,
         "period": "2026-11",
-        "asOf": "2026-12-17",
+        "asOf": "2026-12-18",
         "source": "OECD",
         "url": "https://data-explorer.oecd.org/",
         "attribution": "Source: OECD Data Explorer (CC BY 4.0)",
@@ -55,7 +55,7 @@
       "fxYoY": {
         "value": 0.0,
         "period": null,
-        "asOf": "2026-12-17",
+        "asOf": "2026-12-18",
         "source": "By definition",
         "url": null,
         "attribution": null,
@@ -64,7 +64,7 @@
         "note": "The US dollar is the currency others are compared with, so its change is 0."
       }
     },
-    "statsAsOf": "2026-12-17",
+    "statsAsOf": "2026-12-18",
     "statsSample": false
   },
   {
@@ -93,7 +93,7 @@
       "inflation": {
         "value": 2.4,
         "period": "2026-11",
-        "asOf": "2026-12-17",
+        "asOf": "2026-12-18",
         "source": "OECD",
         "url": "https://data-explorer.oecd.org/",
         "attribution": "Source: OECD Data Explorer (CC BY 4.0)",
@@ -103,7 +103,7 @@
       "policyRate": {
         "value": 2.5,
         "period": "2026-11",
-        "asOf": "2026-12-17",
+        "asOf": "2026-12-18",
         "source": "Bank for International Settlements",
         "url": "https://data.bis.org/topics/CBPOL",
         "attribution": "Source: BIS, central bank policy rates",
@@ -113,7 +113,7 @@
       "unemployment": {
         "value": 6.4,
         "period": "2026-11",
-        "asOf": "2026-12-17",
+        "asOf": "2026-12-18",
         "source": "OECD",
         "url": "https://data-explorer.oecd.org/",
         "attribution": "Source: OECD Data Explorer (CC BY 4.0)",
@@ -123,7 +123,7 @@
       "fxYoY": {
         "value": -1.0,
         "period": "2026-11",
-        "asOf": "2026-12-17",
+        "asOf": "2026-12-18",
         "source": "European Central Bank",
         "url": "https://data.ecb.europa.eu/data/datasets/EXR",
         "attribution": "Source: ECB euro foreign exchange reference rates",
@@ -131,7 +131,7 @@
         "stale": false
       }
     },
-    "statsAsOf": "2026-12-17",
+    "statsAsOf": "2026-12-18",
     "statsSample": false
   },
   {
@@ -160,7 +160,7 @@
       "inflation": {
         "value": 3.8,
         "period": "2026-10",
-        "asOf": "2026-12-17",
+        "asOf": "2026-12-18",
         "source": "International Monetary Fund",
         "url": "https://data.imf.org/en/datasets/IMF.STA:CPI",
         "attribution": "Source: International Monetary Fund, Consumer Price Index",
@@ -170,7 +170,7 @@
       "policyRate": {
         "value": 6.25,
         "period": "2026-11",
-        "asOf": "2026-12-17",
+        "asOf": "2026-12-18",
         "source": "Bank for International Settlements",
         "url": "https://data.bis.org/topics/CBPOL",
         "attribution": "Source: BIS, central bank policy rates",
@@ -180,7 +180,7 @@
       "unemployment": {
         "value": 2.9,
         "period": "2026-10",
-        "asOf": "2026-12-17",
+        "asOf": "2026-12-18",
         "source": "OECD",
         "url": "https://data-explorer.oecd.org/",
         "attribution": "Source: OECD Data Explorer (CC BY 4.0)",
@@ -190,7 +190,7 @@
       "fxYoY": {
         "value": -2.6,
         "period": "2026-11",
-        "asOf": "2026-12-17",
+        "asOf": "2026-12-18",
         "source": "European Central Bank",
         "url": "https://data.ecb.europa.eu/data/datasets/EXR",
         "attribution": "Source: ECB euro foreign exchange reference rates",
@@ -198,7 +198,7 @@
         "stale": false
       }
     },
-    "statsAsOf": "2026-12-17",
+    "statsAsOf": "2026-12-18",
     "statsSample": false
   },
   {
@@ -247,7 +247,7 @@
       "unemployment": {
         "value": 1.7,
         "period": "2025",
-        "asOf": "2026-12-17",
+        "asOf": "2026-12-18",
         "source": "World Bank",
         "url": "https://data.worldbank.org/indicator/SL.UEM.TOTL.ZS",
         "attribution": "Source: World Bank, World Development Indicators (CC BY 4.0)",
@@ -265,7 +265,7 @@
         "stale": false
       }
     },
-    "statsAsOf": "2026-12-17",
+    "statsAsOf": "2026-12-18",
     "statsSample": true
   },
   {
@@ -294,7 +294,7 @@
       "inflation": {
         "value": 4.7,
         "period": "2026-09",
-        "asOf": "2026-12-17",
+        "asOf": "2026-12-18",
         "source": "International Monetary Fund",
         "url": "https://data.imf.org/en/datasets/IMF.STA:CPI",
         "attribution": "Source: International Monetary Fund, Consumer Price Index",
@@ -304,7 +304,7 @@
       "policyRate": {
         "value": 3.5,
         "period": "2026-10",
-        "asOf": "2026-12-17",
+        "asOf": "2026-12-18",
         "source": "International Monetary Fund",
         "url": "https://data.imf.org/en/datasets/IMF.STA:MFS_IR",
         "attribution": "Source: International Monetary Fund, Monetary and Financial Statistics",
@@ -314,7 +314,7 @@
       "unemployment": {
         "value": 2.6,
         "period": "2025",
-        "asOf": "2026-12-17",
+        "asOf": "2026-12-18",
         "source": "World Bank",
         "url": "https://data.worldbank.org/indicator/SL.UEM.TOTL.ZS",
         "attribution": "Source: World Bank, World Development Indicators (CC BY 4.0)",
@@ -324,7 +324,7 @@
       "fxYoY": {
         "value": 0.2,
         "period": "2026-10",
-        "asOf": "2026-12-17",
+        "asOf": "2026-12-18",
         "source": "Bank for International Settlements",
         "url": "https://data.bis.org/topics/XRU",
         "attribution": "Source: BIS, US dollar exchange rates",
@@ -332,7 +332,7 @@
         "stale": false
       }
     },
-    "statsAsOf": "2026-12-17",
+    "statsAsOf": "2026-12-18",
     "statsSample": false
   },
   {
@@ -361,7 +361,7 @@
       "inflation": {
         "value": 4.9,
         "period": "2026-11",
-        "asOf": "2026-12-17",
+        "asOf": "2026-12-18",
         "source": "International Monetary Fund",
         "url": "https://data.imf.org/en/datasets/IMF.STA:CPI",
         "attribution": "Source: International Monetary Fund, Consumer Price Index",
@@ -381,7 +381,7 @@
       "unemployment": {
         "value": 5.3,
         "period": "2025",
-        "asOf": "2026-12-17",
+        "asOf": "2026-12-18",
         "source": "IMF World Economic Outlook",
         "url": "https://www.imf.org/external/datamapper/LUR@WEO",
         "attribution": "Source: International Monetary Fund, World Economic Outlook",
@@ -391,7 +391,7 @@
       "fxYoY": {
         "value": 3.1,
         "period": "2026-07",
-        "asOf": "2026-12-17",
+        "asOf": "2026-12-18",
         "source": "Bank for International Settlements",
         "url": "https://data.bis.org/topics/XRU",
         "attribution": "Source: BIS, US dollar exchange rates",
@@ -399,7 +399,7 @@
         "stale": false
       }
     },
-    "statsAsOf": "2026-12-17",
+    "statsAsOf": "2026-12-18",
     "statsSample": true
   },
   {
@@ -428,7 +428,7 @@
       "inflation": {
         "value": 4.8,
         "period": "2026-11",
-        "asOf": "2026-12-17",
+        "asOf": "2026-12-18",
         "source": "OECD",
         "url": "https://data-explorer.oecd.org/",
         "attribution": "Source: OECD Data Explorer (CC BY 4.0)",
@@ -438,7 +438,7 @@
       "policyRate": {
         "value": 13.75,
         "period": "2026-11",
-        "asOf": "2026-12-17",
+        "asOf": "2026-12-18",
         "source": "Bank for International Settlements",
         "url": "https://data.bis.org/topics/CBPOL",
         "attribution": "Source: BIS, central bank policy rates",
@@ -448,7 +448,7 @@
       "unemployment": {
         "value": 6.0,
         "period": "2025",
-        "asOf": "2026-12-17",
+        "asOf": "2026-12-18",
         "source": "IMF World Economic Outlook",
         "url": "https://www.imf.org/external/datamapper/LUR@WEO",
         "attribution": "Source: International Monetary Fund, World Economic Outlook",
@@ -458,7 +458,7 @@
       "fxYoY": {
         "value": -5.7,
         "period": "2026-11",
-        "asOf": "2026-12-17",
+        "asOf": "2026-12-18",
         "source": "European Central Bank",
         "url": "https://data.ecb.europa.eu/data/datasets/EXR",
         "attribution": "Source: ECB euro foreign exchange reference rates",
@@ -466,7 +466,7 @@
         "stale": false
       }
     },
-    "statsAsOf": "2026-12-17",
+    "statsAsOf": "2026-12-18",
     "statsSample": false
   },
   {
@@ -495,7 +495,7 @@
       "inflation": {
         "value": 31.9,
         "period": "2026-11",
-        "asOf": "2026-12-17",
+        "asOf": "2026-12-18",
         "source": "OECD",
         "url": "https://data-explorer.oecd.org/",
         "attribution": "Source: OECD Data Explorer (CC BY 4.0)",
@@ -515,7 +515,7 @@
       "unemployment": {
         "value": 7.4,
         "period": "2025",
-        "asOf": "2026-12-17",
+        "asOf": "2026-12-18",
         "source": "IMF World Economic Outlook",
         "url": "https://www.imf.org/external/datamapper/LUR@WEO",
         "attribution": "Source: International Monetary Fund, World Economic Outlook",
@@ -525,7 +525,7 @@
       "fxYoY": {
         "value": -8.9,
         "period": "2026-11",
-        "asOf": "2026-12-17",
+        "asOf": "2026-12-18",
         "source": "Bank for International Settlements",
         "url": "https://data.bis.org/topics/XRU",
         "attribution": "Source: BIS, US dollar exchange rates",
@@ -533,7 +533,7 @@
         "stale": false
       }
     },
-    "statsAsOf": "2026-12-17",
+    "statsAsOf": "2026-12-18",
     "statsSample": true
   },
   {
@@ -562,7 +562,7 @@
       "inflation": {
         "value": 4.8,
         "period": "2026-11",
-        "asOf": "2026-12-17",
+        "asOf": "2026-12-18",
         "source": "International Monetary Fund",
         "url": "https://data.imf.org/en/datasets/IMF.STA:CPI",
         "attribution": "Source: International Monetary Fund, Consumer Price Index",
@@ -572,7 +572,7 @@
       "policyRate": {
         "value": 4.5,
         "period": "2026-11",
-        "asOf": "2026-12-17",
+        "asOf": "2026-12-18",
         "source": "Bank for International Settlements",
         "url": "https://data.bis.org/topics/CBPOL",
         "attribution": "Source: BIS, central bank policy rates",
@@ -582,7 +582,7 @@
       "unemployment": {
         "value": 9.9,
         "period": "2026-09",
-        "asOf": "2026-12-17",
+        "asOf": "2026-12-18",
         "source": "OECD",
         "url": "https://data-explorer.oecd.org/",
         "attribution": "Source: OECD Data Explorer (CC BY 4.0)",
@@ -592,7 +592,7 @@
       "fxYoY": {
         "value": -6.4,
         "period": "2026-11",
-        "asOf": "2026-12-17",
+        "asOf": "2026-12-18",
         "source": "Bank for International Settlements",
         "url": "https://data.bis.org/topics/XRU",
         "attribution": "Source: BIS, US dollar exchange rates",
@@ -600,7 +600,7 @@
         "stale": false
       }
     },
-    "statsAsOf": "2026-12-17",
+    "statsAsOf": "2026-12-18",
     "statsSample": false
   },
   {
@@ -629,7 +629,7 @@
       "inflation": {
         "value": 6.6,
         "period": "2026-11",
-        "asOf": "2026-12-17",
+        "asOf": "2026-12-18",
         "source": "OECD",
         "url": "https://data-explorer.oecd.org/",
         "attribution": "Source: OECD Data Explorer (CC BY 4.0)",
@@ -639,7 +639,7 @@
       "policyRate": {
         "value": 12.25,
         "period": "2026-11",
-        "asOf": "2026-12-17",
+        "asOf": "2026-12-18",
         "source": "Bank for International Settlements",
         "url": "https://data.bis.org/topics/CBPOL",
         "attribution": "Source: BIS, central bank policy rates",
@@ -649,7 +649,7 @@
       "unemployment": {
         "value": 9.1,
         "period": "2026-10",
-        "asOf": "2026-12-17",
+        "asOf": "2026-12-18",
         "source": "OECD",
         "url": "https://data-explorer.oecd.org/",
         "attribution": "Source: OECD Data Explorer (CC BY 4.0)",
@@ -659,7 +659,7 @@
       "fxYoY": {
         "value": 12.8,
         "period": "2026-11",
-        "asOf": "2026-12-17",
+        "asOf": "2026-12-18",
         "source": "Bank for International Settlements",
         "url": "https://data.bis.org/topics/XRU",
         "attribution": "Source: BIS, US dollar exchange rates",
@@ -667,7 +667,7 @@
         "stale": false
       }
     },
-    "statsAsOf": "2026-12-17",
+    "statsAsOf": "2026-12-18",
     "statsSample": false
   },
   {
@@ -696,7 +696,7 @@
       "inflation": {
         "value": 5.3,
         "period": "2026-10",
-        "asOf": "2026-12-17",
+        "asOf": "2026-12-18",
         "source": "Bank for International Settlements",
         "url": "https://data.bis.org/topics/CPI",
         "attribution": "Source: BIS, consumer prices",
@@ -706,7 +706,7 @@
       "policyRate": {
         "value": 4.5,
         "period": "2026-11",
-        "asOf": "2026-12-17",
+        "asOf": "2026-12-18",
         "source": "Bank for International Settlements",
         "url": "https://data.bis.org/topics/CBPOL",
         "attribution": "Source: BIS, central bank policy rates",
@@ -716,7 +716,7 @@
       "unemployment": {
         "value": 5.9,
         "period": "2025",
-        "asOf": "2026-12-17",
+        "asOf": "2026-12-18",
         "source": "IMF World Economic Outlook",
         "url": "https://www.imf.org/external/datamapper/LUR@WEO",
         "attribution": "Source: International Monetary Fund, World Economic Outlook",
@@ -726,7 +726,7 @@
       "fxYoY": {
         "value": -2.0,
         "period": "2026-11",
-        "asOf": "2026-12-17",
+        "asOf": "2026-12-18",
         "source": "Bank for International Settlements",
         "url": "https://data.bis.org/topics/XRU",
         "attribution": "Source: BIS, US dollar exchange rates",
@@ -734,7 +734,7 @@
         "stale": false
       }
     },
-    "statsAsOf": "2026-12-17",
+    "statsAsOf": "2026-12-18",
     "statsSample": false
   },
   {
@@ -763,7 +763,7 @@
       "inflation": {
         "value": 376.9,
         "period": "2026-10",
-        "asOf": "2026-12-17",
+        "asOf": "2026-12-18",
         "source": "International Monetary Fund",
         "url": "https://data.imf.org/en/datasets/IMF.STA:CPI",
         "attribution": "Source: International Monetary Fund, Consumer Price Index",
@@ -783,7 +783,7 @@
       "unemployment": {
         "value": 5.3,
         "period": "2025",
-        "asOf": "2026-12-17",
+        "asOf": "2026-12-18",
         "source": "World Bank",
         "url": "https://data.worldbank.org/indicator/SL.UEM.TOTL.ZS",
         "attribution": "Source: World Bank, World Development Indicators (CC BY 4.0)",
@@ -801,7 +801,7 @@
         "stale": false
       }
     },
-    "statsAsOf": "2026-12-17",
+    "statsAsOf": "2026-12-18",
     "statsSample": true
   },
   {
@@ -830,7 +830,7 @@
       "inflation": {
         "value": 3.6,
         "period": "2026-11",
-        "asOf": "2026-12-17",
+        "asOf": "2026-12-18",
         "source": "OECD",
         "url": "https://data-explorer.oecd.org/",
         "attribution": "Source: OECD Data Explorer (CC BY 4.0)",
@@ -840,7 +840,7 @@
       "policyRate": {
         "value": 4.0,
         "period": "2026-11",
-        "asOf": "2026-12-17",
+        "asOf": "2026-12-18",
         "source": "Bank for International Settlements",
         "url": "https://data.bis.org/topics/CBPOL",
         "attribution": "Source: BIS, central bank policy rates",
@@ -850,7 +850,7 @@
       "unemployment": {
         "value": 4.6,
         "period": "2026-08",
-        "asOf": "2026-12-17",
+        "asOf": "2026-12-18",
         "source": "OECD",
         "url": "https://data-explorer.oecd.org/",
         "attribution": "Source: OECD Data Explorer (CC BY 4.0)",
@@ -860,7 +860,7 @@
       "fxYoY": {
         "value": 0.8,
         "period": "2026-11",
-        "asOf": "2026-12-17",
+        "asOf": "2026-12-18",
         "source": "European Central Bank",
         "url": "https://data.ecb.europa.eu/data/datasets/EXR",
         "attribution": "Source: ECB euro foreign exchange reference rates",
@@ -868,7 +868,7 @@
         "stale": false
       }
     },
-    "statsAsOf": "2026-12-17",
+    "statsAsOf": "2026-12-18",
     "statsSample": false
   },
   {
@@ -897,7 +897,7 @@
       "inflation": {
         "value": 2.7,
         "period": "2026-11",
-        "asOf": "2026-12-17",
+        "asOf": "2026-12-18",
         "source": "Eurostat",
         "url": "https://ec.europa.eu/eurostat/databrowser/view/prc_hicp_minr/default/table",
         "attribution": "Source: Eurostat. © European Union",
@@ -907,7 +907,7 @@
       "policyRate": {
         "value": 2.5,
         "period": "2026-11",
-        "asOf": "2026-12-17",
+        "asOf": "2026-12-18",
         "source": "Bank for International Settlements",
         "url": "https://data.bis.org/topics/CBPOL",
         "attribution": "Source: BIS, central bank policy rates",
@@ -918,7 +918,7 @@
       "unemployment": {
         "value": 4.1,
         "period": "2026-10",
-        "asOf": "2026-12-17",
+        "asOf": "2026-12-18",
         "source": "Eurostat",
         "url": "https://ec.europa.eu/eurostat/databrowser/view/une_rt_m/default/table",
         "attribution": "Source: Eurostat. © European Union",
@@ -928,7 +928,7 @@
       "fxYoY": {
         "value": -4.3,
         "period": "2026-11",
-        "asOf": "2026-12-17",
+        "asOf": "2026-12-18",
         "source": "European Central Bank",
         "url": "https://data.ecb.europa.eu/data/datasets/EXR",
         "attribution": "Source: ECB euro foreign exchange reference rates",
@@ -936,7 +936,7 @@
         "stale": false
       }
     },
-    "statsAsOf": "2026-12-17",
+    "statsAsOf": "2026-12-18",
     "statsSample": false
   },
   {
@@ -965,7 +965,7 @@
       "inflation": {
         "value": 3.1,
         "period": "2026-11",
-        "asOf": "2026-12-17",
+        "asOf": "2026-12-18",
         "source": "Eurostat",
         "url": "https://ec.europa.eu/eurostat/databrowser/view/prc_hicp_minr/default/table",
         "attribution": "Source: Eurostat. © European Union",
@@ -975,7 +975,7 @@
       "policyRate": {
         "value": 2.5,
         "period": "2026-11",
-        "asOf": "2026-12-17",
+        "asOf": "2026-12-18",
         "source": "Bank for International Settlements",
         "url": "https://data.bis.org/topics/CBPOL",
         "attribution": "Source: BIS, central bank policy rates",
@@ -986,7 +986,7 @@
       "unemployment": {
         "value": 8.3,
         "period": "2026-10",
-        "asOf": "2026-12-17",
+        "asOf": "2026-12-18",
         "source": "Eurostat",
         "url": "https://ec.europa.eu/eurostat/databrowser/view/une_rt_m/default/table",
         "attribution": "Source: Eurostat. © European Union",
@@ -996,7 +996,7 @@
       "fxYoY": {
         "value": -4.3,
         "period": "2026-11",
-        "asOf": "2026-12-17",
+        "asOf": "2026-12-18",
         "source": "European Central Bank",
         "url": "https://data.ecb.europa.eu/data/datasets/EXR",
         "attribution": "Source: ECB euro foreign exchange reference rates",
@@ -1004,7 +1004,7 @@
         "stale": false
       }
     },
-    "statsAsOf": "2026-12-17",
+    "statsAsOf": "2026-12-18",
     "statsSample": false
   },
   {
@@ -1033,7 +1033,7 @@
       "inflation": {
         "value": 5.6,
         "period": "2026-11",
-        "asOf": "2026-12-17",
+        "asOf": "2026-12-18",
         "source": "Eurostat",
         "url": "https://ec.europa.eu/eurostat/databrowser/view/prc_hicp_minr/default/table",
         "attribution": "Source: Eurostat. © European Union",
@@ -1043,7 +1043,7 @@
       "policyRate": {
         "value": 2.5,
         "period": "2026-11",
-        "asOf": "2026-12-17",
+        "asOf": "2026-12-18",
         "source": "Bank for International Settlements",
         "url": "https://data.bis.org/topics/CBPOL",
         "attribution": "Source: BIS, central bank policy rates",
@@ -1054,7 +1054,7 @@
       "unemployment": {
         "value": 6.5,
         "period": "2026-10",
-        "asOf": "2026-12-17",
+        "asOf": "2026-12-18",
         "source": "Eurostat",
         "url": "https://ec.europa.eu/eurostat/databrowser/view/une_rt_m/default/table",
         "attribution": "Source: Eurostat. © European Union",
@@ -1064,7 +1064,7 @@
       "fxYoY": {
         "value": -4.3,
         "period": "2026-11",
-        "asOf": "2026-12-17",
+        "asOf": "2026-12-18",
         "source": "European Central Bank",
         "url": "https://data.ecb.europa.eu/data/datasets/EXR",
         "attribution": "Source: ECB euro foreign exchange reference rates",
@@ -1072,7 +1072,7 @@
         "stale": false
       }
     },
-    "statsAsOf": "2026-12-17",
+    "statsAsOf": "2026-12-18",
     "statsSample": false
   },
   {
@@ -1101,7 +1101,7 @@
       "inflation": {
         "value": 4.1,
         "period": "2026-11",
-        "asOf": "2026-12-17",
+        "asOf": "2026-12-18",
         "source": "Eurostat",
         "url": "https://ec.europa.eu/eurostat/databrowser/view/prc_hicp_minr/default/table",
         "attribution": "Source: Eurostat. © European Union",
@@ -1111,7 +1111,7 @@
       "policyRate": {
         "value": 2.5,
         "period": "2026-11",
-        "asOf": "2026-12-17",
+        "asOf": "2026-12-18",
         "source": "Bank for International Settlements",
         "url": "https://data.bis.org/topics/CBPOL",
         "attribution": "Source: BIS, central bank policy rates",
@@ -1122,7 +1122,7 @@
       "unemployment": {
         "value": 10.3,
         "period": "2026-10",
-        "asOf": "2026-12-17",
+        "asOf": "2026-12-18",
         "source": "Eurostat",
         "url": "https://ec.europa.eu/eurostat/databrowser/view/une_rt_m/default/table",
         "attribution": "Source: Eurostat. © European Union",
@@ -1132,7 +1132,7 @@
       "fxYoY": {
         "value": -4.3,
         "period": "2026-11",
-        "asOf": "2026-12-17",
+        "asOf": "2026-12-18",
         "source": "European Central Bank",
         "url": "https://data.ecb.europa.eu/data/datasets/EXR",
         "attribution": "Source: ECB euro foreign exchange reference rates",
@@ -1140,7 +1140,7 @@
         "stale": false
       }
     },
-    "statsAsOf": "2026-12-17",
+    "statsAsOf": "2026-12-18",
     "statsSample": false
   },
   {
@@ -1169,7 +1169,7 @@
       "inflation": {
         "value": 3.7,
         "period": "2026-11",
-        "asOf": "2026-12-17",
+        "asOf": "2026-12-18",
         "source": "Eurostat",
         "url": "https://ec.europa.eu/eurostat/databrowser/view/prc_hicp_minr/default/table",
         "attribution": "Source: Eurostat. © European Union",
@@ -1179,7 +1179,7 @@
       "policyRate": {
         "value": 3.75,
         "period": "2026-11",
-        "asOf": "2026-12-17",
+        "asOf": "2026-12-18",
         "source": "Bank for International Settlements",
         "url": "https://data.bis.org/topics/CBPOL",
         "attribution": "Source: BIS, central bank policy rates",
@@ -1189,7 +1189,7 @@
       "unemployment": {
         "value": 3.6,
         "period": "2026-10",
-        "asOf": "2026-12-17",
+        "asOf": "2026-12-18",
         "source": "Eurostat",
         "url": "https://ec.europa.eu/eurostat/databrowser/view/une_rt_m/default/table",
         "attribution": "Source: Eurostat. © European Union",
@@ -1199,7 +1199,7 @@
       "fxYoY": {
         "value": -8.4,
         "period": "2026-11",
-        "asOf": "2026-12-17",
+        "asOf": "2026-12-18",
         "source": "European Central Bank",
         "url": "https://data.ecb.europa.eu/data/datasets/EXR",
         "attribution": "Source: ECB euro foreign exchange reference rates",
@@ -1207,7 +1207,7 @@
         "stale": false
       }
     },
-    "statsAsOf": "2026-12-17",
+    "statsAsOf": "2026-12-18",
     "statsSample": false
   },
   {
@@ -1227,7 +1227,7 @@
     "stats": {
       "inflation": 2.9,
       "policyRate": 2.5,
-      "unemployment": 4.0,
+      "unemployment": 4.2,
       "fxYoY": -4.3
     },
     "nameIn": "the Netherlands",
@@ -1236,7 +1236,7 @@
       "inflation": {
         "value": 2.9,
         "period": "2026-11",
-        "asOf": "2026-12-17",
+        "asOf": "2026-12-18",
         "source": "Eurostat",
         "url": "https://ec.europa.eu/eurostat/databrowser/view/prc_hicp_minr/default/table",
         "attribution": "Source: Eurostat. © European Union",
@@ -1246,7 +1246,7 @@
       "policyRate": {
         "value": 2.5,
         "period": "2026-11",
-        "asOf": "2026-12-17",
+        "asOf": "2026-12-18",
         "source": "Bank for International Settlements",
         "url": "https://data.bis.org/topics/CBPOL",
         "attribution": "Source: BIS, central bank policy rates",
@@ -1255,9 +1255,9 @@
         "note": "Euro area rate set by the European Central Bank."
       },
       "unemployment": {
-        "value": 4.0,
-        "period": "2026-10",
-        "asOf": "2026-12-17",
+        "value": 4.2,
+        "period": "2026-11",
+        "asOf": "2026-12-18",
         "source": "Eurostat",
         "url": "https://ec.europa.eu/eurostat/databrowser/view/une_rt_m/default/table",
         "attribution": "Source: Eurostat. © European Union",
@@ -1267,7 +1267,7 @@
       "fxYoY": {
         "value": -4.3,
         "period": "2026-11",
-        "asOf": "2026-12-17",
+        "asOf": "2026-12-18",
         "source": "European Central Bank",
         "url": "https://data.ecb.europa.eu/data/datasets/EXR",
         "attribution": "Source: ECB euro foreign exchange reference rates",
@@ -1275,7 +1275,7 @@
         "stale": false
       }
     },
-    "statsAsOf": "2026-12-17",
+    "statsAsOf": "2026-12-18",
     "statsSample": false
   },
   {
@@ -1304,7 +1304,7 @@
       "inflation": {
         "value": 1.6,
         "period": "2026-11",
-        "asOf": "2026-12-17",
+        "asOf": "2026-12-18",
         "source": "Eurostat",
         "url": "https://ec.europa.eu/eurostat/databrowser/view/prc_hicp_minr/default/table",
         "attribution": "Source: Eurostat. © European Union",
@@ -1314,7 +1314,7 @@
       "policyRate": {
         "value": 2.0,
         "period": "2026-11",
-        "asOf": "2026-12-17",
+        "asOf": "2026-12-18",
         "source": "Bank for International Settlements",
         "url": "https://data.bis.org/topics/CBPOL",
         "attribution": "Source: BIS, central bank policy rates",
@@ -1324,7 +1324,7 @@
       "unemployment": {
         "value": 8.2,
         "period": "2026-10",
-        "asOf": "2026-12-17",
+        "asOf": "2026-12-18",
         "source": "Eurostat",
         "url": "https://ec.europa.eu/eurostat/databrowser/view/une_rt_m/default/table",
         "attribution": "Source: Eurostat. © European Union",
@@ -1334,7 +1334,7 @@
       "fxYoY": {
         "value": -5.2,
         "period": "2026-11",
-        "asOf": "2026-12-17",
+        "asOf": "2026-12-18",
         "source": "European Central Bank",
         "url": "https://data.ecb.europa.eu/data/datasets/EXR",
         "attribution": "Source: ECB euro foreign exchange reference rates",
@@ -1342,7 +1342,7 @@
         "stale": false
       }
     },
-    "statsAsOf": "2026-12-17",
+    "statsAsOf": "2026-12-18",
     "statsSample": false
   },
   {
@@ -1371,7 +1371,7 @@
       "inflation": {
         "value": 3.3,
         "period": "2026-11",
-        "asOf": "2026-12-17",
+        "asOf": "2026-12-18",
         "source": "Eurostat",
         "url": "https://ec.europa.eu/eurostat/databrowser/view/prc_hicp_minr/default/table",
         "attribution": "Source: Eurostat. © European Union",
@@ -1381,7 +1381,7 @@
       "policyRate": {
         "value": 4.5,
         "period": "2026-11",
-        "asOf": "2026-12-17",
+        "asOf": "2026-12-18",
         "source": "Bank for International Settlements",
         "url": "https://data.bis.org/topics/CBPOL",
         "attribution": "Source: BIS, central bank policy rates",
@@ -1391,7 +1391,7 @@
       "unemployment": {
         "value": 4.6,
         "period": "2026-10",
-        "asOf": "2026-12-17",
+        "asOf": "2026-12-18",
         "source": "Eurostat",
         "url": "https://ec.europa.eu/eurostat/databrowser/view/une_rt_m/default/table",
         "attribution": "Source: Eurostat. © European Union",
@@ -1401,7 +1401,7 @@
       "fxYoY": {
         "value": 6.1,
         "period": "2026-11",
-        "asOf": "2026-12-17",
+        "asOf": "2026-12-18",
         "source": "European Central Bank",
         "url": "https://data.ecb.europa.eu/data/datasets/EXR",
         "attribution": "Source: ECB euro foreign exchange reference rates",
@@ -1409,7 +1409,7 @@
         "stale": false
       }
     },
-    "statsAsOf": "2026-12-17",
+    "statsAsOf": "2026-12-18",
     "statsSample": false
   },
   {
@@ -1438,7 +1438,7 @@
       "inflation": {
         "value": 12.0,
         "period": "2026-11",
-        "asOf": "2026-12-17",
+        "asOf": "2026-12-18",
         "source": "International Monetary Fund",
         "url": "https://data.imf.org/en/datasets/IMF.STA:CPI",
         "attribution": "Source: International Monetary Fund, Consumer Price Index",
@@ -1458,7 +1458,7 @@
       "unemployment": {
         "value": 11.6,
         "period": "2025",
-        "asOf": "2026-12-17",
+        "asOf": "2026-12-18",
         "source": "IMF World Economic Outlook",
         "url": "https://www.imf.org/external/datamapper/LUR@WEO",
         "attribution": "Source: International Monetary Fund, World Economic Outlook",
@@ -1468,7 +1468,7 @@
       "fxYoY": {
         "value": -7.1,
         "period": "2026-11",
-        "asOf": "2026-12-17",
+        "asOf": "2026-12-18",
         "source": "Bank for International Settlements",
         "url": "https://data.bis.org/topics/XRU",
         "attribution": "Source: BIS, US dollar exchange rates",
@@ -1476,7 +1476,7 @@
         "stale": false
       }
     },
-    "statsAsOf": "2026-12-17",
+    "statsAsOf": "2026-12-18",
     "statsSample": true
   },
   {
@@ -1505,7 +1505,7 @@
       "inflation": {
         "value": 30.1,
         "period": "2026-11",
-        "asOf": "2026-12-17",
+        "asOf": "2026-12-18",
         "source": "Eurostat",
         "url": "https://ec.europa.eu/eurostat/databrowser/view/prc_hicp_minr/default/table",
         "attribution": "Source: Eurostat. © European Union",
@@ -1515,7 +1515,7 @@
       "policyRate": {
         "value": 36.0,
         "period": "2026-11",
-        "asOf": "2026-12-17",
+        "asOf": "2026-12-18",
         "source": "Bank for International Settlements",
         "url": "https://data.bis.org/topics/CBPOL",
         "attribution": "Source: BIS, central bank policy rates",
@@ -1525,7 +1525,7 @@
       "unemployment": {
         "value": 8.4,
         "period": "2026-09",
-        "asOf": "2026-12-17",
+        "asOf": "2026-12-18",
         "source": "Eurostat",
         "url": "https://ec.europa.eu/eurostat/databrowser/view/une_rt_m/default/table",
         "attribution": "Source: Eurostat. © European Union",
@@ -1535,7 +1535,7 @@
       "fxYoY": {
         "value": -16.0,
         "period": "2026-11",
-        "asOf": "2026-12-17",
+        "asOf": "2026-12-18",
         "source": "European Central Bank",
         "url": "https://data.ecb.europa.eu/data/datasets/EXR",
         "attribution": "Source: ECB euro foreign exchange reference rates",
@@ -1543,7 +1543,7 @@
         "stale": false
       }
     },
-    "statsAsOf": "2026-12-17",
+    "statsAsOf": "2026-12-18",
     "statsSample": false
   },
   {
@@ -1572,7 +1572,7 @@
       "inflation": {
         "value": 6.3,
         "period": "2026-09",
-        "asOf": "2026-12-17",
+        "asOf": "2026-12-18",
         "source": "International Monetary Fund",
         "url": "https://data.imf.org/en/datasets/IMF.STA:CPI",
         "attribution": "Source: International Monetary Fund, Consumer Price Index",
@@ -1582,7 +1582,7 @@
       "policyRate": {
         "value": 14.0,
         "period": "2026-11",
-        "asOf": "2026-12-17",
+        "asOf": "2026-12-18",
         "source": "Bank for International Settlements",
         "url": "https://data.bis.org/topics/CBPOL",
         "attribution": "Source: BIS, central bank policy rates",
@@ -1592,7 +1592,7 @@
       "unemployment": {
         "value": 2.2,
         "period": "2025",
-        "asOf": "2026-12-17",
+        "asOf": "2026-12-18",
         "source": "IMF World Economic Outlook",
         "url": "https://www.imf.org/external/datamapper/LUR@WEO",
         "attribution": "Source: International Monetary Fund, World Economic Outlook",
@@ -1602,7 +1602,7 @@
       "fxYoY": {
         "value": -2.3,
         "period": "2026-11",
-        "asOf": "2026-12-17",
+        "asOf": "2026-12-18",
         "source": "Bank for International Settlements",
         "url": "https://data.bis.org/topics/XRU",
         "attribution": "Source: BIS, US dollar exchange rates",
@@ -1610,7 +1610,7 @@
         "stale": false
       }
     },
-    "statsAsOf": "2026-12-17",
+    "statsAsOf": "2026-12-18",
     "statsSample": false
   },
   {
@@ -1639,7 +1639,7 @@
       "inflation": {
         "value": 4.4,
         "period": "2026-11",
-        "asOf": "2026-12-17",
+        "asOf": "2026-12-18",
         "source": "Eurostat",
         "url": "https://ec.europa.eu/eurostat/databrowser/view/prc_hicp_minr/default/table",
         "attribution": "Source: Eurostat. © European Union",
@@ -1649,7 +1649,7 @@
       "policyRate": {
         "value": 2.5,
         "period": "2026-11",
-        "asOf": "2026-12-17",
+        "asOf": "2026-12-18",
         "source": "Bank for International Settlements",
         "url": "https://data.bis.org/topics/CBPOL",
         "attribution": "Source: BIS, central bank policy rates",
@@ -1660,7 +1660,7 @@
       "unemployment": {
         "value": 7.7,
         "period": "2026-10",
-        "asOf": "2026-12-17",
+        "asOf": "2026-12-18",
         "source": "Eurostat",
         "url": "https://ec.europa.eu/eurostat/databrowser/view/une_rt_m/default/table",
         "attribution": "Source: Eurostat. © European Union",
@@ -1670,7 +1670,7 @@
       "fxYoY": {
         "value": -4.3,
         "period": "2026-11",
-        "asOf": "2026-12-17",
+        "asOf": "2026-12-18",
         "source": "European Central Bank",
         "url": "https://data.ecb.europa.eu/data/datasets/EXR",
         "attribution": "Source: ECB euro foreign exchange reference rates",
@@ -1678,7 +1678,7 @@
         "stale": false
       }
     },
-    "statsAsOf": "2026-12-17",
+    "statsAsOf": "2026-12-18",
     "statsSample": false
   },
   {
@@ -1707,7 +1707,7 @@
       "inflation": {
         "value": 4.1,
         "period": "2026-11",
-        "asOf": "2026-12-17",
+        "asOf": "2026-12-18",
         "source": "Eurostat",
         "url": "https://ec.europa.eu/eurostat/databrowser/view/prc_hicp_minr/default/table",
         "attribution": "Source: Eurostat. © European Union",
@@ -1717,7 +1717,7 @@
       "policyRate": {
         "value": 2.5,
         "period": "2026-11",
-        "asOf": "2026-12-17",
+        "asOf": "2026-12-18",
         "source": "Bank for International Settlements",
         "url": "https://data.bis.org/topics/CBPOL",
         "attribution": "Source: BIS, central bank policy rates",
@@ -1728,7 +1728,7 @@
       "unemployment": {
         "value": 4.8,
         "period": "2026-10",
-        "asOf": "2026-12-17",
+        "asOf": "2026-12-18",
         "source": "Eurostat",
         "url": "https://ec.europa.eu/eurostat/databrowser/view/une_rt_m/default/table",
         "attribution": "Source: Eurostat. © European Union",
@@ -1738,7 +1738,7 @@
       "fxYoY": {
         "value": -4.3,
         "period": "2026-11",
-        "asOf": "2026-12-17",
+        "asOf": "2026-12-18",
         "source": "European Central Bank",
         "url": "https://data.ecb.europa.eu/data/datasets/EXR",
         "attribution": "Source: ECB euro foreign exchange reference rates",
@@ -1746,7 +1746,7 @@
         "stale": false
       }
     },
-    "statsAsOf": "2026-12-17",
+    "statsAsOf": "2026-12-18",
     "statsSample": false
   },
   {
@@ -1775,7 +1775,7 @@
       "inflation": {
         "value": 15.4,
         "period": "2026-08",
-        "asOf": "2026-12-17",
+        "asOf": "2026-12-18",
         "source": "International Monetary Fund",
         "url": "https://data.imf.org/en/datasets/IMF.STA:CPI",
         "attribution": "Source: International Monetary Fund, Consumer Price Index",
@@ -1795,7 +1795,7 @@
       "unemployment": {
         "value": 3.1,
         "period": "2025",
-        "asOf": "2026-12-17",
+        "asOf": "2026-12-18",
         "source": "World Bank",
         "url": "https://data.worldbank.org/indicator/SL.UEM.TOTL.ZS",
         "attribution": "Source: World Bank, World Development Indicators (CC BY 4.0)",
@@ -1805,7 +1805,7 @@
       "fxYoY": {
         "value": 9.0,
         "period": "2026-10",
-        "asOf": "2026-12-17",
+        "asOf": "2026-12-18",
         "source": "Bank for International Settlements",
         "url": "https://data.bis.org/topics/XRU",
         "attribution": "Source: BIS, US dollar exchange rates",
@@ -1813,7 +1813,7 @@
         "stale": false
       }
     },
-    "statsAsOf": "2026-12-17",
+    "statsAsOf": "2026-12-18",
     "statsSample": true
   },
   {
@@ -1842,7 +1842,7 @@
       "inflation": {
         "value": 5.2,
         "period": "2026-10",
-        "asOf": "2026-12-17",
+        "asOf": "2026-12-18",
         "source": "International Monetary Fund",
         "url": "https://data.imf.org/en/datasets/IMF.STA:CPI",
         "attribution": "Source: International Monetary Fund, Consumer Price Index",
@@ -1852,7 +1852,7 @@
       "policyRate": {
         "value": 7.25,
         "period": "2026-11",
-        "asOf": "2026-12-17",
+        "asOf": "2026-12-18",
         "source": "Bank for International Settlements",
         "url": "https://data.bis.org/topics/CBPOL",
         "attribution": "Source: BIS, central bank policy rates",
@@ -1862,7 +1862,7 @@
       "unemployment": {
         "value": 32.4,
         "period": "2025",
-        "asOf": "2026-12-17",
+        "asOf": "2026-12-18",
         "source": "IMF World Economic Outlook",
         "url": "https://www.imf.org/external/datamapper/LUR@WEO",
         "attribution": "Source: International Monetary Fund, World Economic Outlook",
@@ -1872,7 +1872,7 @@
       "fxYoY": {
         "value": 1.4,
         "period": "2026-11",
-        "asOf": "2026-12-17",
+        "asOf": "2026-12-18",
         "source": "European Central Bank",
         "url": "https://data.ecb.europa.eu/data/datasets/EXR",
         "attribution": "Source: ECB euro foreign exchange reference rates",
@@ -1880,7 +1880,7 @@
         "stale": false
       }
     },
-    "statsAsOf": "2026-12-17",
+    "statsAsOf": "2026-12-18",
     "statsSample": false
   },
   {
@@ -1909,7 +1909,7 @@
       "inflation": {
         "value": 12.7,
         "period": "2026-10",
-        "asOf": "2026-12-17",
+        "asOf": "2026-12-18",
         "source": "International Monetary Fund",
         "url": "https://data.imf.org/en/datasets/IMF.STA:CPI",
         "attribution": "Source: International Monetary Fund, Consumer Price Index",
@@ -1929,7 +1929,7 @@
       "unemployment": {
         "value": 7.3,
         "period": "2025",
-        "asOf": "2026-12-17",
+        "asOf": "2026-12-18",
         "source": "IMF World Economic Outlook",
         "url": "https://www.imf.org/external/datamapper/LUR@WEO",
         "attribution": "Source: International Monetary Fund, World Economic Outlook",
@@ -1939,7 +1939,7 @@
       "fxYoY": {
         "value": -3.7,
         "period": "2026-08",
-        "asOf": "2026-12-17",
+        "asOf": "2026-12-18",
         "source": "Bank for International Settlements",
         "url": "https://data.bis.org/topics/XRU",
         "attribution": "Source: BIS, US dollar exchange rates",
@@ -1947,7 +1947,7 @@
         "stale": false
       }
     },
-    "statsAsOf": "2026-12-17",
+    "statsAsOf": "2026-12-18",
     "statsSample": true
   },
   {
@@ -1976,7 +1976,7 @@
       "inflation": {
         "value": 6.8,
         "period": "2026-09",
-        "asOf": "2026-12-17",
+        "asOf": "2026-12-18",
         "source": "International Monetary Fund",
         "url": "https://data.imf.org/en/datasets/IMF.STA:CPI",
         "attribution": "Source: International Monetary Fund, Consumer Price Index",
@@ -1996,7 +1996,7 @@
       "unemployment": {
         "value": 5.4,
         "period": "2025",
-        "asOf": "2026-12-17",
+        "asOf": "2026-12-18",
         "source": "World Bank",
         "url": "https://data.worldbank.org/indicator/SL.UEM.TOTL.ZS",
         "attribution": "Source: World Bank, World Development Indicators (CC BY 4.0)",
@@ -2006,7 +2006,7 @@
       "fxYoY": {
         "value": -0.5,
         "period": "2026-10",
-        "asOf": "2026-12-17",
+        "asOf": "2026-12-18",
         "source": "Bank for International Settlements",
         "url": "https://data.bis.org/topics/XRU",
         "attribution": "Source: BIS, US dollar exchange rates",
@@ -2014,7 +2014,7 @@
         "stale": false
       }
     },
-    "statsAsOf": "2026-12-17",
+    "statsAsOf": "2026-12-18",
     "statsSample": true
   },
   {
@@ -2043,7 +2043,7 @@
       "inflation": {
         "value": 15.1,
         "period": "2026-08",
-        "asOf": "2026-12-17",
+        "asOf": "2026-12-18",
         "source": "International Monetary Fund",
         "url": "https://data.imf.org/en/datasets/IMF.STA:CPI",
         "attribution": "Source: International Monetary Fund, Consumer Price Index",
@@ -2063,7 +2063,7 @@
       "unemployment": {
         "value": 3.3,
         "period": "2025",
-        "asOf": "2026-12-17",
+        "asOf": "2026-12-18",
         "source": "World Bank",
         "url": "https://data.worldbank.org/indicator/SL.UEM.TOTL.ZS",
         "attribution": "Source: World Bank, World Development Indicators (CC BY 4.0)",
@@ -2081,7 +2081,7 @@
         "stale": false
       }
     },
-    "statsAsOf": "2026-12-17",
+    "statsAsOf": "2026-12-18",
     "statsSample": true
   },
   {
@@ -2110,7 +2110,7 @@
       "inflation": {
         "value": 5.4,
         "period": "2026-11",
-        "asOf": "2026-12-17",
+        "asOf": "2026-12-18",
         "source": "International Monetary Fund",
         "url": "https://data.imf.org/en/datasets/IMF.STA:CPI",
         "attribution": "Source: International Monetary Fund, Consumer Price Index",
@@ -2120,7 +2120,7 @@
       "policyRate": {
         "value": 14.0,
         "period": "2026-10",
-        "asOf": "2026-12-17",
+        "asOf": "2026-12-18",
         "source": "International Monetary Fund",
         "url": "https://data.imf.org/en/datasets/IMF.STA:MFS_IR",
         "attribution": "Source: International Monetary Fund, Monetary and Financial Statistics",
@@ -2130,7 +2130,7 @@
       "unemployment": {
         "value": 3.0,
         "period": "2025",
-        "asOf": "2026-12-17",
+        "asOf": "2026-12-18",
         "source": "World Bank",
         "url": "https://data.worldbank.org/indicator/SL.UEM.TOTL.ZS",
         "attribution": "Source: World Bank, World Development Indicators (CC BY 4.0)",
@@ -2148,7 +2148,7 @@
         "stale": false
       }
     },
-    "statsAsOf": "2026-12-17",
+    "statsAsOf": "2026-12-18",
     "statsSample": true
   },
   {
@@ -2177,7 +2177,7 @@
       "inflation": {
         "value": 0.5,
         "period": "2026-09",
-        "asOf": "2026-12-17",
+        "asOf": "2026-12-18",
         "source": "International Monetary Fund",
         "url": "https://data.imf.org/en/datasets/IMF.STA:CPI",
         "attribution": "Source: International Monetary Fund, Consumer Price Index",
@@ -2187,7 +2187,7 @@
       "policyRate": {
         "value": 2.25,
         "period": "2026-08",
-        "asOf": "2026-12-17",
+        "asOf": "2026-12-18",
         "source": "Bank for International Settlements",
         "url": "https://data.bis.org/topics/CBPOL",
         "attribution": "Source: BIS, central bank policy rates",
@@ -2197,7 +2197,7 @@
       "unemployment": {
         "value": 13.0,
         "period": "2025",
-        "asOf": "2026-12-17",
+        "asOf": "2026-12-18",
         "source": "IMF World Economic Outlook",
         "url": "https://www.imf.org/external/datamapper/LUR@WEO",
         "attribution": "Source: International Monetary Fund, World Economic Outlook",
@@ -2207,7 +2207,7 @@
       "fxYoY": {
         "value": -2.7,
         "period": "2026-08",
-        "asOf": "2026-12-17",
+        "asOf": "2026-12-18",
         "source": "Bank for International Settlements",
         "url": "https://data.bis.org/topics/XRU",
         "attribution": "Source: BIS, US dollar exchange rates",
@@ -2215,7 +2215,7 @@
         "stale": false
       }
     },
-    "statsAsOf": "2026-12-17",
+    "statsAsOf": "2026-12-18",
     "statsSample": false
   },
   {
@@ -2244,7 +2244,7 @@
       "inflation": {
         "value": 10.1,
         "period": "2026-09",
-        "asOf": "2026-12-17",
+        "asOf": "2026-12-18",
         "source": "International Monetary Fund",
         "url": "https://data.imf.org/en/datasets/IMF.STA:CPI",
         "attribution": "Source: International Monetary Fund, Consumer Price Index",
@@ -2264,7 +2264,7 @@
       "unemployment": {
         "value": 11.6,
         "period": "2025",
-        "asOf": "2026-12-17",
+        "asOf": "2026-12-18",
         "source": "World Bank",
         "url": "https://data.worldbank.org/indicator/SL.UEM.TOTL.ZS",
         "attribution": "Source: World Bank, World Development Indicators (CC BY 4.0)",
@@ -2274,7 +2274,7 @@
       "fxYoY": {
         "value": -4.5,
         "period": "2026-11",
-        "asOf": "2026-12-17",
+        "asOf": "2026-12-18",
         "source": "Bank for International Settlements",
         "url": "https://data.bis.org/topics/XRU",
         "attribution": "Source: BIS, US dollar exchange rates",
@@ -2282,7 +2282,7 @@
         "stale": false
       }
     },
-    "statsAsOf": "2026-12-17",
+    "statsAsOf": "2026-12-18",
     "statsSample": true
   },
   {
@@ -2311,7 +2311,7 @@
       "inflation": {
         "value": 8.2,
         "period": "2026-10",
-        "asOf": "2026-12-17",
+        "asOf": "2026-12-18",
         "source": "International Monetary Fund",
         "url": "https://data.imf.org/en/datasets/IMF.STA:CPI",
         "attribution": "Source: International Monetary Fund, Consumer Price Index",
@@ -2321,7 +2321,7 @@
       "policyRate": {
         "value": 14.75,
         "period": "2026-10",
-        "asOf": "2026-12-17",
+        "asOf": "2026-12-18",
         "source": "International Monetary Fund",
         "url": "https://data.imf.org/en/datasets/IMF.STA:MFS_IR",
         "attribution": "Source: International Monetary Fund, Monetary and Financial Statistics",
@@ -2331,7 +2331,7 @@
       "unemployment": {
         "value": 14.1,
         "period": "2025",
-        "asOf": "2026-12-17",
+        "asOf": "2026-12-18",
         "source": "World Bank",
         "url": "https://data.worldbank.org/indicator/SL.UEM.TOTL.ZS",
         "attribution": "Source: World Bank, World Development Indicators (CC BY 4.0)",
@@ -2341,7 +2341,7 @@
       "fxYoY": {
         "value": -0.1,
         "period": "2026-09",
-        "asOf": "2026-12-17",
+        "asOf": "2026-12-18",
         "source": "Bank for International Settlements",
         "url": "https://data.bis.org/topics/XRU",
         "attribution": "Source: BIS, US dollar exchange rates",
@@ -2349,7 +2349,7 @@
         "stale": false
       }
     },
-    "statsAsOf": "2026-12-17",
+    "statsAsOf": "2026-12-18",
     "statsSample": false
   },
   {
@@ -2378,7 +2378,7 @@
       "inflation": {
         "value": 4.2,
         "period": "2026-10",
-        "asOf": "2026-12-17",
+        "asOf": "2026-12-18",
         "source": "International Monetary Fund",
         "url": "https://data.imf.org/en/datasets/IMF.STA:CPI",
         "attribution": "Source: International Monetary Fund, Consumer Price Index",
@@ -2398,7 +2398,7 @@
       "unemployment": {
         "value": 1.6,
         "period": "2025",
-        "asOf": "2026-12-17",
+        "asOf": "2026-12-18",
         "source": "World Bank",
         "url": "https://data.worldbank.org/indicator/SL.UEM.TOTL.ZS",
         "attribution": "Source: World Bank, World Development Indicators (CC BY 4.0)",
@@ -2416,7 +2416,7 @@
         "stale": false
       }
     },
-    "statsAsOf": "2026-12-17",
+    "statsAsOf": "2026-12-18",
     "statsSample": true
   },
   {
@@ -2445,7 +2445,7 @@
       "inflation": {
         "value": 1.7,
         "period": "2026-10",
-        "asOf": "2026-12-17",
+        "asOf": "2026-12-18",
         "source": "International Monetary Fund",
         "url": "https://data.imf.org/en/datasets/IMF.STA:CPI",
         "attribution": "Source: International Monetary Fund, Consumer Price Index",
@@ -2455,7 +2455,7 @@
       "policyRate": {
         "value": 4.5,
         "period": "2026-11",
-        "asOf": "2026-12-17",
+        "asOf": "2026-12-18",
         "source": "Bank for International Settlements",
         "url": "https://data.bis.org/topics/CBPOL",
         "attribution": "Source: BIS, central bank policy rates",
@@ -2465,7 +2465,7 @@
       "unemployment": {
         "value": 3.2,
         "period": "2025",
-        "asOf": "2026-12-17",
+        "asOf": "2026-12-18",
         "source": "IMF World Economic Outlook",
         "url": "https://www.imf.org/external/datamapper/LUR@WEO",
         "attribution": "Source: International Monetary Fund, World Economic Outlook",
@@ -2475,7 +2475,7 @@
       "fxYoY": {
         "value": 0.0,
         "period": "2026-11",
-        "asOf": "2026-12-17",
+        "asOf": "2026-12-18",
         "source": "Bank for International Settlements",
         "url": "https://data.bis.org/topics/XRU",
         "attribution": "Source: BIS, US dollar exchange rates",
@@ -2483,7 +2483,7 @@
         "stale": false
       }
     },
-    "statsAsOf": "2026-12-17",
+    "statsAsOf": "2026-12-18",
     "statsSample": false
   },
   {
@@ -2512,7 +2512,7 @@
       "inflation": {
         "value": 1.3,
         "period": "2025",
-        "asOf": "2026-12-17",
+        "asOf": "2026-12-18",
         "source": "IMF World Economic Outlook",
         "url": "https://www.imf.org/external/datamapper/PCPIPCH@WEO",
         "attribution": "Source: International Monetary Fund, World Economic Outlook",
@@ -2532,7 +2532,7 @@
       "unemployment": {
         "value": 2.2,
         "period": "2025",
-        "asOf": "2026-12-17",
+        "asOf": "2026-12-18",
         "source": "World Bank",
         "url": "https://data.worldbank.org/indicator/SL.UEM.TOTL.ZS",
         "attribution": "Source: World Bank, World Development Indicators (CC BY 4.0)",
@@ -2542,7 +2542,7 @@
       "fxYoY": {
         "value": 0.0,
         "period": "2026-11",
-        "asOf": "2026-12-17",
+        "asOf": "2026-12-18",
         "source": "Bank for International Settlements",
         "url": "https://data.bis.org/topics/XRU",
         "attribution": "Source: BIS, US dollar exchange rates",
@@ -2550,7 +2550,7 @@
         "stale": false
       }
     },
-    "statsAsOf": "2026-12-17",
+    "statsAsOf": "2026-12-18",
     "statsSample": true
   },
   {
@@ -2579,7 +2579,7 @@
       "inflation": {
         "value": 1.4,
         "period": "2026-11",
-        "asOf": "2026-12-17",
+        "asOf": "2026-12-18",
         "source": "OECD",
         "url": "https://data-explorer.oecd.org/",
         "attribution": "Source: OECD Data Explorer (CC BY 4.0)",
@@ -2589,7 +2589,7 @@
       "policyRate": {
         "value": 3.25,
         "period": "2026-11",
-        "asOf": "2026-12-17",
+        "asOf": "2026-12-18",
         "source": "Bank for International Settlements",
         "url": "https://data.bis.org/topics/CBPOL",
         "attribution": "Source: BIS, central bank policy rates",
@@ -2599,7 +2599,7 @@
       "unemployment": {
         "value": 3.1,
         "period": "2026-10",
-        "asOf": "2026-12-17",
+        "asOf": "2026-12-18",
         "source": "OECD",
         "url": "https://data-explorer.oecd.org/",
         "attribution": "Source: OECD Data Explorer (CC BY 4.0)",
@@ -2609,7 +2609,7 @@
       "fxYoY": {
         "value": 0.3,
         "period": "2026-11",
-        "asOf": "2026-12-17",
+        "asOf": "2026-12-18",
         "source": "European Central Bank",
         "url": "https://data.ecb.europa.eu/data/datasets/EXR",
         "attribution": "Source: ECB euro foreign exchange reference rates",
@@ -2617,7 +2617,7 @@
         "stale": false
       }
     },
-    "statsAsOf": "2026-12-17",
+    "statsAsOf": "2026-12-18",
     "statsSample": false
   },
   {
@@ -2646,7 +2646,7 @@
       "inflation": {
         "value": 88.7,
         "period": "2026-10",
-        "asOf": "2026-12-17",
+        "asOf": "2026-12-18",
         "source": "International Monetary Fund",
         "url": "https://data.imf.org/en/datasets/IMF.STA:CPI",
         "attribution": "Source: International Monetary Fund, Consumer Price Index",
@@ -2666,7 +2666,7 @@
       "unemployment": {
         "value": 7.5,
         "period": "2025",
-        "asOf": "2026-12-17",
+        "asOf": "2026-12-18",
         "source": "IMF World Economic Outlook",
         "url": "https://www.imf.org/external/datamapper/LUR@WEO",
         "attribution": "Source: International Monetary Fund, World Economic Outlook",
@@ -2684,7 +2684,7 @@
         "stale": false
       }
     },
-    "statsAsOf": "2026-12-17",
+    "statsAsOf": "2026-12-18",
     "statsSample": true
   },
   {
@@ -2713,7 +2713,7 @@
       "inflation": {
         "value": 6.2,
         "period": "2026-10",
-        "asOf": "2026-12-17",
+        "asOf": "2026-12-18",
         "source": "International Monetary Fund",
         "url": "https://data.imf.org/en/datasets/IMF.STA:CPI",
         "attribution": "Source: International Monetary Fund, Consumer Price Index",
@@ -2733,7 +2733,7 @@
       "unemployment": {
         "value": 15.5,
         "period": "2025",
-        "asOf": "2026-12-17",
+        "asOf": "2026-12-18",
         "source": "World Bank",
         "url": "https://data.worldbank.org/indicator/SL.UEM.TOTL.ZS",
         "attribution": "Source: World Bank, World Development Indicators (CC BY 4.0)",
@@ -2751,7 +2751,7 @@
         "stale": false
       }
     },
-    "statsAsOf": "2026-12-17",
+    "statsAsOf": "2026-12-18",
     "statsSample": true
   },
   {
@@ -2780,7 +2780,7 @@
       "inflation": {
         "value": 9.7,
         "period": "2026-11",
-        "asOf": "2026-12-17",
+        "asOf": "2026-12-18",
         "source": "International Monetary Fund",
         "url": "https://data.imf.org/en/datasets/IMF.STA:CPI",
         "attribution": "Source: International Monetary Fund, Consumer Price Index",
@@ -2800,7 +2800,7 @@
       "unemployment": {
         "value": 7.1,
         "period": "2025",
-        "asOf": "2026-12-17",
+        "asOf": "2026-12-18",
         "source": "IMF World Economic Outlook",
         "url": "https://www.imf.org/external/datamapper/LUR@WEO",
         "attribution": "Source: International Monetary Fund, World Economic Outlook",
@@ -2810,7 +2810,7 @@
       "fxYoY": {
         "value": 1.6,
         "period": "2026-09",
-        "asOf": "2026-12-17",
+        "asOf": "2026-12-18",
         "source": "Bank for International Settlements",
         "url": "https://data.bis.org/topics/XRU",
         "attribution": "Source: BIS, US dollar exchange rates",
@@ -2818,7 +2818,7 @@
         "stale": false
       }
     },
-    "statsAsOf": "2026-12-17",
+    "statsAsOf": "2026-12-18",
     "statsSample": true
   },
   {
@@ -2847,7 +2847,7 @@
       "inflation": {
         "value": 9.2,
         "period": "2026-11",
-        "asOf": "2026-12-17",
+        "asOf": "2026-12-18",
         "source": "International Monetary Fund",
         "url": "https://data.imf.org/en/datasets/IMF.STA:CPI",
         "attribution": "Source: International Monetary Fund, Consumer Price Index",
@@ -2867,7 +2867,7 @@
       "unemployment": {
         "value": 4.6,
         "period": "2025",
-        "asOf": "2026-12-17",
+        "asOf": "2026-12-18",
         "source": "IMF World Economic Outlook",
         "url": "https://www.imf.org/external/datamapper/LUR@WEO",
         "attribution": "Source: International Monetary Fund, World Economic Outlook",
@@ -2877,7 +2877,7 @@
       "fxYoY": {
         "value": 19.8,
         "period": "2026-10",
-        "asOf": "2026-12-17",
+        "asOf": "2026-12-18",
         "source": "Bank for International Settlements",
         "url": "https://data.bis.org/topics/XRU",
         "attribution": "Source: BIS, US dollar exchange rates",
@@ -2885,7 +2885,7 @@
         "stale": false
       }
     },
-    "statsAsOf": "2026-12-17",
+    "statsAsOf": "2026-12-18",
     "statsSample": true
   },
   {
@@ -2914,7 +2914,7 @@
       "inflation": {
         "value": 0.6,
         "period": "2026-11",
-        "asOf": "2026-12-17",
+        "asOf": "2026-12-18",
         "source": "OECD",
         "url": "https://data-explorer.oecd.org/",
         "attribution": "Source: OECD Data Explorer (CC BY 4.0)",
@@ -2924,7 +2924,7 @@
       "policyRate": {
         "value": 3.0,
         "period": "2026-11",
-        "asOf": "2026-12-17",
+        "asOf": "2026-12-18",
         "source": "Bank for International Settlements",
         "url": "https://data.bis.org/topics/CBPOL",
         "attribution": "Source: BIS, central bank policy rates",
@@ -2934,7 +2934,7 @@
       "unemployment": {
         "value": 5.1,
         "period": "2025",
-        "asOf": "2026-12-17",
+        "asOf": "2026-12-18",
         "source": "IMF World Economic Outlook",
         "url": "https://www.imf.org/external/datamapper/LUR@WEO",
         "attribution": "Source: International Monetary Fund, World Economic Outlook",
@@ -2944,7 +2944,7 @@
       "fxYoY": {
         "value": 6.6,
         "period": "2026-11",
-        "asOf": "2026-12-17",
+        "asOf": "2026-12-18",
         "source": "European Central Bank",
         "url": "https://data.ecb.europa.eu/data/datasets/EXR",
         "attribution": "Source: ECB euro foreign exchange reference rates",
@@ -2952,7 +2952,7 @@
         "stale": false
       }
     },
-    "statsAsOf": "2026-12-17",
+    "statsAsOf": "2026-12-18",
     "statsSample": false
   },
   {
@@ -2981,7 +2981,7 @@
       "inflation": {
         "value": 6.1,
         "period": "2026-10",
-        "asOf": "2026-12-17",
+        "asOf": "2026-12-18",
         "source": "OECD",
         "url": "https://data-explorer.oecd.org/",
         "attribution": "Source: OECD Data Explorer (CC BY 4.0)",
@@ -2991,7 +2991,7 @@
       "policyRate": {
         "value": 5.25,
         "period": "2026-09",
-        "asOf": "2026-12-17",
+        "asOf": "2026-12-18",
         "source": "Bank for International Settlements",
         "url": "https://data.bis.org/topics/CBPOL",
         "attribution": "Source: BIS, central bank policy rates",
@@ -3001,7 +3001,7 @@
       "unemployment": {
         "value": 5.0,
         "period": "2025",
-        "asOf": "2026-12-17",
+        "asOf": "2026-12-18",
         "source": "IMF World Economic Outlook",
         "url": "https://www.imf.org/external/datamapper/LUR@WEO",
         "attribution": "Source: International Monetary Fund, World Economic Outlook",
@@ -3011,7 +3011,7 @@
       "fxYoY": {
         "value": -5.1,
         "period": "2026-11",
-        "asOf": "2026-12-17",
+        "asOf": "2026-12-18",
         "source": "European Central Bank",
         "url": "https://data.ecb.europa.eu/data/datasets/EXR",
         "attribution": "Source: ECB euro foreign exchange reference rates",
@@ -3019,7 +3019,7 @@
         "stale": false
       }
     },
-    "statsAsOf": "2026-12-17",
+    "statsAsOf": "2026-12-18",
     "statsSample": false
   },
   {
@@ -3048,7 +3048,7 @@
       "inflation": {
         "value": 2.2,
         "period": "2026-09",
-        "asOf": "2026-12-17",
+        "asOf": "2026-12-18",
         "source": "International Monetary Fund",
         "url": "https://data.imf.org/en/datasets/IMF.STA:CPI",
         "attribution": "Source: International Monetary Fund, Consumer Price Index",
@@ -3058,7 +3058,7 @@
       "policyRate": {
         "value": 1.25,
         "period": "2026-11",
-        "asOf": "2026-12-17",
+        "asOf": "2026-12-18",
         "source": "Bank for International Settlements",
         "url": "https://data.bis.org/topics/CBPOL",
         "attribution": "Source: BIS, central bank policy rates",
@@ -3068,7 +3068,7 @@
       "unemployment": {
         "value": 2.4,
         "period": "2026-10",
-        "asOf": "2026-12-17",
+        "asOf": "2026-12-18",
         "source": "OECD",
         "url": "https://data-explorer.oecd.org/",
         "attribution": "Source: OECD Data Explorer (CC BY 4.0)",
@@ -3078,7 +3078,7 @@
       "fxYoY": {
         "value": -2.4,
         "period": "2026-11",
-        "asOf": "2026-12-17",
+        "asOf": "2026-12-18",
         "source": "European Central Bank",
         "url": "https://data.ecb.europa.eu/data/datasets/EXR",
         "attribution": "Source: ECB euro foreign exchange reference rates",
@@ -3086,7 +3086,7 @@
         "stale": false
       }
     },
-    "statsAsOf": "2026-12-17",
+    "statsAsOf": "2026-12-18",
     "statsSample": false
   },
   {
@@ -3115,7 +3115,7 @@
       "inflation": {
         "value": 2.7,
         "period": "2026-11",
-        "asOf": "2026-12-17",
+        "asOf": "2026-12-18",
         "source": "OECD",
         "url": "https://data-explorer.oecd.org/",
         "attribution": "Source: OECD Data Explorer (CC BY 4.0)",
@@ -3125,7 +3125,7 @@
       "policyRate": {
         "value": 3.25,
         "period": "2026-11",
-        "asOf": "2026-12-17",
+        "asOf": "2026-12-18",
         "source": "Bank for International Settlements",
         "url": "https://data.bis.org/topics/CBPOL",
         "attribution": "Source: BIS, central bank policy rates",
@@ -3135,7 +3135,7 @@
       "unemployment": {
         "value": 2.5,
         "period": "2026-10",
-        "asOf": "2026-12-17",
+        "asOf": "2026-12-18",
         "source": "OECD",
         "url": "https://data-explorer.oecd.org/",
         "attribution": "Source: OECD Data Explorer (CC BY 4.0)",
@@ -3145,7 +3145,7 @@
       "fxYoY": {
         "value": 8.9,
         "period": "2026-11",
-        "asOf": "2026-12-17",
+        "asOf": "2026-12-18",
         "source": "European Central Bank",
         "url": "https://data.ecb.europa.eu/data/datasets/EXR",
         "attribution": "Source: ECB euro foreign exchange reference rates",
@@ -3153,7 +3153,7 @@
         "stale": false
       }
     },
-    "statsAsOf": "2026-12-17",
+    "statsAsOf": "2026-12-18",
     "statsSample": false
   },
   {
@@ -3182,7 +3182,7 @@
       "inflation": {
         "value": 3.0,
         "period": "2026-11",
-        "asOf": "2026-12-17",
+        "asOf": "2026-12-18",
         "source": "OECD",
         "url": "https://data-explorer.oecd.org/",
         "attribution": "Source: OECD Data Explorer (CC BY 4.0)",
@@ -3192,7 +3192,7 @@
       "policyRate": {
         "value": 6.0,
         "period": "2026-11",
-        "asOf": "2026-12-17",
+        "asOf": "2026-12-18",
         "source": "Bank for International Settlements",
         "url": "https://data.bis.org/topics/CBPOL",
         "attribution": "Source: BIS, central bank policy rates",
@@ -3202,7 +3202,7 @@
       "unemployment": {
         "value": 4.9,
         "period": "2025",
-        "asOf": "2026-12-17",
+        "asOf": "2026-12-18",
         "source": "IMF World Economic Outlook",
         "url": "https://www.imf.org/external/datamapper/LUR@WEO",
         "attribution": "Source: International Monetary Fund, World Economic Outlook",
@@ -3212,7 +3212,7 @@
       "fxYoY": {
         "value": -8.4,
         "period": "2026-11",
-        "asOf": "2026-12-17",
+        "asOf": "2026-12-18",
         "source": "European Central Bank",
         "url": "https://data.ecb.europa.eu/data/datasets/EXR",
         "attribution": "Source: ECB euro foreign exchange reference rates",
@@ -3220,7 +3220,7 @@
         "stale": false
       }
     },
-    "statsAsOf": "2026-12-17",
+    "statsAsOf": "2026-12-18",
     "statsSample": false
   },
   {
@@ -3249,7 +3249,7 @@
       "inflation": {
         "value": 7.8,
         "period": "2026-10",
-        "asOf": "2026-12-17",
+        "asOf": "2026-12-18",
         "source": "Bank for International Settlements",
         "url": "https://data.bis.org/topics/CPI",
         "attribution": "Source: BIS, consumer prices",
@@ -3259,7 +3259,7 @@
       "policyRate": {
         "value": 5.5,
         "period": "2026-11",
-        "asOf": "2026-12-17",
+        "asOf": "2026-12-18",
         "source": "Bank for International Settlements",
         "url": "https://data.bis.org/topics/CBPOL",
         "attribution": "Source: BIS, central bank policy rates",
@@ -3269,7 +3269,7 @@
       "unemployment": {
         "value": 4.2,
         "period": "2025",
-        "asOf": "2026-12-17",
+        "asOf": "2026-12-18",
         "source": "IMF World Economic Outlook",
         "url": "https://www.imf.org/external/datamapper/LUR@WEO",
         "attribution": "Source: International Monetary Fund, World Economic Outlook",
@@ -3279,7 +3279,7 @@
       "fxYoY": {
         "value": -7.4,
         "period": "2026-11",
-        "asOf": "2026-12-17",
+        "asOf": "2026-12-18",
         "source": "European Central Bank",
         "url": "https://data.ecb.europa.eu/data/datasets/EXR",
         "attribution": "Source: ECB euro foreign exchange reference rates",
@@ -3287,7 +3287,7 @@
         "stale": false
       }
     },
-    "statsAsOf": "2026-12-17",
+    "statsAsOf": "2026-12-18",
     "statsSample": false
   },
   {
@@ -3316,7 +3316,7 @@
       "inflation": {
         "value": 3.1,
         "period": "2026-11",
-        "asOf": "2026-12-17",
+        "asOf": "2026-12-18",
         "source": "International Monetary Fund",
         "url": "https://data.imf.org/en/datasets/IMF.STA:CPI",
         "attribution": "Source: International Monetary Fund, Consumer Price Index",
@@ -3336,7 +3336,7 @@
       "unemployment": {
         "value": 2.2,
         "period": "2025",
-        "asOf": "2026-12-17",
+        "asOf": "2026-12-18",
         "source": "IMF World Economic Outlook",
         "url": "https://www.imf.org/external/datamapper/LUR@WEO",
         "attribution": "Source: International Monetary Fund, World Economic Outlook",
@@ -3346,7 +3346,7 @@
       "fxYoY": {
         "value": -0.4,
         "period": "2026-07",
-        "asOf": "2026-12-17",
+        "asOf": "2026-12-18",
         "source": "Bank for International Settlements",
         "url": "https://data.bis.org/topics/XRU",
         "attribution": "Source: BIS, US dollar exchange rates",
@@ -3354,7 +3354,7 @@
         "stale": false
       }
     },
-    "statsAsOf": "2026-12-17",
+    "statsAsOf": "2026-12-18",
     "statsSample": true
   },
   {
@@ -3383,7 +3383,7 @@
       "inflation": {
         "value": 3.9,
         "period": "2026-10",
-        "asOf": "2026-12-17",
+        "asOf": "2026-12-18",
         "source": "Bank for International Settlements",
         "url": "https://data.bis.org/topics/CPI",
         "attribution": "Source: BIS, consumer prices",
@@ -3393,7 +3393,7 @@
       "policyRate": {
         "value": 1.0,
         "period": "2026-11",
-        "asOf": "2026-12-17",
+        "asOf": "2026-12-18",
         "source": "Bank for International Settlements",
         "url": "https://data.bis.org/topics/CBPOL",
         "attribution": "Source: BIS, central bank policy rates",
@@ -3403,7 +3403,7 @@
       "unemployment": {
         "value": 1.0,
         "period": "2025",
-        "asOf": "2026-12-17",
+        "asOf": "2026-12-18",
         "source": "IMF World Economic Outlook",
         "url": "https://www.imf.org/external/datamapper/LUR@WEO",
         "attribution": "Source: International Monetary Fund, World Economic Outlook",
@@ -3413,7 +3413,7 @@
       "fxYoY": {
         "value": -4.2,
         "period": "2026-11",
-        "asOf": "2026-12-17",
+        "asOf": "2026-12-18",
         "source": "European Central Bank",
         "url": "https://data.ecb.europa.eu/data/datasets/EXR",
         "attribution": "Source: ECB euro foreign exchange reference rates",
@@ -3421,7 +3421,7 @@
         "stale": false
       }
     },
-    "statsAsOf": "2026-12-17",
+    "statsAsOf": "2026-12-18",
     "statsSample": false
   },
   {
@@ -3450,7 +3450,7 @@
       "inflation": {
         "value": 8.3,
         "period": "2026-09",
-        "asOf": "2026-12-17",
+        "asOf": "2026-12-18",
         "source": "International Monetary Fund",
         "url": "https://data.imf.org/en/datasets/IMF.STA:CPI",
         "attribution": "Source: International Monetary Fund, Consumer Price Index",
@@ -3470,7 +3470,7 @@
       "unemployment": {
         "value": 3.8,
         "period": "2025",
-        "asOf": "2026-12-17",
+        "asOf": "2026-12-18",
         "source": "World Bank",
         "url": "https://data.worldbank.org/indicator/SL.UEM.TOTL.ZS",
         "attribution": "Source: World Bank, World Development Indicators (CC BY 4.0)",
@@ -3480,7 +3480,7 @@
       "fxYoY": {
         "value": -1.2,
         "period": "2026-10",
-        "asOf": "2026-12-17",
+        "asOf": "2026-12-18",
         "source": "Bank for International Settlements",
         "url": "https://data.bis.org/topics/XRU",
         "attribution": "Source: BIS, US dollar exchange rates",
@@ -3488,7 +3488,7 @@
         "stale": false
       }
     },
-    "statsAsOf": "2026-12-17",
+    "statsAsOf": "2026-12-18",
     "statsSample": true
   },
   {
@@ -3517,7 +3517,7 @@
       "inflation": {
         "value": 4.9,
         "period": "2026-10",
-        "asOf": "2026-12-17",
+        "asOf": "2026-12-18",
         "source": "OECD",
         "url": "https://data-explorer.oecd.org/",
         "attribution": "Source: OECD Data Explorer (CC BY 4.0)",
@@ -3527,7 +3527,7 @@
       "policyRate": {
         "value": 4.85,
         "period": "2026-11",
-        "asOf": "2026-12-17",
+        "asOf": "2026-12-18",
         "source": "Bank for International Settlements",
         "url": "https://data.bis.org/topics/CBPOL",
         "attribution": "Source: BIS, central bank policy rates",
@@ -3537,7 +3537,7 @@
       "unemployment": {
         "value": 4.9,
         "period": "2026-10",
-        "asOf": "2026-12-17",
+        "asOf": "2026-12-18",
         "source": "OECD",
         "url": "https://data-explorer.oecd.org/",
         "attribution": "Source: OECD Data Explorer (CC BY 4.0)",
@@ -3547,7 +3547,7 @@
       "fxYoY": {
         "value": 4.3,
         "period": "2026-11",
-        "asOf": "2026-12-17",
+        "asOf": "2026-12-18",
         "source": "European Central Bank",
         "url": "https://data.ecb.europa.eu/data/datasets/EXR",
         "attribution": "Source: ECB euro foreign exchange reference rates",
@@ -3555,7 +3555,7 @@
         "stale": false
       }
     },
-    "statsAsOf": "2026-12-17",
+    "statsAsOf": "2026-12-18",
     "statsSample": false
   },
   {
@@ -3584,7 +3584,7 @@
       "inflation": {
         "value": 3.7,
         "period": "2026-09",
-        "asOf": "2026-12-17",
+        "asOf": "2026-12-18",
         "source": "Bank for International Settlements",
         "url": "https://data.bis.org/topics/CPI",
         "attribution": "Source: BIS, consumer prices",
@@ -3594,7 +3594,7 @@
       "policyRate": {
         "value": 2.75,
         "period": "2026-11",
-        "asOf": "2026-12-17",
+        "asOf": "2026-12-18",
         "source": "Bank for International Settlements",
         "url": "https://data.bis.org/topics/CBPOL",
         "attribution": "Source: BIS, central bank policy rates",
@@ -3604,7 +3604,7 @@
       "unemployment": {
         "value": 5.3,
         "period": "2025",
-        "asOf": "2026-12-17",
+        "asOf": "2026-12-18",
         "source": "IMF World Economic Outlook",
         "url": "https://www.imf.org/external/datamapper/LUR@WEO",
         "attribution": "Source: International Monetary Fund, World Economic Outlook",
@@ -3614,7 +3614,7 @@
       "fxYoY": {
         "value": -2.1,
         "period": "2026-11",
-        "asOf": "2026-12-17",
+        "asOf": "2026-12-18",
         "source": "European Central Bank",
         "url": "https://data.ecb.europa.eu/data/datasets/EXR",
         "attribution": "Source: ECB euro foreign exchange reference rates",
@@ -3622,7 +3622,7 @@
         "stale": false
       }
     },
-    "statsAsOf": "2026-12-17",
+    "statsAsOf": "2026-12-18",
     "statsSample": false
   },
   {
@@ -3651,7 +3651,7 @@
       "inflation": {
         "value": 1.9,
         "period": "2026-10",
-        "asOf": "2026-12-17",
+        "asOf": "2026-12-18",
         "source": "International Monetary Fund",
         "url": "https://data.imf.org/en/datasets/IMF.STA:CPI",
         "attribution": "Source: International Monetary Fund, Consumer Price Index",
@@ -3661,7 +3661,7 @@
       "policyRate": {
         "value": 2.75,
         "period": "2026-11",
-        "asOf": "2026-12-17",
+        "asOf": "2026-12-18",
         "source": "Bank for International Settlements",
         "url": "https://data.bis.org/topics/CBPOL",
         "attribution": "Source: BIS, central bank policy rates",
@@ -3671,7 +3671,7 @@
       "unemployment": {
         "value": 3.0,
         "period": "2025",
-        "asOf": "2026-12-17",
+        "asOf": "2026-12-18",
         "source": "IMF World Economic Outlook",
         "url": "https://www.imf.org/external/datamapper/LUR@WEO",
         "attribution": "Source: International Monetary Fund, World Economic Outlook",
@@ -3681,7 +3681,7 @@
       "fxYoY": {
         "value": 1.5,
         "period": "2026-11",
-        "asOf": "2026-12-17",
+        "asOf": "2026-12-18",
         "source": "European Central Bank",
         "url": "https://data.ecb.europa.eu/data/datasets/EXR",
         "attribution": "Source: ECB euro foreign exchange reference rates",
@@ -3689,7 +3689,7 @@
         "stale": false
       }
     },
-    "statsAsOf": "2026-12-17",
+    "statsAsOf": "2026-12-18",
     "statsSample": false
   }
 ]
