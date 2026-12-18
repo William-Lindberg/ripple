@@ -6,7 +6,7 @@
 <title>Ripple: the news, explained for you</title>
 <script>
 /* theme before first paint: dark is the default, light is saved in localStorage */
-(function () { var t = 'dark'; try { t = localStorage.getItem('ripple-theme') === 'light' ? 'light' : 'dark'; } catch (e) {} document.documentElement.dataset.theme = t; document.documentElement.classList.add('loading', 'has-dev'); try { if (localStorage.getItem('ripple-motion') === 'off') document.documentElement.dataset.motion = 'off'; } catch (e) {} })();
+(function () { var t = 'dark'; try { t = localStorage.getItem('ripple-theme') === 'light' ? 'light' : 'dark'; } catch (e) {} document.documentElement.dataset.theme = t; document.documentElement.classList.add('loading'); try { if (localStorage.getItem('ripple-motion') === 'off') document.documentElement.dataset.motion = 'off'; } catch (e) {} })();
 </script>
 <meta name="description" content="The day's news in plain English, with what each story means for you. Economy, world, politics, tech, climate and health.">
 <meta property="og:title" content="Ripple: the news, explained for you">
@@ -150,8 +150,6 @@ a.chip:hover{border-color:var(--accent-line);color:var(--ink)}
 .pulse{position:relative;flex:none;width:8px;height:8px;border-radius:50%;background:var(--alert)}
 .pulse::after{content:"";position:absolute;inset:0;border-radius:50%;background:var(--alert);animation:pulse 2s var(--ease) infinite}
 @keyframes pulse{from{transform:scale(1);opacity:.6}to{transform:scale(2.6);opacity:0}}
-/* while the stories load, the bar's space is held so the page does not jump when it appears */
-html.loading .devbar{display:block}
 .devbar .ph{height:12px;width:min(420px,60%);border-radius:6px}
 @media(min-width:768px){.devbar .upd{display:inline}}
 @media(max-width:767px){.devbar .more{display:none}}
@@ -611,21 +609,17 @@ body{background:var(--bg)}
 .fp-sec{margin-top:24px}
 @media(min-width:1024px){.fp-sec{margin-top:32px}}
 /* 1. the night Earth and the slogan */
-.fp-sky{position:relative;isolation:isolate;overflow:hidden;background:#000;color:#f3f3f1;color-scheme:dark}
-.fp-sky .wrap{position:relative;padding-top:20px;padding-bottom:30px}
-.fp-sky h1{margin:0;max-width:8.2em;font:600 clamp(30px,8.6vw,38px)/1.04 var(--sans);letter-spacing:-.035em;color:#fff}
+.fp-sky .wrap{display:flex;flex-wrap:wrap;align-items:baseline;gap:2px 14px;padding-top:10px;padding-bottom:10px}
+.fp-sky h1{margin:0;font:600 15px/1.4 var(--sans);letter-spacing:-.01em;color:var(--ink)}
 .fp-sky h1:focus{outline:none}
-.fp-sky p{margin:12px 0 0;max-width:30ch;font:400 16px/1.45 var(--sans);color:#cfd1d4;text-shadow:0 1px 8px #000}
+.fp-ai{margin:0;font:400 13px/1.45 var(--sans);color:var(--soft)}
+.fp-ai a{color:var(--accent-text);font-weight:600;white-space:nowrap;text-underline-offset:3px}
+.fp-ai a:hover{text-decoration-thickness:2px}
 .fp-go{display:inline-flex;align-items:center;gap:12px;margin-top:16px;min-height:44px;font:600 16px/1.2 var(--sans);color:#fff;text-decoration:none}
 .fp-go:hover{text-decoration:underline;text-underline-offset:5px}
 .fp-go i{display:grid;place-items:center;flex:none;width:40px;height:40px;border-radius:50%;background:#f5c21b;color:#141414;font:700 18px/1 var(--sans)}
-@media(min-width:768px){
- .fp-sky .wrap{padding-top:34px;padding-bottom:54px}
- .fp-sky h1{font-size:clamp(44px,4.4vw,60px)}
- .fp-sky p{font-size:18px;max-width:36ch}
-}
 /* 2. prices with a small line each, sitting on the edge of the picture */
-.fp-strip{position:relative;z-index:2;margin-top:-34px;background:var(--fpcard);border:1px solid var(--fpline);border-radius:var(--r-md) var(--r-md) 0 0}
+.fp-strip{position:relative;z-index:2;background:var(--fpcard);border:1px solid var(--fpline);border-radius:var(--r-md) var(--r-md) 0 0}
 .fp-strip>div{display:flex;overflow-x:auto;scrollbar-width:none}
 .fp-strip>div::-webkit-scrollbar{display:none}
 .fp-tk{flex:1 0 auto;display:grid;grid-template-columns:64px auto;gap:0 12px;align-items:center;padding:12px 18px;border-left:1px solid var(--fpline);text-decoration:none;color:var(--ink)}
@@ -636,13 +630,12 @@ body{background:var(--bg)}
 .fp-tk .v{font:600 18px/1.25 var(--sans);font-variant-numeric:tabular-nums}
 .fp-tk .c{font:500 12px/1.3 var(--sans);color:var(--soft);white-space:nowrap}
 .fp-tk .up{color:var(--good);font-weight:600}.fp-tk .dn{color:var(--bad);font-weight:600}
-@media(min-width:768px){.fp-strip{margin-top:-52px}}
 /* 3. the lead story on a big photo, and the list beside it */
 .fp-front{display:grid;background:var(--fpcard);border:1px solid var(--fpline);border-top:0}
 .fp-lead{position:relative;isolation:isolate;display:flex;flex-direction:column;justify-content:flex-end;min-height:380px;background:#0a0a0b;color:#f3f3f1;color-scheme:dark;overflow:hidden}
 .fp-x>img{position:absolute;inset:0;z-index:-2;width:100%;height:100%;object-fit:cover}
 .fp-lead::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(to top,rgba(5,5,6,.96) 0%,rgba(5,5,6,.86) 38%,rgba(5,5,6,.2) 74%,rgba(5,5,6,.35) 100%)}
-.fp-lead .in{padding:84px 16px 20px}
+.fp-lead .in{padding:56px 16px 20px}
 .fp-pill{display:inline-block;padding:5px 9px;border-radius:3px;background:#f5c21b;color:#141414;font:700 11px/1.2 var(--sans);letter-spacing:.1em;text-transform:uppercase}
 .fp-lead h2{margin:14px 0 0;font:600 clamp(30px,8vw,36px)/1.08 var(--sans);letter-spacing:-.025em;text-wrap:balance;color:#fff}
 .fp-lead h2 a{color:inherit;text-decoration:none}
@@ -658,11 +651,12 @@ body{background:var(--bg)}
 .fp-rh .meta,.fp-rh a{font:500 13px/1.3 var(--sans)}
 .fp-rh a{color:var(--accent-text);text-decoration:none}.fp-rh a:hover{text-decoration:underline}
 .fp-rail ol{list-style:none;margin:0;padding:0;counter-reset:n}
-.fp-rail li{counter-increment:n;position:relative;display:grid;grid-template-columns:56px minmax(0,1fr) 34px;gap:12px;align-items:center;padding:12px 0;border-top:1px solid var(--fpline)}
+.fp-rail li{counter-increment:n;position:relative;display:grid;grid-template-columns:56px minmax(0,1fr) 34px;gap:12px;align-items:center;padding:10px 0;border-top:1px solid var(--fpline)}
 .fp-rail li a{font:600 15px/1.35 var(--sans);color:var(--ink);text-decoration:none}
 .fp-rail li a::before{content:"";position:absolute;inset:0}
 .fp-rail li a:hover{text-decoration:underline}
-.fp-rail li .meta{display:block;margin-top:3px;font-size:12px}
+.fp-rail li .meta{display:flex;flex-wrap:wrap;gap:0 10px;margin-top:3px;font-size:12px}
+.fp-rail li .src{margin:0;max-width:100%}
 .fp-rail li::after{content:counter(n);justify-self:end;font:700 32px/1 var(--sans);letter-spacing:-.04em;color:var(--line-2)}
 .fp-rail .more{padding-top:10px}
 @media(min-width:768px){.fp-lead{min-height:560px}.fp-lead .in{padding:140px 32px 28px}.fp-lead h2{font-size:46px}.fp-rail{padding:0 28px 22px}}
@@ -689,6 +683,10 @@ body{background:var(--bg)}
 .fp-t h3 a::before{content:"";position:absolute;inset:0;z-index:1}
 .fp-t p{margin:6px 0 0;font:400 14px/1.42 var(--sans);color:#d0d2d5;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
 .fp-t .mr{margin-top:7px;color:#c3c6ca;font-size:12px}
+.mr{display:flex;flex-wrap:wrap;align-items:center;gap:6px 10px}
+.src{display:block;margin-top:3px;font:500 12px/1.4 var(--sans);color:var(--soft);overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.fp-t .src,.fp-lead .src{color:#b4b7bb}
+.fp-lead .src{margin-top:10px;font-size:13px}
 .fp-t .tx::after{content:"\2192";position:absolute;right:16px;bottom:14px;font:500 18px/1 var(--sans);color:#f5c21b}
 .fp-t:hover h3 a,.fp-t:focus-within h3 a{text-decoration:underline;text-underline-offset:4px}
 @media(hover:hover) and (prefers-reduced-motion:no-preference){.fp-t:hover>.art{transform:scale(1.035)}}
@@ -773,12 +771,18 @@ body{background:var(--bg)}
 @media(min-width:1024px){.fp-tg{grid-template-columns:236px minmax(0,1fr);gap:36px}.fp-side{padding-top:8px}}
 @media(max-width:600px){#where-map .pin text{font-size:26px}#where-map .pin circle{r:11}}
 /* the drawn parts: the dotted world on top, and maps as the stories' pictures */
-.fp-sky{background:radial-gradient(60% 90% at 84% -12%,rgba(245,194,27,.16),transparent 70%),#070708}
-.fp-sky canvas{position:absolute;z-index:-1;right:0;top:0;width:100%;height:100%;opacity:.5;-webkit-mask-image:linear-gradient(90deg,rgba(0,0,0,.2),#000 60%);mask-image:linear-gradient(90deg,rgba(0,0,0,.2),#000 60%)}
-@media(min-width:768px){.fp-sky canvas{width:70%;opacity:1;-webkit-mask-image:linear-gradient(90deg,transparent,#000 42%);mask-image:linear-gradient(90deg,transparent,#000 42%)}}
 .fp-lead>.art,.fp-t>.art,.fp-npic>.art{position:absolute;inset:0;z-index:-2;aspect-ratio:auto;--art-bg:#0b0b0c;--art-land:#2b2c30;--c:#f5c21b}
 .fp-lead>.art svg,.fp-t>.art svg{filter:drop-shadow(0 0 20px rgba(245,194,27,.3))}
 .fp-npic{isolation:isolate}.fp-npic>.art{z-index:0}
+/* real photos (free licences, credit shown) take the place of the drawn map when a story has one */
+.fp-ph{position:absolute;inset:0;z-index:-2;width:100%;height:100%;object-fit:cover;background:#0b0b0c;transition:transform .4s}
+.fp-npic>.fp-ph{z-index:0}
+.fp-lead:has(>.fp-ph)::after{background:linear-gradient(to top,rgba(5,5,6,.96) 0%,rgba(5,5,6,.9) 40%,rgba(5,5,6,.55) 70%,rgba(5,5,6,.35) 100%)}
+@media(hover:hover) and (prefers-reduced-motion:no-preference){.fp-t:hover>.fp-ph{transform:scale(1.035)}}
+.fp-lead .fp-cr{position:absolute;top:14px;right:14px;z-index:1;max-width:calc(100% - 28px);margin:0;padding:4px 8px;border-radius:4px;background:rgba(5,5,6,.72);font:500 11px/1.3 var(--sans);color:#c9cbce;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.fp-lead .fp-cr a{color:inherit;text-underline-offset:2px}
+.fp-t .bar>span{flex:none}
+.fp-t .bar .pc{flex:0 1 auto;min-width:0;margin-left:auto;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;text-transform:none;letter-spacing:0;font-weight:500;color:#b4b7bb}
 .fp-t>.art .cap,.fp-npic .cap{display:none}
 .fp-lead>.art .cap{left:auto;right:14px;bottom:auto;top:14px}
 .fp-tk svg{color:light-dark(#9a7300,#f5c21b)}
@@ -796,8 +800,6 @@ body{background:var(--bg)}
  .fp-bento[data-n="3"],.fp-bento[data-n="4"]{grid-template-columns:repeat(2,minmax(0,1fr))}
  .fp-bento[data-n="1"] .fp-t:first-child,.fp-bento[data-n="2"] .fp-t:first-child,.fp-bento[data-n="4"] .fp-t:first-child{grid-row:auto}
 }
-.fp-sky h1{max-width:7.2em;text-wrap:balance}
-.fp-sky p{max-width:none}
 .fp-kp:empty{display:none}
 .fp-kp{margin-top:4px;padding-top:16px;border-top:1px solid var(--fpline)}
 .fp-kp h3{margin:0 0 10px;font:600 17px/1.25 var(--sans);letter-spacing:-.01em}
@@ -921,10 +923,9 @@ body{background:var(--bg)}
  <!-- ===== HOME ===== -->
  <div class="view" id="v-home">
   <section class="fp-sky" id="top" aria-labelledby="home-h">
-   <canvas id="sky" aria-hidden="true"></canvas>
    <div class="wrap">
     <h1 id="home-h" tabindex="-1" data-edit="home.slogan" data-edit-label="Big words at the top of the front page">Big news. Plain English.</h1>
-    <p data-edit="home.sloganText" data-edit-label="Text under the big words">The world's news, and what it means for your money.</p>
+    <p class="fp-ai">Written by AI from official sources and news reports. Every sentence is checked against them. <a href="#about">How it works</a></p>
    </div>
   </section>
 
@@ -1277,7 +1278,7 @@ function markNav(r) {
 
 /* ================= developing banner ================= */
 function renderDevBar() {
-  const bar = $('#devbar'), devs = D.developing.filter((a) => a !== FRONT[0]).sort((a, b) => stamp(b) - stamp(a));
+  const shown = FRONT.slice(0, afterList()), bar = $('#devbar'), devs = D.developing.filter((a) => !shown.includes(a)).sort((a, b) => stamp(b) - stamp(a));
   const key = devs.map((a) => a.id).sort().join('|');
   if (!devs.length || sstore.get('ripple-dev-dismissed') === key) { bar.hidden = true; bar.innerHTML = ''; document.documentElement.classList.remove('has-dev', 'loading'); return; }
   const a = devs[0], more = devs.length - 1;
@@ -1309,17 +1310,38 @@ function orderSections() {
   const score = { 'for-you': 80, politics: soon ? 85 : fresh ? 75 : 40, markets: big ? 72 : 30, topics: 50 };
   Object.keys(score).sort((p, q) => score[q] - score[p]).forEach((id) => { const el = $(`#${id}`); if (el) fy.parentElement.appendChild(el); });
 }
-const forLine = (a) => (a.impacts && a.impacts.length ? ['What it means for you', a.impacts[0]] : ['Why it matters', a.whyItMatters]);
-/* no story is shown twice: the first few go in the one-minute list, the next five are picture tiles, the rest are by topic */
-const smallEdition = () => FRONT.length < 4, inList = () => (FRONT.length >= 8 ? 5 : smallEdition() ? FRONT.length : 3);
-const inTiles = () => (smallEdition() ? FRONT.slice(1) : FRONT.slice(inList(), inList() + 5));
+const txt = (s) => (typeof s === 'string' ? s.trim() : '');
+const forLine = (a) => { const you = (a.impacts || []).map(txt).find(Boolean), why = txt(a.whyItMatters); return you ? ['What it means for you', you] : why ? ['Why it matters', why] : ['', '']; };
+/* "Sources: A, B +1": the names of the sources, each once, at most two */
+function srcLine(a) {
+  const names = (a.sources || []).map((s) => txt(s && (s.name || s.title))).filter((n, i, all) => n && all.findIndex((m) => m.toLowerCase() === n.toLowerCase()) === i);
+  return names.length ? `<span class="src">Sources: ${esc(names.slice(0, 2).join(', '))}${names.length > 2 ? ` +${names.length - 2}` : ''}</span>` : '';
+}
+/* a story's real photo, when it has one with a credit and a licence (the same test as the story page) */
+const photoOf = (a) => (a && a.image && a.image.src && a.image.credit && a.image.license ? a.image : null);
+const photoBy = (i) => { const m = /\bby (.+?) \/ /.exec(i.credit || ''); return txt(m ? m[1] : i.credit).replace(/^User:/i, ''); };
+function photoEl(a, sizes, lazy = true, alt = true) {
+  const i = photoOf(a); if (!i) return '';
+  return `<img class="fp-ph" src="${esc(i.src)}"${i.srcset ? ` srcset="${esc(i.srcset)}" sizes="${sizes}"` : ''}${i.width && i.height ? ` width="${+i.width}" height="${+i.height}"` : ''} alt="${alt ? esc(i.alt || i.caption || '') : ''}"${lazy ? ' loading="lazy"' : ' fetchpriority="high"'} decoding="async">`;
+}
+function photoCredit(a) {
+  const i = photoOf(a); if (!i) return '';
+  const link = (url, text) => (/^https:\/\//i.test(url || '') ? `<a href="${esc(url)}" rel="noopener">${esc(text)}</a>` : esc(text));
+  return `<p class="fp-cr">Photo: ${link(i.sourcePage, photoBy(i))} · ${link(i.licenseUrl, i.license)}</p>`;
+}
+/* the first screen shows each story once: the lead, then up to six others in the one-minute list.
+   The next five are picture tiles and the rest are by topic. When every story already fits in the list,
+   the tiles further down show the list's stories again, with a picture and a line of explanation */
+const smallEdition = () => FRONT.length < 4, afterList = () => 1 + Math.min(6, Math.max(0, FRONT.length - 1));
+const inTiles = () => { const rest = FRONT.slice(afterList(), afterList() + 5); return rest.length >= 2 ? rest : FRONT.slice(1, 6); };
 function renderLead() {
   const a = FRONT[0]; if (!a) return;
   const [lbl, line] = forLine(a);
-  $('#lead').innerHTML = `<div class="art skel" data-art="${esc(a.id)}" data-kind="hero" aria-hidden="true"></div><div class="in">
+  $('#lead').innerHTML = `${photoOf(a) ? photoEl(a, '(min-width:1024px) 860px, 100vw', false) + photoCredit(a) : `<div class="art skel" data-art="${esc(a.id)}" data-kind="hero" aria-hidden="true"></div>`}<div class="in">
     <span class="fp-pill">${esc(a.topic)}</span>
     <h2><a href="${pageOf(a.id)}">${esc(a.headline)}</a></h2>
-    <p class="fy">${line ? `<b>${lbl}:</b> ${esc(line)}` : esc(a.dek)}</p>
+    ${line ? `<p class="fy"><b>${lbl}:</b> ${esc(line)}</p>` : txt(a.dek) ? `<p class="dek">${esc(a.dek)}</p>` : ''}
+    ${srcLine(a)}
     <div class="row"><a class="fp-go" href="${pageOf(a.id)}"><i aria-hidden="true">&rarr;</i>Read the story</a><span>${esc(a.readMin)} min read · ${timeEl(a.publishedAt, ago(a.publishedAt))}</span>${a.developing ? DEV : ''}${NEWS.sample && !a.byHand ? '<span class="chip">Sample stories</span>' : ''}</div></div>`;
 }
 function sameLocalDay(iso) { const d = new Date(iso), n = new Date(); return d.getFullYear() === n.getFullYear() && d.getMonth() === n.getMonth() && d.getDate() === n.getDate(); }
@@ -1388,10 +1410,10 @@ function metaRow(a) {
   return `${timeEl(a.developing && a.updatedAt ? a.updatedAt : a.publishedAt, a.developing && a.updatedAt ? `Updated ${ago(a.updatedAt)}` : ago(a.publishedAt))}${a.developing ? DEV : ''}${read.has(a.id) ? `<span class="read-mark">${use('i-check')}Read</span>` : ''}`;
 }
 /* a picture tile: a thin bar on top says what it is, big words at the bottom, one line of explanation */
-const tile = (t) => `<article class="fp-t${t.id ? '' : ' help'}"${t.id ? ` data-id="${esc(t.id)}"` : ''}><div class="art${t.id ? ' skel' : ''}"${t.id ? ` data-art="${esc(t.id)}"` : ''} data-kind="tile" aria-hidden="true">${t.id ? '' : ringsArt(640, 400)}</div>
-  <div class="bar">${use(t.icon)}<span>${esc(t.bar)}</span></div>
-  <div class="tx"><h3><a href="${t.href}"${t.pay ? ' data-paycheck' : ''}>${esc(t.title)}</a></h3><p>${esc(t.text)}</p>${t.meta ? `<div class="mr meta">${t.meta}</div>` : ''}</div></article>`;
-const storyTile = (a) => tile({ id: a.id, bar: a.topic, icon: 'i-news', href: pageOf(a.id), title: a.headline, text: forLine(a)[1] || a.dek, meta: metaRow(a) });
+const tile = (t) => `<article class="fp-t${t.id ? '' : ' help'}"${t.id ? ` data-id="${esc(t.id)}"` : ''}>${t.photo || `<div class="art${t.id ? ' skel' : ''}"${t.id ? ` data-art="${esc(t.id)}"` : ''} data-kind="tile" aria-hidden="true">${t.id ? '' : ringsArt(640, 400)}</div>`}
+  <div class="bar">${use(t.icon)}<span>${esc(t.bar)}</span>${t.credit ? `<span class="pc">Photo: ${esc(t.credit)}</span>` : ''}</div>
+  <div class="tx"><h3><a href="${t.href}"${t.pay ? ' data-paycheck' : ''}>${esc(t.title)}</a></h3>${t.text ? `<p>${esc(t.text)}</p>` : ''}${t.meta ? `<div class="mr meta">${t.meta}</div>` : ''}${t.src || ''}</div></article>`;
+const storyTile = (a) => tile({ id: a.id, bar: a.topic, icon: 'i-news', href: pageOf(a.id), title: a.headline, text: forLine(a)[1] || txt(a.dek), meta: metaRow(a), src: srcLine(a), photo: photoEl(a, '(min-width:1024px) 560px, (min-width:640px) 50vw, 100vw'), credit: photoOf(a) ? photoBy(photoOf(a)) : '' });
 function helpTiles() {
   const iso = me ? me.iso_n3 : '840';
   return [
@@ -1420,35 +1442,35 @@ function renderProgress() {
   $('#end-upd').innerHTML = newest ? `Newest story: ${timeEl(newest, ago(newest))}.` : '';
   $('#end-h').textContent = all ? "You're up to date." : `That's ${fresh() ? "today's" : "this edition's"} essentials.`;
 }
-/* "Today in one minute": the most important stories, headline only, and then it ends */
+/* "Today in one minute": the next most important stories after the lead, headline only, and then it ends */
 function renderLatest() {
-  $('#latest-box').innerHTML = `<ol>${FRONT.slice(0, inList()).map((a) => `<li><div><a href="${pageOf(a.id)}">${esc(a.headline)}</a><span class="meta">${esc(a.topic)} · ${timeEl(a.publishedAt, ago(a.publishedAt))}</span></div></li>`).join('')}</ol>`;
+  $('#latest-box').innerHTML = `<ol>${FRONT.slice(1, afterList()).map((a) => `<li><div><a href="${pageOf(a.id)}">${esc(a.headline)}</a><span class="meta"><span>${esc(a.topic)} · ${timeEl(a.publishedAt, ago(a.publishedAt))}</span>${srcLine(a)}</span></div></li>`).join('')}</ol>`;
   const kp = smallEdition() && FRONT[0] ? (FRONT[0].keyPoints || []).slice(0, 3) : []; // room for the main story in short
   $('#rail-kp').innerHTML = kp.length ? `<h3>The main story in ${kp.length} points</h3><ul>${kp.map((p) => `<li>${esc(p)}</li>`).join('')}</ul>` : '';
 }
 function renderHighlights() {
   const mine = me ? me.iso_n3 : null, isMine = (a) => !!mine && (a.countries || []).includes(mine);
-  const list = FRONT.slice(1).filter((a) => a.impacts && a.impacts.length); // the lead's line is already at the top
+  const list = FRONT.slice(1).filter((a) => forLine(a)[0] === 'What it means for you'); // the lead's line is already at the top
   $('#hi3').hidden = smallEdition(); // the tiles just above already say it
-  $('#hi3').innerHTML = smallEdition() ? '' : [...list.filter(isMine), ...list.filter((a) => !isMine(a))].slice(0, 3).map((a) => `<div class="hitile"><p>${esc(a.impacts[0])}</p><p class="from">From: <a href="${pageOf(a.id)}">${esc(a.headline)}</a></p></div>`).join('');
+  $('#hi3').innerHTML = smallEdition() ? '' : [...list.filter(isMine), ...list.filter((a) => !isMine(a))].slice(0, 3).map((a) => `<div class="hitile"><p>${esc(forLine(a)[1])}</p><p class="from">From: <a href="${pageOf(a.id)}">${esc(a.headline)}</a></p></div>`).join('');
 }
 /* stories by topic: three at a time, with arrows. With only a few stories there is nothing to browse, so it is hidden
    and the menu's Topics button opens the list of all stories instead */
 let topicSel = 'All', topicPage = 0;
 const PER = 3;
 function renderTopics() {
-  const sec = $('#topics'); sec.hidden = FRONT.length < inList() + 5 + PER;
+  const sec = $('#topics'); sec.hidden = FRONT.length < afterList() + 5 + PER;
   $$('[data-menu="topics"],#tabbar [data-tab="topics"]').forEach((a) => a.setAttribute('href', sec.hidden ? '#search' : '#topics'));
   if (sec.hidden) return;
   const tabs = ['All', ...D.topics.filter((t) => FRONT.some((a) => a.topic === t))];
   if (!tabs.includes(topicSel)) topicSel = 'All';
   $('#ttabs').innerHTML = tabs.map((t) => `<button class="tab" type="button" role="tab" id="tab-${esc(tslug(t))}" aria-selected="${t === topicSel}" tabindex="${t === topicSel ? 0 : -1}" aria-controls="tpanel" data-t="${esc(t)}">${esc(t)}</button>`).join('');
-  const list = topicSel === 'All' ? FRONT.slice(inList() + 5) : FRONT.filter((a) => a.topic === topicSel), pages = Math.ceil(list.length / PER);
+  const list = topicSel === 'All' ? FRONT.slice(afterList() + 5) : FRONT.filter((a) => a.topic === topicSel), pages = Math.ceil(list.length / PER);
   topicPage = Math.min(Math.max(0, topicPage), pages - 1);
   const show = list.slice(topicPage * PER, topicPage * PER + PER), [back, fwd] = $$('#tarrows button');
   $('#tarrows').style.visibility = pages < 2 ? 'hidden' : ''; back.disabled = topicPage === 0; fwd.disabled = topicPage >= pages - 1;
   $('#tpanel').innerHTML = show.map((a) => `<article class="fp-n"><div><span class="kick">${esc(a.topic)}</span><h3><a href="${pageOf(a.id)}">${esc(a.headline)}</a></h3></div><span class="ar" aria-hidden="true">&rarr;</span></article>`).join('');
-  $('#tpic').innerHTML = `<div class="art skel" data-art="${esc(show[0].id)}"></div>`; fillArt($('#tpic'));
+  $('#tpic').innerHTML = photoEl(show[0], '(min-width:1024px) 240px, 100vw', true, false) || `<div class="art skel" data-art="${esc(show[0].id)}"></div>`; fillArt($('#tpic'));
   const see = $('#tsee');
   see.href = topicSel === 'All' ? '#search' : `#${tslug(topicSel)}`;
   see.innerHTML = `${topicSel === 'All' ? `See all ${ARTS.length} stories` : `See all ${esc(topicSel)} stories`} ${use('i-chev')}`;

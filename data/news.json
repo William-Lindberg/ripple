@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T11:28:25Z",
+  "updatedAt": "2026-12-18T13:14:27Z",
   "sample": false,
   "articles": [
     {
@@ -40,7 +40,7 @@
         }
       ],
       "readMin": 1,
-      "developing": true,
+      "developing": false,
       "publishedAt": "2026-12-18T11:28:25Z",
       "views": {
         "supporters": "The European Commission says TikTok's design draws people into using the app too much and puts the well-being of all users at serious risk. It says the company did not take reasonable and effective steps to reduce those risks.",
@@ -92,7 +92,23 @@
       },
       "imageAlt": "European Union flags flying outside the European Commission building in Brussels",
       "checkedBy": "ai",
-      "importance": 46
+      "importance": 46,
+      "image": {
+        "src": "img/20261218-eu-fines-tiktok-1-91-billion-euros-over-design-i-1600.jpg",
+        "width": 1600,
+        "srcset": "img/20261218-eu-fines-tiktok-1-91-billion-euros-over-design-i-1600.jpg 1600w, img/20261218-eu-fines-tiktok-1-91-billion-euros-over-design-i-800.jpg 800w",
+        "height": 1067,
+        "alt": "Berlaymont Gebäude mit EU-Flaggen in Brüssel",
+        "caption": "Illustrative image: Berlaymont building.",
+        "credit": "\"2022-05-12-Berlaymont building-8831\" by Superbass / Wikimedia Commons / CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0) / https://commons.wikimedia.org/wiki/File:2022-05-12-Berlaymont_building-8831.jpg",
+        "creditHtml": "&ldquo;<a href=\"https://commons.wikimedia.org/wiki/File:2022-05-12-Berlaymont_building-8831.jpg\" rel=\"noopener\">2022-05-12-Berlaymont building-8831</a>&rdquo; by <a href=\"https://commons.wikimedia.org/wiki/User:Superbass\" rel=\"noopener\">Superbass</a> / Wikimedia Commons / <a href=\"https://creativecommons.org/licenses/by-sa/4.0\" rel=\"license noopener\">CC BY-SA 4.0</a>",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "sourcePage": "https://commons.wikimedia.org/wiki/File:2022-05-12-Berlaymont_building-8831.jpg",
+        "provider": "commons",
+        "approved": true,
+        "auto": true
+      }
     },
     {
       "id": "20261218-un-warns-of-catastrophe-in-yemen-s-besieged-taiz",
@@ -120,7 +136,6 @@
         "Women and children are two-thirds of the casualties recorded by the UN human rights office."
       ],
       "impacts": [
-        "If you have family or friends in Taiz, travel and deliveries by road may be very difficult for them.",
         "If you live outside Yemen and have no ties there, this story has little direct effect on your daily life or money."
       ],
       "whyItMatters": "Renewed fighting has ended the relative calm that followed the 2022 truce, and UN aid partners say the risk of famine in Taiz persists.",
@@ -218,7 +233,7 @@
         }
       ],
       "readMin": 1,
-      "developing": true,
+      "developing": false,
       "publishedAt": "2026-12-18T11:28:25Z",
       "format": "breaking",
       "sections": [
@@ -264,7 +279,23 @@
       },
       "imageAlt": "High-voltage electricity pylons and power lines crossing open land under a clear sky",
       "checkedBy": "ai",
-      "importance": 68
+      "importance": 68,
+      "image": {
+        "src": "img/20261218-nigeria-s-national-power-grid-fails-twice-within-1600.jpg",
+        "width": 1600,
+        "srcset": "img/20261218-nigeria-s-national-power-grid-fails-twice-within-1600.jpg 1600w, img/20261218-nigeria-s-national-power-grid-fails-twice-within-800.jpg 800w",
+        "height": 1068,
+        "alt": "An overhead electricity line with a sunset in the background",
+        "caption": "Illustrative image: An overhead electricity line with a sunset in the background.",
+        "credit": "\"An overhead electricity line with a sunset in the background\" by Shixart1985 / Wikimedia Commons / CC BY 2.0 (https://creativecommons.org/licenses/by/2.0) / https://commons.wikimedia.org/wiki/File:An_overhead_electricity_line_with_a_sunset_in_the_background.jpg",
+        "creditHtml": "&ldquo;<a href=\"https://commons.wikimedia.org/wiki/File:An_overhead_electricity_line_with_a_sunset_in_the_background.jpg\" rel=\"noopener\">An overhead electricity line with a sunset in the background</a>&rdquo; by <a href=\"https://commons.wikimedia.org/wiki/User:Shixart1985\" rel=\"noopener\">Shixart1985</a> / Wikimedia Commons / <a href=\"https://creativecommons.org/licenses/by/2.0\" rel=\"license noopener\">CC BY 2.0</a>",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+        "sourcePage": "https://commons.wikimedia.org/wiki/File:An_overhead_electricity_line_with_a_sunset_in_the_background.jpg",
+        "provider": "commons",
+        "approved": true,
+        "auto": true
+      }
     },
     {
       "id": "20261217-bank-of-england-keeps-interest-rate-at-4-after-a",
@@ -359,7 +390,23 @@
       },
       "imageAlt": "The stone front of the Bank of England building in the City of London",
       "checkedBy": "ai",
-      "importance": 53
+      "importance": 53,
+      "image": {
+        "src": "img/20261217-bank-of-england-keeps-interest-rate-at-4-after-a-1600.jpg",
+        "width": 1600,
+        "srcset": "img/20261217-bank-of-england-keeps-interest-rate-at-4-after-a-1600.jpg 1600w, img/20261217-bank-of-england-keeps-interest-rate-at-4-after-a-800.jpg 800w",
+        "height": 942,
+        "alt": "The Bank of England building viewed Lombard Street.",
+        "caption": "Illustrative image: The Bank of England building viewed Lombard Street.",
+        "credit": "\"Bank of England Building, London, UK - Diliff\" by Diliff / Wikimedia Commons / CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0) / https://commons.wikimedia.org/wiki/File:Bank_of_England_Building,_London,_UK_-_Diliff.jpg",
+        "creditHtml": "&ldquo;<a href=\"https://commons.wikimedia.org/wiki/File:Bank_of_England_Building,_London,_UK_-_Diliff.jpg\" rel=\"noopener\">Bank of England Building, London, UK - Diliff</a>&rdquo; by <a href=\"https://commons.wikimedia.org/wiki/User:Diliff\" rel=\"noopener\">Diliff</a> / Wikimedia Commons / <a href=\"https://creativecommons.org/licenses/by-sa/3.0\" rel=\"license noopener\">CC BY-SA 3.0</a>",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "sourcePage": "https://commons.wikimedia.org/wiki/File:Bank_of_England_Building,_London,_UK_-_Diliff.jpg",
+        "provider": "commons",
+        "approved": true,
+        "auto": true
+      }
     },
     {
       "id": "20261216-around-seven-million-households-in-england-need",
@@ -400,7 +447,7 @@
         }
       ],
       "readMin": 3,
-      "developing": true,
+      "developing": false,
       "publishedAt": "2026-12-16T19:41:15Z",
       "format": "breaking",
       "sections": [
@@ -453,7 +500,23 @@
       },
       "imageAlt": "A household energy bill and an envelope lying on a doormat inside a front door",
       "checkedBy": "person",
-      "importance": 58
+      "importance": 58,
+      "image": {
+        "src": "img/20261216-around-seven-million-households-in-england-need-1600.jpg",
+        "width": 1600,
+        "srcset": "img/20261216-around-seven-million-households-in-england-need-1600.jpg 1600w, img/20261216-around-seven-million-households-in-england-need-800.jpg 800w",
+        "height": 885,
+        "alt": "The City of London viewed from the balcony at City Hall .",
+        "caption": "Illustrative image: The City of London viewed from the balcony at City Hall.",
+        "credit": "\"City of London skyline from London City Hall - Sept 2015 - Crop Aligned\" by User:Colin and Kim Hansen / Wikimedia Commons / CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0) / https://commons.wikimedia.org/wiki/File:City_of_London_skyline_from_London_City_Hall_-_Sept_2015_-_Crop_Aligned.jpg",
+        "creditHtml": "&ldquo;<a href=\"https://commons.wikimedia.org/wiki/File:City_of_London_skyline_from_London_City_Hall_-_Sept_2015_-_Crop_Aligned.jpg\" rel=\"noopener\">City of London skyline from London City Hall - Sept 2015 - Crop Aligned</a>&rdquo; by <a href=\"https://commons.wikimedia.org/wiki/User:Colin\" rel=\"noopener\">User:Colin and Kim Hansen</a> / Wikimedia Commons / <a href=\"https://creativecommons.org/licenses/by-sa/4.0\" rel=\"license noopener\">CC BY-SA 4.0</a>",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "sourcePage": "https://commons.wikimedia.org/wiki/File:City_of_London_skyline_from_London_City_Hall_-_Sept_2015_-_Crop_Aligned.jpg",
+        "provider": "commons",
+        "approved": true,
+        "auto": true
+      }
     }
   ],
   "markets": [
