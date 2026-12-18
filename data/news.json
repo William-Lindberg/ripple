@@ -91,7 +91,8 @@
         ]
       },
       "imageAlt": "European Union flags flying outside the European Commission building in Brussels",
-      "checkedBy": "ai"
+      "checkedBy": "ai",
+      "importance": 46
     },
     {
       "id": "20261218-un-warns-of-catastrophe-in-yemen-s-besieged-taiz",
@@ -179,7 +180,8 @@
         ]
       },
       "imageAlt": "Map of Yemen showing the city of Taiz, the capital Sana'a and the city of Aden",
-      "checkedBy": "ai"
+      "checkedBy": "ai",
+      "importance": 90
     },
     {
       "id": "20261218-nigeria-s-national-power-grid-fails-twice-within",
@@ -261,7 +263,8 @@
         ]
       },
       "imageAlt": "High-voltage electricity pylons and power lines crossing open land under a clear sky",
-      "checkedBy": "ai"
+      "checkedBy": "ai",
+      "importance": 68
     },
     {
       "id": "20261217-bank-of-england-keeps-interest-rate-at-4-after-a",
@@ -355,7 +358,8 @@
         ]
       },
       "imageAlt": "The stone front of the Bank of England building in the City of London",
-      "checkedBy": "ai"
+      "checkedBy": "ai",
+      "importance": 53
     },
     {
       "id": "20261216-around-seven-million-households-in-england-need",
@@ -448,7 +452,8 @@
         ]
       },
       "imageAlt": "A household energy bill and an envelope lying on a doormat inside a front door",
-      "checkedBy": "person"
+      "checkedBy": "person",
+      "importance": 58
     }
   ],
   "markets": [
@@ -1570,5 +1575,6 @@
     }
   ],
   "marketsSample": false,
-  "marketsUpdatedAt": "2026-12-18T11:13:43+00:00"
+  "marketsUpdatedAt": "2026-12-18T11:13:43+00:00",
+  "rankedAt": "2026-12-18T12:23:52Z"
 }
