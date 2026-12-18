@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T11:14:12Z",
+  "updatedAt": "2026-12-18T11:59:17Z",
   "source": "Wikipedia: national electoral calendar",
   "license": "CC BY-SA 4.0",
   "sourceUrl": "https://en.wikipedia.org/wiki/2027_national_electoral_calendar",
@@ -9,10 +9,10 @@
       "country": "Serbia",
       "iso": "688",
       "date": "2026-12-27",
-      "status": "expected",
+      "status": "set",
       "office": "President",
       "article": "https://en.wikipedia.org/wiki/2026_Serbian_presidential_election",
-      "ref": "",
+      "ref": "https://vreme.com/vesti/aleksandar-vucic-ostavka-kada-ce-biti-predsednicki-izbori-srbija/",
       "card": {
         "what": "Voters choose the president of Serbia, who serves a five-year term.",
         "how": [
@@ -134,10 +134,10 @@
       "country": "Micronesia",
       "iso": "583",
       "date": "2027-03-02",
-      "status": "expected",
+      "status": "set",
       "office": "Parliament",
       "article": "https://en.wikipedia.org/wiki/2027_Micronesian_general_election",
-      "ref": "",
+      "ref": "https://www.fsmned.fm/news.htm",
       "card": {
         "what": "Voters choose members of Congress, the national parliament, which has 14 members.",
         "how": [
@@ -151,10 +151,10 @@
       "country": "Estonia",
       "iso": "233",
       "date": "2027-03-07",
-      "status": "expected",
+      "status": "set",
       "office": "Parliament",
       "article": "https://en.wikipedia.org/wiki/Next_Estonian_parliamentary_election",
-      "ref": "",
+      "ref": "https://president.ee/uudised/24-riigikogu-korraliste-valimiste-valjakuulutamine",
       "card": {
         "what": "Voters choose all 101 members of the Riigikogu, Estonia's parliament.",
         "how": [
@@ -321,10 +321,10 @@
       "country": "Argentina",
       "iso": "032",
       "date": "2027-10-24",
-      "status": "expected",
+      "status": "set",
       "office": "President, Senate and Chamber of Deputies",
       "article": "https://en.wikipedia.org/wiki/2027_Argentine_general_election",
-      "ref": ""
+      "ref": "https://www.infobae.com/politica/2021/11/14/cuando-se-vota-para-presidente-en-argentina/"
     },
     {
       "id": "switzerland-2027-swiss-federal-election",

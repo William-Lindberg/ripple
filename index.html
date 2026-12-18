@@ -289,6 +289,7 @@ main{display:block;min-height:70vh}
 .wide .bar{height:3px;border-radius:2px;background:var(--surface-2);margin-top:8px;overflow:hidden}
 .wide .bar i{display:block;height:100%;background:color-mix(in srgb,var(--accent) 60%,transparent)}
 .wide .meta{margin-top:4px}
+#for-you .tools{margin-top:22px}
 .tools{display:grid;gap:16px;grid-template-columns:minmax(0,1fr);align-items:start}
 @media(min-width:768px){.tools{grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}}
 .tool{display:grid;gap:12px;padding:20px;background:var(--surface);border:1px solid var(--line);border-radius:var(--r-md);align-content:start}
@@ -492,14 +493,13 @@ dialog.sheet .in{padding-bottom:calc(24px + env(safe-area-inset-bottom,0px))}
 dialog.sheet .in>.btn{position:sticky;bottom:calc(12px + env(safe-area-inset-bottom,0px));z-index:1;box-shadow:0 -14px 22px 10px light-dark(#ffffff,#091016)}
 .toast{position:fixed;left:50%;bottom:24px;z-index:60;transform:translate(-50%,20px);padding:12px 20px;border-radius:999px;background:var(--glass-strong);-webkit-backdrop-filter:var(--glass-blur);backdrop-filter:var(--glass-blur);border:1px solid var(--glass-border);box-shadow:var(--shadow);font:600 14px/1 var(--sans);color:var(--ink);opacity:0;pointer-events:none;transition:opacity .2s,transform .2s var(--ease)}
 .toast.on{opacity:1;transform:translate(-50%,0)}
-.tabbar{display:none}
+.tabbar{display:none!important}
 @media(max-width:767px){
- .tabbar{position:fixed;z-index:30;left:50%;transform:translateX(-50%);bottom:calc(10px + env(safe-area-inset-bottom,0px));display:flex;gap:2px;padding:5px;border-radius:999px;width:min(420px,calc(100% - 24px));background:var(--glass);-webkit-backdrop-filter:var(--glass-blur);backdrop-filter:var(--glass-blur);border:1px solid var(--glass-border);box-shadow:var(--shadow),0 1px 0 var(--glass-edge) inset}
+ .tabbar-old{position:fixed;z-index:30;left:50%;transform:translateX(-50%);bottom:calc(10px + env(safe-area-inset-bottom,0px));display:flex;gap:2px;padding:5px;border-radius:999px;width:min(420px,calc(100% - 24px));background:var(--glass);-webkit-backdrop-filter:var(--glass-blur);backdrop-filter:var(--glass-blur);border:1px solid var(--glass-border);box-shadow:var(--shadow),0 1px 0 var(--glass-edge) inset}
  .tabbar a{flex:1;display:grid;justify-items:center;align-content:center;gap:3px;min-height:48px;padding:4px;border-radius:999px;text-decoration:none;font:600 11px/1.1 var(--sans);color:var(--soft)}
  .tabbar svg{width:22px;height:22px}
  .tabbar a[aria-current=page]{color:var(--accent-text);background:var(--accent-soft)}
- body{padding-bottom:calc(80px + env(safe-area-inset-bottom,0px))}
- .toast{bottom:calc(84px + env(safe-area-inset-bottom,0px))}
+ body{padding-bottom:env(safe-area-inset-bottom,0px)}
 }
 
 /* ===== view transitions and preferences ===== */
@@ -590,8 +590,8 @@ body{background:var(--bg)}
 /* the dark top area (always dark, like a night sky) */
 @media(min-width:1280px){.hlead h2{font-size:60px!important;font-weight:600!important;line-height:1.02!important}}
 /* panels: each part of the page sits in a thin-bordered box with its title on top */
-#for-you,#make-sense{background:var(--surface);border:1px solid var(--line);border-radius:var(--r-lg);padding:18px 18px 22px}
-@media(min-width:768px){#for-you,#make-sense{padding:22px 28px 28px}}
+#for-you{background:var(--surface);border:1px solid var(--line);border-radius:var(--r-lg);padding:18px 18px 22px}
+@media(min-width:768px){#for-you{padding:22px 28px 28px}}
 .sh{border-bottom:1px solid var(--line);padding-bottom:14px;margin-bottom:18px}
 .sh h2{font-size:clamp(22px,2.4vw,30px)!important;font-weight:500!important}
 .latest{background:transparent;border:0;padding:0}
@@ -946,6 +946,23 @@ body{background:var(--bg)}
     <h3 class="subh" id="fc-h">Your money forecast</h3>
     <div class="fc" id="fc"><div class="skel" style="height:220px;grid-column:1/-1"></div></div>
     <details class="fp-more"><summary>Where these figures come from</summary><p class="based" id="based"></p></details>
+    <div class="tools" id="make-sense">
+      <div class="tool" id="paycheck">
+       <h3 data-edit="home.pay" data-edit-label="Title of the pay check">Is your pay keeping up with prices?</h3>
+       <div class="fields">
+        <label class="field"><span id="paylbl">Monthly take-home pay</span><input id="pay" type="text" inputmode="decimal" autocomplete="off" placeholder="e.g. 2500"></label>
+        <label class="field">Your raise this year, %<input id="raise" type="text" inputmode="decimal" autocomplete="off" placeholder="e.g. 3"></label>
+       </div>
+       <p class="answer" id="ans" aria-live="polite">Type your pay to see.</p>
+       <div class="bars2" id="bars2"></div>
+       <p class="meta" id="note"></p>
+      </div>
+      <div class="tool" id="words">
+       <h3 data-edit="home.words" data-edit-label="Title of the word list">Words you hear on the news</h3>
+       <div class="terms" id="terms"></div>
+       <div class="def" id="def" aria-live="polite"></div>
+      </div>
+     </div>
    </section>
 
    <section class="fp-sec phome" id="politics" aria-label="Laws and elections" hidden>
@@ -982,28 +999,6 @@ body{background:var(--bg)}
    </div>
   </section>
 
-  <div class="wrap">
-    <section class="sec" id="make-sense" aria-labelledby="ms-h">
-     <div class="sh"><h2 id="ms-h" tabindex="-1" data-edit="home.sense" data-edit-label="Title of this part">Make sense of it</h2></div>
-     <div class="tools">
-      <div class="tool" id="paycheck">
-       <h3 data-edit="home.pay" data-edit-label="Title of the pay check">Is your pay keeping up with prices?</h3>
-       <div class="fields">
-        <label class="field"><span id="paylbl">Monthly take-home pay</span><input id="pay" type="text" inputmode="decimal" autocomplete="off" placeholder="e.g. 2500"></label>
-        <label class="field">Your raise this year, %<input id="raise" type="text" inputmode="decimal" autocomplete="off" placeholder="e.g. 3"></label>
-       </div>
-       <p class="answer" id="ans" aria-live="polite">Type your pay to see.</p>
-       <div class="bars2" id="bars2"></div>
-       <p class="meta" id="note"></p>
-      </div>
-      <div class="tool" id="words">
-       <h3 data-edit="home.words" data-edit-label="Title of the word list">Words you hear on the news</h3>
-       <div class="terms" id="terms"></div>
-       <div class="def" id="def" aria-live="polite"></div>
-      </div>
-     </div>
-    </section>
-  </div>
   <section class="end" id="end" aria-label="End of this edition">
    <div class="wrap"><h2 id="end-h">That's this edition's essentials.</h2><p data-edit="home.end" data-edit-label="Last line of the front page">New stories go up only after they pass our fact-check.</p><p class="meta" id="end-upd"></p></div>
   </section>
@@ -1034,7 +1029,7 @@ body{background:var(--bg)}
  </div>
 </footer>
 
-<nav class="tabbar" id="tabbar" aria-label="Quick links">
+<nav class="tabbar" id="tabbar" aria-label="Quick links" hidden>
  <a href="#top" data-tab="home"><svg aria-hidden="true"><use href="#i-home"/></svg>Home</a>
  <a href="#topics" data-tab="topics"><svg aria-hidden="true"><use href="#i-grid"/></svg>Topics</a>
  <a href="#search" data-tab="search"><svg aria-hidden="true"><use href="#i-search"/></svg>Search</a>
@@ -1380,7 +1375,7 @@ function helpTiles() {
   ].map(tile);
 }
 function renderTop() {
-  const tiles = [...inTiles().map(storyTile), ...helpTiles()].slice(0, 5); // helpful links fill up a small edition
+  const own = inTiles().map(storyTile), tiles = own.length >= 2 ? own : [...own, ...helpTiles()].slice(0, 3); // links only when stories are few
   const g = $('#tgrid'); g.innerHTML = tiles.join(''); g.dataset.n = String(tiles.length);
   $('#top-stories').hidden = !tiles.length;
   renderProgress(); fillArt(g);
@@ -1520,7 +1515,7 @@ function renderMarkets() {
   const mkSample = NEWS.marketsSample ?? NEWS.sample;
   MK = (NEWS.markets || []).filter((m) => !(m.sample ?? mkSample) && m.value).slice(0, 4);
   const charts = MK.filter(hasHistory);
-  $('#ticker').hidden = !MK.length;
+  $('#ticker').hidden = true; // the chart further down shows the same prices
   $('#ticker-in').innerHTML = MK.map((m) => `<a class="fp-tk" href="#markets" data-mk="${esc(m.id)}">${hasHistory(m) ? sparkSvg(m.history) : '<i></i>'}<span class="l">${esc(m.label)}</span><span class="v">${esc(m.value)}</span><span class="c">${m.stale ? 'Not updated' : mkChange(m)}</span></a>`).join('');
   $('#markets').hidden = !charts.length; if (!charts.length) return;
   const own = { GBP: 'eur_gbp' }[me && me.currency] || 'eur_usd';
@@ -1913,13 +1908,13 @@ function renderCountry(iso) {
   const used = new Set();
   $('#v-country').innerHTML = `<div class="cpage">
     <a class="back" href="#top" data-back>${use('i-chev')}Back</a>
-    <div><span class="kick">Country</span><h1 tabindex="-1" id="view-h">${esc(name)}</h1><p class="meta" style="margin-top:6px">${plural(list.length, 'story', 'stories')} in this edition</p></div>
+    <div><span class="kick">Country</span><h1 tabindex="-1" id="view-h">${esc(name)}</h1><p class="meta" style="margin-top:6px">${list.length ? `${plural(list.length, 'story', 'stories')} in the news now` : 'Not in the news right now'}</p></div>
     ${c ? `${c.briefAsOf ? `<div class="moodcard"><span class="kick">Main money story · ${esc(c.topic)}</span><h2>${esc(c.headline)}</h2><p>${linkTerms(c.summary, used)}</p><span class="mood ${moodKey(c.mood)}"><i aria-hidden="true"></i>${esc(moodOf(c.mood)[0])}</span>${c.moodReason ? `<p class="meta" style="font-size:15px">${esc(c.moodReason)}</p>` : ''}${c.briefAsOf ? `<p class="meta" style="font-size:13px">Briefing updated ${esc(String(c.briefAsOf).slice(0, 10))}${c.briefStale ? ' · may be out of date' : ''}${(c.briefSources || []).length ? ` · Sources: ${[...new Set(c.briefSources.map((x) => x.type === 'story' ? `<a href="${pageOf(x.id)}">${esc(x.headline || 'our story')}</a>` : x.url ? `<a href="${esc(x.url)}" rel="noopener" target="_blank">${esc(x.source || 'source')}</a>` : esc(x.source || '')))].filter(Boolean).slice(0, 6).join(', ')}` : ''}</p>` : ''}</div>` : ''}
       ${c.briefAsOf && c.impacts && c.impacts.length ? `<div class="you"><span class="t">${mine ? 'What it means for you' : `What it means for people in ${esc(where(c))}`}</span><ul>${c.impacts.map((x) => `<li>${esc(x)}</li>`).join('')}</ul></div>` : ''}
       <div><h2 class="subh" style="margin-top:8px">${esc(c.name)} at a glance${figSample(c) ? ' <span class="chip">Some sample figures</span>' : ''}</h2><div class="fc">${forecast(c).map((f) => `<div class="wx">${wIcon(f.ic)}<span class="k">${f.k}</span><span class="w">${f.w}</span><span class="m">${f.m}</span><span class="n">${esc(f.n)}</span></div>`).join('')}</div><p class="meta cred">${figSources(c)}</p></div>
       ${countryMoney(c, mine)}
       <div>${mine ? '<p class="meta">This is your country.</p>' : `<button class="btn ghost" type="button" data-setme="${esc(iso)}">I live in ${esc(where(c))}</button>`}</div>` : ''}
-    ${list.length ? `<section><h2 class="subh">Stories about ${esc(c ? where(c) : name)}</h2><ol class="res">${list.map((a) => resultRow(a, [])).join('')}</ol></section>` : '<p class="meta">No stories about this country in this edition.</p>'}
+    ${list.length ? `<section><h2 class="subh">Stories about ${esc(c ? where(c) : name)}</h2><ol class="res">${list.map((a) => resultRow(a, [])).join('')}</ol></section>` : ''}
     ${countryPolitics(iso)}
     ${c && COUNTRIES.some((x) => x !== c && x.region === c.region) ? `<section><h2 class="subh">More countries in ${esc(rname(c.region))}</h2><div class="cchips">${COUNTRIES.filter((x) => x !== c && x.region === c.region).map((x) => `<a class="cchip" href="#country-${esc(x.iso_n3)}">${esc(x.name)}</a>`).join('')}</div></section>` : ''}
     ${relC.size ? `<section><h2 class="subh">Countries in the same stories</h2><div class="cchips">${[...relC.entries()].sort((a, b) => b[1] - a[1] || countryName(a[0]).localeCompare(countryName(b[0]))).map(([x, n]) => `<a class="cchip" href="#country-${esc(x)}">${esc(countryName(x))} <b>· ${n}</b></a>`).join('')}</div></section>` : ''}
