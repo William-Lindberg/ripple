@@ -358,24 +358,20 @@
     {
       "id": "us10y",
       "label": "US 10-year government loan rate",
-      "value": "4.90%",
-      "change": 1.2,
+      "value": "4.99%",
+      "change": 1.8,
       "changePeriod": "day",
       "note": "US long-term borrowing dearer; mortgage rates may edge up",
       "term": "Bond yield",
-      "asOf": "2026-12-16",
-      "prev": 4.84,
-      "prevAsOf": "2026-12-15",
+      "asOf": "2026-12-17",
+      "prev": 4.9,
+      "prevAsOf": "2026-12-16",
       "source": "US Treasury (daily par yield curve)",
       "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve",
       "license": "Public domain (US government work)",
       "sample": false,
       "stale": false,
       "history": [
-        [
-          "2026-09-04",
-          4.78
-        ],
         [
           "2026-09-08",
           4.8
@@ -651,9 +647,13 @@
         [
           "2026-12-16",
           4.9
+        ],
+        [
+          "2026-12-17",
+          4.99
         ]
       ],
-      "changePoints": 0.06
+      "changePoints": 0.09
     },
     {
       "id": "eur_usd",
@@ -1297,5 +1297,5 @@
     }
   ],
   "marketsSample": false,
-  "marketsUpdatedAt": "2026-12-17T16:51:17+00:00"
+  "marketsUpdatedAt": "2026-12-18T11:13:43+00:00"
 }
