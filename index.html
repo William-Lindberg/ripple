@@ -294,6 +294,11 @@ main{display:block;min-height:70vh}
 @media(min-width:768px){.tools{grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}}
 .tool{display:grid;gap:12px;padding:20px;background:var(--surface);border:1px solid var(--line);border-radius:var(--r-md);align-content:start}
 .tool h3{font:600 19px/1.3 var(--sans)}
+details.tool{gap:0}details.tool[open]{gap:12px}
+.tool>summary{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:44px;cursor:pointer;list-style:none}
+.tool>summary::-webkit-details-marker{display:none}
+.tool>summary::after{content:"+";flex:none;font:500 24px/1 var(--sans);color:var(--accent-text)}
+.tool[open]>summary::after{content:"\2212"}
 .fields{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:12px}
 .field{display:grid;gap:6px;font:600 13px/1.3 var(--sans);color:var(--soft);align-content:end}
 .field input{min-height:48px;border:1px solid var(--line-2);border-radius:var(--r-sm);background:var(--surface-2);padding:0 14px;font:600 18px/1 var(--sans);color:var(--ink);width:100%}
@@ -607,16 +612,16 @@ body{background:var(--bg)}
 @media(min-width:1024px){.fp-sec{margin-top:32px}}
 /* 1. the night Earth and the slogan */
 .fp-sky{position:relative;isolation:isolate;overflow:hidden;background:#000;color:#f3f3f1;color-scheme:dark}
-.fp-sky .wrap{position:relative;padding-top:26px;padding-bottom:52px}
-.fp-sky h1{margin:0;max-width:8.2em;font:600 clamp(36px,10vw,44px)/1.02 var(--sans);letter-spacing:-.035em;color:#fff}
+.fp-sky .wrap{position:relative;padding-top:20px;padding-bottom:30px}
+.fp-sky h1{margin:0;max-width:8.2em;font:600 clamp(30px,8.6vw,38px)/1.04 var(--sans);letter-spacing:-.035em;color:#fff}
 .fp-sky h1:focus{outline:none}
 .fp-sky p{margin:12px 0 0;max-width:30ch;font:400 16px/1.45 var(--sans);color:#cfd1d4;text-shadow:0 1px 8px #000}
 .fp-go{display:inline-flex;align-items:center;gap:12px;margin-top:16px;min-height:44px;font:600 16px/1.2 var(--sans);color:#fff;text-decoration:none}
 .fp-go:hover{text-decoration:underline;text-underline-offset:5px}
 .fp-go i{display:grid;place-items:center;flex:none;width:40px;height:40px;border-radius:50%;background:#f5c21b;color:#141414;font:700 18px/1 var(--sans)}
 @media(min-width:768px){
- .fp-sky .wrap{padding-top:44px;padding-bottom:84px}
- .fp-sky h1{font-size:clamp(52px,5.4vw,72px)}
+ .fp-sky .wrap{padding-top:34px;padding-bottom:54px}
+ .fp-sky h1{font-size:clamp(44px,4.4vw,60px)}
  .fp-sky p{font-size:18px;max-width:36ch}
 }
 /* 2. prices with a small line each, sitting on the edge of the picture */
@@ -634,10 +639,10 @@ body{background:var(--bg)}
 @media(min-width:768px){.fp-strip{margin-top:-52px}}
 /* 3. the lead story on a big photo, and the list beside it */
 .fp-front{display:grid;background:var(--fpcard);border:1px solid var(--fpline);border-top:0}
-.fp-lead{position:relative;isolation:isolate;display:flex;flex-direction:column;justify-content:flex-end;min-height:460px;background:#0a0a0b;color:#f3f3f1;color-scheme:dark;overflow:hidden}
+.fp-lead{position:relative;isolation:isolate;display:flex;flex-direction:column;justify-content:flex-end;min-height:380px;background:#0a0a0b;color:#f3f3f1;color-scheme:dark;overflow:hidden}
 .fp-x>img{position:absolute;inset:0;z-index:-2;width:100%;height:100%;object-fit:cover}
 .fp-lead::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(to top,rgba(5,5,6,.96) 0%,rgba(5,5,6,.86) 38%,rgba(5,5,6,.2) 74%,rgba(5,5,6,.35) 100%)}
-.fp-lead .in{padding:120px 16px 20px}
+.fp-lead .in{padding:84px 16px 20px}
 .fp-pill{display:inline-block;padding:5px 9px;border-radius:3px;background:#f5c21b;color:#141414;font:700 11px/1.2 var(--sans);letter-spacing:.1em;text-transform:uppercase}
 .fp-lead h2{margin:14px 0 0;font:600 clamp(30px,8vw,36px)/1.08 var(--sans);letter-spacing:-.025em;text-wrap:balance;color:#fff}
 .fp-lead h2 a{color:inherit;text-decoration:none}
@@ -947,8 +952,8 @@ body{background:var(--bg)}
     <div class="fc" id="fc"><div class="skel" style="height:220px;grid-column:1/-1"></div></div>
     <details class="fp-more"><summary>Where these figures come from</summary><p class="based" id="based"></p></details>
     <div class="tools" id="make-sense">
-      <div class="tool" id="paycheck">
-       <h3 data-edit="home.pay" data-edit-label="Title of the pay check">Is your pay keeping up with prices?</h3>
+      <details class="tool" id="paycheck">
+       <summary><h3 data-edit="home.pay" data-edit-label="Title of the pay check">Is your pay keeping up with prices?</h3></summary>
        <div class="fields">
         <label class="field"><span id="paylbl">Monthly take-home pay</span><input id="pay" type="text" inputmode="decimal" autocomplete="off" placeholder="e.g. 2500"></label>
         <label class="field">Your raise this year, %<input id="raise" type="text" inputmode="decimal" autocomplete="off" placeholder="e.g. 3"></label>
@@ -956,12 +961,12 @@ body{background:var(--bg)}
        <p class="answer" id="ans" aria-live="polite">Type your pay to see.</p>
        <div class="bars2" id="bars2"></div>
        <p class="meta" id="note"></p>
-      </div>
-      <div class="tool" id="words">
-       <h3 data-edit="home.words" data-edit-label="Title of the word list">Words you hear on the news</h3>
+      </details>
+      <details class="tool" id="words">
+       <summary><h3 data-edit="home.words" data-edit-label="Title of the word list">Words you hear on the news</h3></summary>
        <div class="terms" id="terms"></div>
        <div class="def" id="def" aria-live="polite"></div>
-      </div>
+      </details>
      </div>
    </section>
 
@@ -1388,7 +1393,7 @@ function refreshReadMarks() {
 function renderProgress() {
   const five = FRONT.slice(0, 5); if (!five.length) return;
   const n = five.filter((a) => read.has(a.id)).length, all = n === five.length;
-  $('#prog').innerHTML = all ? `<span class="prog done">${use('i-check')} You're up to date</span>` : `<span class="prog"><span class="bar" aria-hidden="true"><i style="width:${(n / five.length) * 100}%"></i></span>${n} of ${five.length} read</span>`;
+  $('#prog').innerHTML = all ? `<span class="prog done">${use('i-check')} You're up to date</span>` : '';
   const newest = FRONT.reduce((m, a) => (a.publishedAt > m ? a.publishedAt : m), '');
   $('#end-upd').innerHTML = newest ? `Newest story: ${timeEl(newest, ago(newest))}.` : '';
   $('#end-h').textContent = all ? "You're up to date." : `That's ${fresh() ? "today's" : "this edition's"} essentials.`;
@@ -1487,7 +1492,7 @@ function setCountry(id, auto = false) {
   me = c; guessed = auto;
   if (!auto) store.set('ripple-country', id);
   $('#cty-nav').value = id; $('#cty-fy').value = id;
-  $('#fy-meta').innerHTML = guessed ? `We guessed ${esc(c.name)} · <button class="link" type="button" data-ok>That's right</button> · <button class="link" type="button" data-chg>Change</button>` : `Showing ${esc(c.name)} · <button class="link" type="button" data-chg>Change</button>`;
+  $('#fy-meta').innerHTML = ''; // the country list below is the one place to choose
   $('#fc-h').textContent = `Your money forecast for ${where(c)}`;
   $('#fc').innerHTML = forecast(c).map((f) => `<button class="wx" type="button" data-measure="${f.k}">${wIcon(f.ic)}<span class="k">${f.k}</span><span class="w">${f.w}</span><span class="m">${f.m}</span><span class="n">${esc(f.n)}</span><span class="lm">What this means ›</span></button>`).join('');
   $('#based').innerHTML = figSources(c);
@@ -2096,6 +2101,8 @@ function route() {
     // scroll + focus
     if (r.v === 'home') {
       if (r.sec) {
+        if (r.sec === 'make-sense') $('#paycheck').open = true;
+        if (r.sec === 'words') $('#words').open = true;
         const el = document.getElementById(r.sec);
         requestAnimationFrame(() => { el.scrollIntoView({ behavior: prev.v === 'home' ? motion() : 'auto', block: 'start' }); const h = el.querySelector('h2[tabindex]'); if (h && booted) h.focus({ preventScroll: true }); });
       } else if (prev.v !== 'home' && prev.v !== 'boot' && !clickedTop) {
