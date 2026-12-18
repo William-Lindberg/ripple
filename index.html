@@ -1265,7 +1265,7 @@ const BG = (() => {
 
 /* ================= nav ================= */
 /* the menu is always the same, whatever stories are in the edition */
-const MENU = [['top', 'Top stories'], ['for-you', 'Your money'], ['topics', 'Topics'], ['laws', 'Laws & elections'], ['countries', 'Countries'], ['about', 'How it works']];
+const MENU = [['top', 'Top stories'], ['topics', 'Topics'], ['laws', 'Laws & elections'], ['countries', 'Countries']];
 function renderNav() {
   const links = MENU.map(([h, t]) => `<a class="cat" href="#${h}" data-menu="${h}">${t}</a>`).join('');
   ['#cats1', '#cats2', '#cats3'].forEach((s) => { $(s).innerHTML = links; });
