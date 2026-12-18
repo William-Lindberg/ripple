@@ -614,6 +614,8 @@ body{background:var(--bg)}
 .fp-sky h1:focus{outline:none}
 .fp-ai{margin:0;font:400 13px/1.45 var(--sans);color:var(--soft)}
 .fp-ai a{color:var(--accent-text);font-weight:600;white-space:nowrap;text-underline-offset:3px}
+.lt-foot{margin:14px 0 0;font:400 13px/1.5 var(--sans);color:var(--soft)}
+.lt-foot a{color:var(--accent-text);font-weight:600;text-underline-offset:3px}
 .fp-ai a:hover{text-decoration-thickness:2px}
 .fp-go{display:inline-flex;align-items:center;gap:12px;margin-top:16px;min-height:44px;font:600 16px/1.2 var(--sans);color:#fff;text-decoration:none}
 .fp-go:hover{text-decoration:underline;text-underline-offset:5px}
@@ -925,7 +927,7 @@ body{background:var(--bg)}
   <section class="fp-sky" id="top" aria-labelledby="home-h">
    <div class="wrap">
     <h1 id="home-h" tabindex="-1" data-edit="home.slogan" data-edit-label="Big words at the top of the front page">Big news. Plain English.</h1>
-    <p class="fp-ai">Written by AI from official sources and news reports. Every sentence is checked against them. <a href="#about">How it works</a></p>
+    <p class="fp-ai">Written and fact-checked by AI, using official sources and news reports. <a href="#about">How it works</a></p>
    </div>
   </section>
 
@@ -1311,11 +1313,13 @@ function orderSections() {
   Object.keys(score).sort((p, q) => score[q] - score[p]).forEach((id) => { const el = $(`#${id}`); if (el) fy.parentElement.appendChild(el); });
 }
 const txt = (s) => (typeof s === 'string' ? s.trim() : '');
-const forLine = (a) => { const you = (a.impacts || []).map(txt).find(Boolean), why = txt(a.whyItMatters); return you ? ['What it means for you', you] : why ? ['Why it matters', why] : ['', '']; };
+/* "Why it matters" lines that only say a story hardly touches the reader are left off the homepage (they stay in the story) */
+const NO_EFFECT = /\b(little|no|not much)( direct)? (effect|impact)\b|\bwon'?t affect\b|\bdoes not affect\b/i;
+const forLine = (a) => { const you = (a.impacts || []).map(txt).find((s) => s && !NO_EFFECT.test(s)), why = txt(a.whyItMatters); return you ? ['What it means for you', you] : why && !NO_EFFECT.test(why) ? ['Why it matters', why] : ['', '']; };
 /* "Sources: A, B +1": the names of the sources, each once, at most two */
 function srcLine(a) {
   const names = (a.sources || []).map((s) => txt(s && (s.name || s.title))).filter((n, i, all) => n && all.findIndex((m) => m.toLowerCase() === n.toLowerCase()) === i);
-  return names.length ? `<span class="src">Sources: ${esc(names.slice(0, 2).join(', '))}${names.length > 2 ? ` +${names.length - 2}` : ''}</span>` : '';
+  return names.length ? `<span class="src">${names.length > 1 ? 'Sources' : 'Source'}: ${esc(names.slice(0, 2).join(', '))}${names.length > 2 ? ` +${names.length - 2}` : ''}</span>` : '';
 }
 /* a story's real photo, when it has one with a credit and a licence (the same test as the story page) */
 const photoOf = (a) => (a && a.image && a.image.src && a.image.credit && a.image.license ? a.image : null);
@@ -1444,7 +1448,9 @@ function renderProgress() {
 }
 /* "Today in one minute": the next most important stories after the lead, headline only, and then it ends */
 function renderLatest() {
-  $('#latest-box').innerHTML = `<ol>${FRONT.slice(1, afterList()).map((a) => `<li><div><a href="${pageOf(a.id)}">${esc(a.headline)}</a><span class="meta"><span>${esc(a.topic)} · ${timeEl(a.publishedAt, ago(a.publishedAt))}</span>${srcLine(a)}</span></div></li>`).join('')}</ol>`;
+  const upd = NEWS && NEWS.updatedAt ? new Date(NEWS.updatedAt) : null;
+  const when = upd && !isNaN(upd) ? `Updated ${timeEl(NEWS.updatedAt, upd.toLocaleTimeString([], { hour: '2-digit', minute: '2-digit' }))} · ` : '';
+  $('#latest-box').innerHTML = `<ol>${FRONT.slice(1, afterList()).map((a) => `<li><div><a href="${pageOf(a.id)}">${esc(a.headline)}</a><span class="meta"><span>${esc(a.topic)} · ${timeEl(a.publishedAt, ago(a.publishedAt))}</span>${srcLine(a)}</span></div></li>`).join('')}</ol><p class="lt-foot">${when}<a href="a/">Every story we have published</a> · <a href="#search">Search</a></p>`;
   const kp = smallEdition() && FRONT[0] ? (FRONT[0].keyPoints || []).slice(0, 3) : []; // room for the main story in short
   $('#rail-kp').innerHTML = kp.length ? `<h3>The main story in ${kp.length} points</h3><ul>${kp.map((p) => `<li>${esc(p)}</li>`).join('')}</ul>` : '';
 }

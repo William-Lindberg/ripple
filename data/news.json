@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T13:14:27Z",
+  "updatedAt": "2026-12-18T13:22:43Z",
   "sample": false,
   "articles": [
     {
@@ -135,9 +135,7 @@
         "Fighting in western Yemen has driven more than 400,000 people from their homes, the UN migration agency says.",
         "Women and children are two-thirds of the casualties recorded by the UN human rights office."
       ],
-      "impacts": [
-        "If you live outside Yemen and have no ties there, this story has little direct effect on your daily life or money."
-      ],
+      "impacts": [],
       "whyItMatters": "Renewed fighting has ended the relative calm that followed the 2022 truce, and UN aid partners say the risk of famine in Taiz persists.",
       "contested": false,
       "sources": [
@@ -196,7 +194,23 @@
       },
       "imageAlt": "Map of Yemen showing the city of Taiz, the capital Sana'a and the city of Aden",
       "checkedBy": "ai",
-      "importance": 90
+      "importance": 90,
+      "image": {
+        "src": "img/20261218-un-warns-of-catastrophe-in-yemen-s-besieged-taiz-1600.jpg",
+        "width": 1600,
+        "srcset": "img/20261218-un-warns-of-catastrophe-in-yemen-s-besieged-taiz-1600.jpg 1600w, img/20261218-un-warns-of-catastrophe-in-yemen-s-besieged-taiz-800.jpg 800w",
+        "height": 1067,
+        "alt": "Old City of Taiz",
+        "caption": "Illustrative image: Old City of Taiz.",
+        "credit": "\"Old City of Taiz\" by David G. Cooper / Wikimedia Commons / Public domain (https://creativecommons.org/publicdomain/mark/1.0/) / https://commons.wikimedia.org/wiki/File:Old_City_of_Taiz.jpg",
+        "creditHtml": "&ldquo;<a href=\"https://commons.wikimedia.org/wiki/File:Old_City_of_Taiz.jpg\" rel=\"noopener\">Old City of Taiz</a>&rdquo; by David G. Cooper / Wikimedia Commons / <a href=\"https://creativecommons.org/publicdomain/mark/1.0/\" rel=\"license noopener\">Public domain</a>",
+        "license": "Public domain",
+        "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "sourcePage": "https://commons.wikimedia.org/wiki/File:Old_City_of_Taiz.jpg",
+        "provider": "commons",
+        "approved": true,
+        "auto": true
+      }
     },
     {
       "id": "20261218-nigeria-s-national-power-grid-fails-twice-within",
