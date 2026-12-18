@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T19:41:03Z",
+  "updatedAt": "2026-12-18T11:15:46Z",
   "sources": [
     {
       "iso": "840",
@@ -107,10 +107,49 @@
       "iso": "710",
       "country": "South Africa",
       "source": "South African Government",
-      "ok": false
+      "ok": true
     }
   ],
   "laws": [
+    {
+      "id": "jp-508ac0000000102",
+      "iso": "392",
+      "country": "Japan",
+      "date": "2026-12-18",
+      "dateKind": "signed",
+      "title": "租税及び社会保険料による負担の軽減のための飲食料品に係る消費税率の臨時的な引下げ及び就業者負担軽減支援金の支給に関する法律",
+      "lang": "ja",
+      "url": "https://laws.e-gov.go.jp/law/508AC0000000102",
+      "source": "e-Gov Laws (Digital Agency)",
+      "plainTitle": "Temporary cut in consumption tax on food and drink, and support payments for workers",
+      "reach": 97
+    },
+    {
+      "id": "jp-508ac0000000097",
+      "iso": "392",
+      "country": "Japan",
+      "date": "2026-12-18",
+      "dateKind": "signed",
+      "title": "法人等の実質的支配者に係る情報の把握等に関する法律",
+      "lang": "ja",
+      "url": "https://laws.e-gov.go.jp/law/508AC0000000097",
+      "source": "e-Gov Laws (Digital Agency)",
+      "plainTitle": "Law on identifying the beneficial owners of companies and other legal entities",
+      "reach": 40
+    },
+    {
+      "id": "pt-71-2026-1206154005",
+      "iso": "620",
+      "country": "Portugal",
+      "date": "2026-12-18",
+      "dateKind": "published",
+      "title": "Lei n.º 71/2026: Aprova a lei de organização e processo do Tribunal de Contas.",
+      "lang": "pt",
+      "url": "https://diariodarepublica.pt/dr/detalhe/lei/71-2026-1206154005",
+      "source": "Diário da República",
+      "plainTitle": "Law on the organisation and procedure of the Court of Auditors",
+      "reach": 20
+    },
     {
       "id": "de-2026-383",
       "iso": "276",
@@ -146,6 +185,19 @@
       "source": "Biblioteca del Congreso Nacional (LeyChile)",
       "plainTitle": "Changes to several laws on the governability and representativeness of the political system",
       "reach": 60
+    },
+    {
+      "id": "se-sfs-2026-2163",
+      "iso": "752",
+      "country": "Sweden",
+      "date": "2026-12-17",
+      "dateKind": "signed",
+      "title": "Lag (2026:2163) om domstolar och domare",
+      "lang": "sv",
+      "url": "https://www.riksdagen.se/sv/dokument-och-lagar/dokument/svensk-forfattningssamling/_sfs-2026-2163/",
+      "source": "Sveriges riksdag",
+      "plainTitle": "Law on courts and judges",
+      "reach": 25
     },
     {
       "id": "pl-2026-1713",
@@ -287,6 +339,19 @@
       "url": "https://www.parl.ca/legisinfo/en/bill/45-1/c-222",
       "source": "Parliament of Canada (LEGISinfo)",
       "plainTitle": "Changes to employment insurance and labour rules for parents after a child's death",
+      "reach": 30
+    },
+    {
+      "id": "eu-32026r2825",
+      "iso": "EU",
+      "country": "European Union",
+      "date": "2026-12-16",
+      "dateKind": "signed",
+      "title": "Regulation (EU) 2026/2825 of the European Parliament and of the Council of 16 December 2026 amending Regulation (EU) 2024/1787 on the reduction of methane emissions in the energy sector as regards the postponement of certain obligations (Text with EEA relevance)",
+      "lang": "en",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32026R2825",
+      "source": "EU Publications Office",
+      "plainTitle": "Postponement of certain obligations on cutting methane emissions in the energy sector",
       "reach": 30
     },
     {
@@ -1184,7 +1249,17 @@
       "url": "https://www.recht.bund.de/eli/bund/bgbl-1/2026/359",
       "source": "Bundesgesetzblatt (recht.bund.de)",
       "plainTitle": "Changes to the emissions trading law for heating and transport fuels",
-      "reach": 75
+      "reach": 75,
+      "card": {
+        "headline": "Germany sets a 55 to 65 euro price range for fuel CO2 permits in 2026 and 2027",
+        "changes": [
+          "CO2 permits for fuels have a lowest price of 55 euros and a highest price of 65 euros. This range covers both 2026 and 2027.",
+          "Once all the permits set aside for auction are sold, extra ones cost more. The price is 68 euros in 2026 and 71 euros in 2027.",
+          "Fuels sold after 31 December 2027 leave this permit system if Germany's other emissions trading law covers them from 1 January 2028."
+        ],
+        "who": "",
+        "starts": "The day after it was published on 2 December 2026."
+      }
     },
     {
       "id": "au-c2026a00116",
@@ -1562,7 +1637,18 @@
       "source": "Sejm (Journal of Laws)",
       "plainTitle": "Changes to personal, corporate and flat-rate income tax",
       "reach": 70,
-      "startsOn": "2027-01-01"
+      "startsOn": "2027-01-01",
+      "card": {
+        "headline": "Poland changes several income tax rules for people and companies",
+        "changes": [
+          "The law changes income tax rules for people, for companies, and for people who pay a simpler flat-rate tax.",
+          "Some flat-rate income above 100,000 zloty is taxed at 15% if it comes from a linked person or firm. Otherwise the rate is 12.5%.",
+          "Giving up property to settle a debt can count as income. The amount is the debt cleared, or the property's market value if that is higher."
+        ],
+        "who": "People and companies that pay income tax in Poland.",
+        "starts": "1 January 2027 for most of it. Some parts start on the day the law was published.",
+        "part": true
+      }
     },
     {
       "id": "ie-2026-40",
@@ -2268,7 +2354,16 @@
       "url": "https://www.ris.bka.gv.at/eli/bgbl/I/2026/96/20261029",
       "source": "RIS (Federal Chancellery)",
       "plainTitle": "Changes to social insurance laws for employees, self-employed and farmers",
-      "reach": 70
+      "reach": 70,
+      "card": {
+        "headline": "Austria makes prison authorities tell social insurers when custody starts and ends",
+        "changes": [
+          "Prison authorities must tell the social insurers' umbrella body when someone's custody before trial or prison sentence starts, pauses or ends.",
+          "They must also say if the person is held at home under electronic monitoring instead of in prison."
+        ],
+        "who": "",
+        "starts": "1 November 2026."
+      }
     },
     {
       "id": "at-bgbla_2026_i_98",
@@ -2515,7 +2610,18 @@
       "url": "https://www.legislation.gov.au/C2026A00100/asmade",
       "source": "Federal Register of Legislation",
       "plainTitle": "Universal obligation to provide outdoor mobile phone coverage",
-      "reach": 70
+      "reach": 70,
+      "card": {
+        "headline": "Australia creates a duty for big phone companies to provide outdoor mobile coverage",
+        "changes": [
+          "A new system aims to make mobile coverage reasonably available outdoors to everyone in Australia, on a fair basis.",
+          "Telstra, Optus and TPG are named as the default companies that carry this duty.",
+          "The minister can set standards that phone companies must follow, such as how reliable mobile services are and how good calls sound."
+        ],
+        "who": "People who use mobile phones outdoors, and phone companies such as Telstra, Optus and TPG.",
+        "starts": "The law starts on 27 October 2026. The named companies get their duty on a day set elsewhere in the law.",
+        "part": true
+      }
     },
     {
       "id": "au-c2026a00099",
