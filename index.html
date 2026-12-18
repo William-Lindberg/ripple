@@ -1743,15 +1743,30 @@ document.addEventListener('click', async (e) => {
 
 /* ================= search ================= */
 const norm = (s) => String(s || '').toLowerCase().normalize('NFD').replace(/\p{Diacritic}/gu, '').replace(/[^\p{L}\p{N}%.]+/gu, ' ').replace(/(\D)\.|\.(\D|$)/g, '$1 $2').replace(/\s+/g, ' ').trim();
-let IDX = null;
+let IDX = null, IDXM = new Map();
+/* older stories (off the front page, kept for good): a light list fetched only when someone searches */
+let OLD = [], oldState = '';
+const POOL = () => (OLD.length ? ARTS.concat(OLD) : ARTS);
+function loadOld() {
+  if (oldState) return;
+  oldState = 'loading';
+  fetch('data/search.json', { cache: 'no-cache' }).then((r) => (r.ok ? r.json() : { stories: [] })).then((j) => {
+    const have = new Set(ARTS.map((a) => a.id));
+    OLD = (Array.isArray(j.stories) ? j.stories : []).filter((a) => a && a.id && a.headline && a.publishedAt && !have.has(a.id))
+      .map((a) => ({ ...a, old: true, sub: a.sub || '', dek: a.dek || '', countries: a.countries || [], body: [] }));
+    oldState = 'done';
+    if (OLD.length) { buildIndex(); if (currentRoute && currentRoute.v === 'search' && $('#sres')) runSearch(); }
+  }).catch(() => { oldState = ''; });
+}
 /* other names people search for */
 const ALIAS = { 826: 'uk u.k britain great britain british england scotland wales northern ireland', 840: 'us u.s usa u.s.a america american united states', 643: 'russia russian', 156: 'china chinese prc', 392: 'japan japanese', 276: 'germany german deutschland', 250: 'france french', 410: 'south korea korea korean', 784: 'uae emirates dubai abu dhabi', 356: 'india indian', 76: 'brazil brasil', 484: 'mexico mexican', 36: 'australia aussie', 124: 'canada canadian', 380: 'italy italian', 724: 'spain spanish espana', 528: 'netherlands holland dutch', 756: 'switzerland swiss', 752: 'sweden swedish', 578: 'norway norwegian', 208: 'denmark danish', 246: 'finland finnish', 616: 'poland polish', 804: 'ukraine ukrainian', 792: 'turkey turkiye turkish', 682: 'saudi arabia saudi', 710: 'south africa', 566: 'nigeria nigerian', 404: 'kenya kenyan', 818: 'egypt egyptian', 376: 'israel israeli', 275: 'palestine palestinian gaza west bank', 364: 'iran iranian', 586: 'pakistan pakistani', 50: 'bangladesh', 360: 'indonesia indonesian', 608: 'philippines filipino', 704: 'vietnam viet nam vietnamese', 764: 'thailand thai', 158: 'taiwan taiwanese', 32: 'argentina argentine', 152: 'chile chilean', 170: 'colombia colombian' };
 const aliasOf = (iso) => ALIAS[+iso] || '';
 function buildIndex() {
-  IDX = ARTS.map((a) => ({ a, f: [
+  IDX = POOL().map((a) => ({ a, f: [
     [norm(a.headline), 5], [norm(a.dek), 3], [norm([...(a.keyPoints || []), ...(a.impacts || [])].join(' ')), 2], [norm(a.whyItMatters), 2],
     [norm((a.body || []).join(' ')), 1], [norm([a.topic, a.sub, a.region, rname(a.region)].join(' ')), 3], [norm((a.countries || []).map((c) => countryName(c) + ' ' + aliasOf(c)).join(' ')), 3],
   ], h: norm(a.headline) }));
+  IDXM = new Map(IDX.map((x) => [x.a, x]));
 }
 const tokRe = (t, last) => new RegExp(`(^| )${reEsc(t)}${last ? '' : '(s|es)?( |$)'}`);
 function scoreArt(x, toks, phrase) {
@@ -1765,12 +1780,12 @@ function scoreArt(x, toks, phrase) {
   if (phrase && toks.length > 1 && x.h.includes(phrase)) total += 2;
   return total;
 }
-const DATE_OPTS = [['any', 'Any time', Infinity], ['24h', 'Past 24 hours', 864e5], ['3d', 'Past 3 days', 3 * 864e5], ['7d', 'Past week', 7 * 864e5]];
+const DATE_OPTS = [['any', 'Any time', Infinity], ['24h', 'Past 24 hours', 864e5], ['3d', 'Past 3 days', 3 * 864e5], ['7d', 'Past week', 7 * 864e5], ['30d', 'Past month', 30 * 864e5]];
 const blankState = () => ({ q: '', topics: [], region: '', country: '', date: 'any', dev: false, sort: 'auto' });
 let S = blankState();
 let showN = 20;
 function filtered(st, skip) {
-  return ARTS.filter((a) => (skip === 'topics' || !st.topics.length || st.topics.includes(a.topic))
+  return POOL().filter((a) => (skip === 'topics' || !st.topics.length || st.topics.includes(a.topic))
     && (skip === 'region' || !st.region || a.region === st.region)
     && (skip === 'country' || !st.country || (a.countries || []).includes(st.country))
     && (skip === 'date' || st.date === 'any' || Date.now() - Date.parse(a.publishedAt) <= (DATE_OPTS.find((d) => d[0] === st.date) || DATE_OPTS[0])[2])
@@ -1800,7 +1815,7 @@ function snippet(a, toks) {
 }
 function resultRow(a, toks) {
   const cs = (a.countries || []).map(countryName);
-  return `<li class="rrow"><span class="kick" style="--c:${cvar(a.topic)}">${esc(a.topic)} · ${esc(a.sub)}</span><h3><a href="${pageOf(a.id)}">${hilite(a.headline, toks)}</a></h3><p class="snip">${snippet(a, toks)}</p><div class="mr meta">${metaRow(a)}<span>${esc(cs.length ? (cs.length > 3 ? `${cs.slice(0, 3).join(', ')} +${cs.length - 3}` : cs.join(', ')) : 'Worldwide')}</span></div></li>`;
+  return `<li class="rrow"><span class="kick" style="--c:${cvar(a.topic)}">${esc(a.topic)}${a.sub ? ` · ${esc(a.sub)}` : ""}</span><h3><a href="${pageOf(a.id)}">${hilite(a.headline, toks)}</a></h3><p class="snip">${snippet(a, toks)}</p><div class="mr meta">${metaRow(a)}<span>${esc(cs.length ? (cs.length > 3 ? `${cs.slice(0, 3).join(', ')} +${cs.length - 3}` : cs.join(', ')) : 'Worldwide')}</span></div></li>`;
 }
 let searchCtx = { title: 'Search', sub: '', save: true };
 function renderSearchView(r) {
@@ -1811,7 +1826,7 @@ function renderSearchView(r) {
     try { const saved = JSON.parse(sstore.get('ripple-search') || 'null'); S = saved ? { ...blankState(), ...saved } : blankState(); } catch { S = blankState(); }
     if (pendingDevOnly) S = { ...blankState(), dev: true };
   }
-  pendingDevOnly = false; showN = 20;
+  pendingDevOnly = false; showN = 20; loadOld();
   const countries = [...D.countryCount.keys()].sort((a, b) => countryName(a).localeCompare(countryName(b)));
   $('#v-search').innerHTML = `<div class="spage">
     <header><h1 tabindex="-1" id="view-h">${esc(searchCtx.title)}</h1><p class="meta" id="s-sub"></p></header>
@@ -1868,7 +1883,7 @@ function runSearch() {
   if (searchCtx.save) sstore.set('ripple-search', JSON.stringify(S));
   const fl = $('#filters'); if (!fl) return;
   const toks = norm(S.q).split(' ').filter(Boolean), phrase = norm(S.q);
-  const matchQ = (list) => (toks.length ? list.filter((a) => scoreArt(IDX.find((x) => x.a === a), toks, phrase) > 0) : list);
+  const matchQ = (list) => (toks.length ? list.filter((a) => scoreArt(IDXM.get(a), toks, phrase) > 0) : list);
   // facet counts (each facet ignores its own selection)
   const tCount = (t) => matchQ(filtered(S, 'topics')).filter((a) => a.topic === t).length;
   $('#f-topics').innerHTML = D.topics.map((t) => `<label class="fchip"><input type="checkbox" name="ft" value="${esc(t)}" ${S.topics.includes(t) ? 'checked' : ''}>${esc(t)} <b>${tCount(t)}</b></label>`).join('');
@@ -1882,7 +1897,7 @@ function runSearch() {
   if ($('#f-dev')) $('#f-dev').checked = S.dev;
   $('#f-sort').value = S.sort;
   // results
-  let list = filtered(S).map((a) => ({ a, s: toks.length ? scoreArt(IDX.find((x) => x.a === a), toks, phrase) : 0 })).filter((x) => !toks.length || x.s > 0);
+  let list = filtered(S).map((a) => ({ a, s: toks.length ? scoreArt(IDXM.get(a), toks, phrase) : 0 })).filter((x) => !toks.length || x.s > 0);
   const best = S.sort === 'best' || (S.sort === 'auto' && toks.length);
   list.sort((x, y) => (best ? y.s - x.s : 0) || stamp(y.a) - stamp(x.a));
   const nAct = S.topics.length + !!S.region + !!S.country + (S.date !== 'any') + !!S.dev;
@@ -1896,7 +1911,7 @@ function runSearch() {
   ];
   $('#achips').innerHTML = chips.map(([l], i) => `<button class="achip" type="button" data-ach="${i}" aria-label="Remove filter ${esc(l)}">${esc(l)}${use('i-x')}</button>`).join('');
   $$('[data-ach]').forEach((b) => { b.onclick = () => { chips[+b.dataset.ach][1](); runSearch(); }; });
-  $('#s-sub').textContent = searchCtx.title === 'Search' ? `${ARTS.length} stories in this edition` : plural(list.length, 'story', 'stories');
+  $('#s-sub').textContent = searchCtx.title === 'Search' ? `${plural(ARTS.length, 'story', 'stories')} today${OLD.length ? ` and ${plural(OLD.length, 'older story', 'older stories')}, all searchable` : ''}` : plural(list.length, 'story', 'stories');
   // quick country result
   let quick = '';
   if (phrase.length >= 2) {
