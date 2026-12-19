@@ -1293,8 +1293,16 @@ function renderDevBar() {
 /* The order of the day. Stories: how important (a score Claude gives after each news run, data/news.json "importance")
    minus a little for every hour after the first half day, so big news stays on top and old news sinks. */
 const ageH = (t) => Math.max(0, (Date.now() - Date.parse(t)) / 36e5);
-const storyScore = (a) => (Number.isFinite(a.importance) ? a.importance : 50) - Math.max(0, ageH(a.updatedAt || a.publishedAt) - 12) * 0.6;
+const storyScore = (a) => (Number.isFinite(a.importance) ? a.importance : 50) + ((a.audience || []).length ? 20 : 0) - Math.max(0, ageH(a.updatedAt || a.publishedAt) - 12) * 0.6;
 const rankFront = (list) => list.map((a, i) => [a, storyScore(a), i]).sort((p, q) => q[1] - p[1] || p[2] - q[2]).map((x) => x[0]);
+/* World news is for everyone. A story that mostly matters in one or a few countries ("audience" in data/news.json) is
+   only on the front page of readers there; search, country pages and the list of all stories always have everything.
+   The reader's country: the one they chose, or else a guess from the device's time zone, then its language. */
+let ZONE = null;
+const homeIso = () => store.get('ripple-country') || ZONE || guessCountry();
+const forReader = (a, home = homeIso()) => !(a.audience || []).length || a.audience.includes(home);
+const frontAll = () => ARTS.filter((a) => !a.offFront);
+function makeFront() { const home = homeIso(), all = frontAll(), mine = all.filter((a) => forReader(a, home)); return rankFront(mine.length >= 4 ? mine : all); }
 /* news words: the ones in today's stories first */
 function rankTerms(gloss, arts) {
   const text = arts.map((a) => [a.headline, a.dek, a.whyItMatters, ...(a.keyPoints || []), ...(a.body || [])].join(' ')).join(' ').toLowerCase();
@@ -1448,9 +1456,10 @@ function renderProgress() {
 }
 /* "Today in one minute": the next most important stories after the lead, headline only, and then it ends */
 function renderLatest() {
+  const left = frontAll().length - FRONT.length;
   const upd = NEWS && NEWS.updatedAt ? new Date(NEWS.updatedAt) : null;
   const when = upd && !isNaN(upd) ? `Updated ${timeEl(NEWS.updatedAt, upd.toLocaleTimeString([], { hour: '2-digit', minute: '2-digit' }))} · ` : '';
-  $('#latest-box').innerHTML = `<ol>${FRONT.slice(1, afterList()).map((a) => `<li><div><a href="${pageOf(a.id)}">${esc(a.headline)}</a><span class="meta"><span>${esc(a.topic)} · ${timeEl(a.publishedAt, ago(a.publishedAt))}</span>${srcLine(a)}</span></div></li>`).join('')}</ol><p class="lt-foot">${when}<a href="a/">Every story we have published</a> · <a href="#search">Search</a></p>`;
+  $('#latest-box').innerHTML = `<ol>${FRONT.slice(1, afterList()).map((a) => `<li><div><a href="${pageOf(a.id)}">${esc(a.headline)}</a><span class="meta"><span>${esc(a.topic)} · ${timeEl(a.publishedAt, ago(a.publishedAt))}</span>${srcLine(a)}</span></div></li>`).join('')}</ol><p class="lt-foot">${when}${left ? `${plural(left, 'story', 'stories')} that mostly ${left === 1 ? 'matters' : 'matter'} in other countries ${left === 1 ? 'is' : 'are'} not shown here. ` : ''}<a href="a/">Every story we have published</a> · <a href="#search">Search</a></p>`;
   const kp = smallEdition() && FRONT[0] ? (FRONT[0].keyPoints || []).slice(0, 3) : []; // room for the main story in short
   $('#rail-kp').innerHTML = kp.length ? `<h3>The main story in ${kp.length} points</h3><ul>${kp.map((p) => `<li>${esc(p)}</li>`).join('')}</ul>` : '';
 }
@@ -1548,7 +1557,9 @@ function setCountry(id, auto = false) {
   $('#based').innerHTML = figSources(c);
   $('#paylbl').textContent = `Monthly take-home pay (${c.currency})`;
   renderMarkets(); calc();
-  if (ARTS.length) { renderHighlights(); renderTop(); }
+  if (!ARTS.length) return;
+  const f = makeFront();
+  if (f.map((a) => a.id).join() !== FRONT.map((a) => a.id).join()) { FRONT = f; renderAll(); } else { renderHighlights(); renderTop(); }
 }
 ['#cty-nav', '#cty-fy'].forEach((s) => $(s).addEventListener('change', (e) => setCountry(e.target.value)));
 function focusPicker() {
@@ -2283,8 +2294,8 @@ function renderAll() {
   fillArt(); renderWhere(); drawSky();
 }
 function loadNews() {
-  return get('data/news.json').then((n) => {
-    NEWS = n; ARTS = calmDev(n.articles || []); FRONT = rankFront(ARTS.filter((a) => !a.offFront)); GLOSS = rankTerms(n.glossary || [], FRONT);
+  return Promise.all([get('data/news.json'), zonesDone]).then(([n]) => {
+    NEWS = n; ARTS = calmDev(n.articles || []); FRONT = makeFront(); GLOSS = rankTerms(n.glossary || [], FRONT);
     renderAll(); countriesDone.then(() => { route(); });
   }).catch((e) => { console.error(e); document.documentElement.classList.remove('loading', 'has-dev'); $('#v-home').hidden = false; $$('.vskel').forEach((x) => x.remove()); fail($('#lead'), "Couldn't load the stories.", loadNews); fail($('#tgrid'), "Couldn't load the stories.", loadNews); });
 }
@@ -2298,13 +2309,13 @@ document.addEventListener('visibilitychange', () => {
 });
 addEventListener('hashchange', () => setTimeout(toNewer, 0));
 function loadCountries() {
-  return get('data/countries.json').then((cs) => {
+  return Promise.all([get('data/countries.json'), zonesDone]).then(([cs]) => {
     COUNTRIES = cs.sort((a, b) => a.name.localeCompare(b.name));
     byId = new Map(COUNTRIES.map((c) => [c.iso_n3, c]));
     const opts = COUNTRIES.map((c) => `<option value="${esc(c.iso_n3)}">${esc(c.name)}</option>`).join('');
     $('#cty-nav').innerHTML = opts; $('#cty-fy').innerHTML = opts;
     const saved = store.get('ripple-country');
-    if (byId.has(saved)) setCountry(saved); else { const g = guessCountry(); setCountry(byId.has(g) ? g : '840', true); }
+    if (byId.has(saved)) setCountry(saved); else { const g = homeIso(); setCountry(byId.has(g) ? g : '840', true); }
     if (D) { renderCountryList(); buildIndex(); }
   }).catch((e) => { console.error(e); fail($('#fc'), "Couldn't load your forecast.", loadCountries); });
 }
@@ -2338,6 +2349,9 @@ function loadMap() {
 }
 /* a deep link (story, search, country) shows a skeleton, not the homepage, until the data arrives */
 { const h = location.hash.replace(/^#/, ''); if (h && h !== 'top' && !HOME_SECTIONS.includes(h)) { $('#v-home').hidden = true; $('#main').insertAdjacentHTML('afterbegin', '<div class="vskel" aria-hidden="true"><div class="skel" style="height:16px;width:30%"></div><div class="skel" style="height:96px"></div><div class="skel" style="height:56px"></div><div class="skel" style="height:280px"></div></div>'); } }
+const zonesDone = get('lib/zones.json').then((z) => { // time zone -> country, worked out on the device
+  const tz = Intl.DateTimeFormat().resolvedOptions().timeZone, hit = Object.entries(z).find(([, names]) => names.includes(tz)); ZONE = hit ? hit[0] : null;
+}).catch(() => {});
 const countriesDone = loadCountries().then(() => {}, () => {});
 let installEvt = null;  // the browser's 'install this app' offer, shown as a button in the footer
 window.addEventListener('beforeinstallprompt', (e) => { e.preventDefault(); installEvt = e; $('#app-install').hidden = false; });

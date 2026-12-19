@@ -1,7 +1,954 @@
 {
-  "updatedAt": "2026-12-18T13:22:43Z",
+  "updatedAt": "2026-12-19T11:31:47Z",
   "sample": false,
   "articles": [
+    {
+      "id": "20261219-iran-says-mines-hit-two-tankers-in-hormuz-shippi",
+      "topic": "World",
+      "sub": "Hormuz shipping",
+      "region": "Middle East",
+      "countries": [
+        "364",
+        "512"
+      ],
+      "headline": "Iran says mines hit two tankers in Hormuz; shipping groups blame drones and missiles",
+      "dek": "News agency AFP reviewed reports of some 200 attacks and found no mention of a mine strike. The strait is a vital route for Gulf energy shipments.",
+      "body": [
+        "Iran's Islamic Revolutionary Guard Corps said on 19 December that two oil tankers had hit naval mines in the Strait of Hormuz. Naval mines are bombs that lie in wait in the water for passing ships.",
+        "Shipping groups and security experts dispute such claims. The head of maritime security at BIMCO, a large international shipping association, said ships are being hit by drones and sometimes by missiles. His comments were about attacks in the strait in general.",
+        "AFP reports that Iran has launched attacks on vessels that avoid the route it approves. In the past three months, the Guard Corps has blamed mines more than 40 times instead of claiming attacks, according to AFP. A tanker owners' group, a ship insurance body and an Indian seafarers' union told AFP that vessels had reported missiles and drones, not mines.",
+        "One disputed case is the gas tanker Tara Gas, which was on fire on 17 November. Iran said a gas carrier hit a mine that day, but the British maritime security agency UKMTO reported strikes. One seafarer was killed, according to the International Maritime Organization. It has counted 27 civilian seafarers killed since March.",
+        "It is not certain whether mines remain in parts of the strait. The US military said it has cleared them from the main shipping routes. Experts told AFP that mines were very likely present elsewhere, particularly on the main route used before the war, which began on 28 February.",
+        "Iran's reasons for blaming mines are also not confirmed. Some security experts suggested it may want shipping firms to doubt the safety of other routes, which are under US protection."
+      ],
+      "keyPoints": [
+        "Iran said on 19 December that two oil tankers had hit naval mines.",
+        "Shipping groups say drones and missiles are hitting ships.",
+        "Experts think mines are very likely still in parts of the strait."
+      ],
+      "impacts": [],
+      "whyItMatters": "Shipping firms need to know what is hitting vessels to judge which route is safe for crews and for energy cargoes from the Gulf.",
+      "contested": false,
+      "sources": [
+        {
+          "name": "al-monitor.com",
+          "url": "https://www.al-monitor.com/originals/2026/12/ships-hormuz-hit-strikes-not-mines-sources-afp-analysis"
+        },
+        {
+          "name": "omanobserver.om",
+          "url": "https://www.omanobserver.om/article/1201352/oman/ships-in-hormuz-hit-by-strikes-not-mines"
+        },
+        {
+          "name": "indiatimes.com",
+          "url": "https://economictimes.indiatimes.com/news/international/world-news/ships-in-hormuz-hit-by-strikes-not-mines-report/articleshow/136873032.cms"
+        }
+      ],
+      "readMin": 1,
+      "developing": true,
+      "publishedAt": "2026-12-19T11:31:47Z",
+      "format": "breaking",
+      "sections": [
+        {
+          "heading": "What happened",
+          "paragraphs": [
+            "Iran's Islamic Revolutionary Guard Corps said on 19 December that two oil tankers had hit naval mines in the Strait of Hormuz. Naval mines are bombs that lie in wait in the water for passing ships.",
+            "Shipping groups and security experts dispute such claims. The head of maritime security at BIMCO, a large international shipping association, said ships are being hit by drones and sometimes by missiles. His comments were about attacks in the strait in general."
+          ]
+        },
+        {
+          "heading": "What we know",
+          "paragraphs": [
+            "AFP reports that Iran has launched attacks on vessels that avoid the route it approves. In the past three months, the Guard Corps has blamed mines more than 40 times instead of claiming attacks, according to AFP. A tanker owners' group, a ship insurance body and an Indian seafarers' union told AFP that vessels had reported missiles and drones, not mines.",
+            "One disputed case is the gas tanker Tara Gas, which was on fire on 17 November. Iran said a gas carrier hit a mine that day, but the British maritime security agency UKMTO reported strikes. One seafarer was killed, according to the International Maritime Organization. It has counted 27 civilian seafarers killed since March."
+          ]
+        },
+        {
+          "heading": "What is not yet known",
+          "paragraphs": [
+            "It is not certain whether mines remain in parts of the strait. The US military said it has cleared them from the main shipping routes. Experts told AFP that mines were very likely present elsewhere, particularly on the main route used before the war, which began on 28 February.",
+            "Iran's reasons for blaming mines are also not confirmed. Some security experts suggested it may want shipping firms to doubt the safety of other routes, which are under US protection."
+          ]
+        }
+      ],
+      "seo": {
+        "title": "Hormuz: Iran blames mines, shipping groups say drones",
+        "description": "Iran says two oil tankers hit naval mines in the Strait of Hormuz, but shipping groups say drones and missiles are hitting ships.",
+        "slug": "iran-mines-tankers-hormuz-shipping-groups-drones-missiles",
+        "keywords": [
+          "Strait of Hormuz",
+          "naval mines",
+          "oil tankers",
+          "Tara Gas",
+          "Islamic Revolutionary Guard Corps",
+          "drones and missiles"
+        ],
+        "tags": [
+          "Strait of Hormuz",
+          "Iran",
+          "shipping",
+          "Middle East"
+        ]
+      },
+      "imageAlt": "Map showing the Strait of Hormuz between Iran and Oman",
+      "checkedBy": "ai",
+      "importance": 82
+    },
+    {
+      "id": "20261219-bank-of-japan-raises-its-main-interest-rate-to-1",
+      "topic": "Economy",
+      "sub": "Interest rates",
+      "region": "East Asia",
+      "countries": [
+        "392"
+      ],
+      "headline": "Bank of Japan raises its main interest rate to 1.5%",
+      "dek": "It is the central bank's third increase this year. The bank is trying to stop prices rising faster than expected, and it says more increases will follow if conditions call for them.",
+      "body": [
+        "The Bank of Japan raised its main interest rate to 1.5% from 1.25% on 18 December, after a two-day meeting. This rate influences what banks charge for loans. The news agency Xinhua reported that it is now at its highest level in 31 years.",
+        "The move is meant to lower the risk that inflation, the rate at which prices rise over time, turns out higher than expected. Seven of the bank's nine board members supported it, according to Xinhua.",
+        "The bank also raised the rate in June and September. Xinhua said it had not made three increases in a single year since 1989.",
+        "The Bank of Japan has a 2% target for inflation. The internal affairs ministry said core consumer prices were 2.6% higher in November than a year earlier. Xinhua said this measure has now been above the target for three months in a row.",
+        "Costs for businesses are rising faster. Wholesale prices, which companies charge each other, rose 7.7% in November from a year earlier, the bank's figures show.",
+        "Xinhua pointed to several causes. Oil prices remain high amid long-running tensions in the Middle East. Japan's currency, the yen, is weak, which makes imports cost more. Strong world demand for artificial intelligence is also adding to price pressure, the agency said.",
+        "The case for higher rates is that inflation could go above what the bank expects. The bank also says financial conditions still support the economy.",
+        "The case for waiting is that household spending is weak. Some of the bank's policymakers urge caution for this reason, Xinhua reported. They also say the effects of the earlier increases have not yet been fully assessed.",
+        "The bank said it will keep raising the rate in response to changes in the economy, prices and financial conditions. It said the timing and speed will depend partly on the Middle East, artificial intelligence and currency movements.",
+        "It is not yet known when the next increase will come. Policymakers are divided over the timing, according to Xinhua."
+      ],
+      "keyPoints": [
+        "Japan's main interest rate went up from 1.25% to 1.5%.",
+        "Consumer prices are rising faster than the bank's 2% target.",
+        "The date of any next increase is not known."
+      ],
+      "impacts": [
+        "If you have a variable-rate loan in Japan, your repayments could go up, because the central bank's rate influences what banks charge.",
+        "If you plan to take out a new loan in Japan, borrowing may cost more than it did before the increase."
+      ],
+      "whyItMatters": "Japan's decision shows how oil costs, currency movements and demand for artificial intelligence can add to price rises and lead a central bank to raise interest rates.",
+      "contested": true,
+      "sources": [
+        {
+          "name": "chinanationalnews.com",
+          "url": "http://www.chinanationalnews.com/news/279511624/japan-central-bank-raises-policy-interest-rate-to-15-pct-in-3rd-hike-of-year"
+        }
+      ],
+      "readMin": 2,
+      "developing": false,
+      "publishedAt": "2026-12-19T11:31:47Z",
+      "views": {
+        "supporters": "The Bank of Japan, where seven of nine board members backed the increase, sees a risk that inflation will be higher than expected. It says financial conditions still support the economy.",
+        "critics": "Some Bank of Japan policymakers urge caution about further increases, Xinhua reported. They point to weak household spending and say the effects of earlier increases have not yet been fully assessed."
+      },
+      "format": "standard",
+      "sections": [
+        {
+          "heading": "What happened",
+          "paragraphs": [
+            "The Bank of Japan raised its main interest rate to 1.5% from 1.25% on 18 December, after a two-day meeting. This rate influences what banks charge for loans. The news agency Xinhua reported that it is now at its highest level in 31 years.",
+            "The move is meant to lower the risk that inflation, the rate at which prices rise over time, turns out higher than expected. Seven of the bank's nine board members supported it, according to Xinhua.",
+            "The bank also raised the rate in June and September. Xinhua said it had not made three increases in a single year since 1989."
+          ]
+        },
+        {
+          "heading": "Background",
+          "paragraphs": [
+            "The Bank of Japan has a 2% target for inflation. The internal affairs ministry said core consumer prices were 2.6% higher in November than a year earlier. Xinhua said this measure has now been above the target for three months in a row.",
+            "Costs for businesses are rising faster. Wholesale prices, which companies charge each other, rose 7.7% in November from a year earlier, the bank's figures show.",
+            "Xinhua pointed to several causes. Oil prices remain high amid long-running tensions in the Middle East. Japan's currency, the yen, is weak, which makes imports cost more. Strong world demand for artificial intelligence is also adding to price pressure, the agency said."
+          ]
+        },
+        {
+          "heading": "Different views",
+          "paragraphs": [
+            "The case for higher rates is that inflation could go above what the bank expects. The bank also says financial conditions still support the economy.",
+            "The case for waiting is that household spending is weak. Some of the bank's policymakers urge caution for this reason, Xinhua reported. They also say the effects of the earlier increases have not yet been fully assessed."
+          ]
+        },
+        {
+          "heading": "What happens next",
+          "paragraphs": [
+            "The bank said it will keep raising the rate in response to changes in the economy, prices and financial conditions. It said the timing and speed will depend partly on the Middle East, artificial intelligence and currency movements.",
+            "It is not yet known when the next increase will come. Policymakers are divided over the timing, according to Xinhua."
+          ]
+        }
+      ],
+      "seo": {
+        "title": "Bank of Japan raises main interest rate to 1.5%",
+        "description": "The Bank of Japan raised its main interest rate to 1.5% from 1.25%, its third increase this year, to limit the risk of higher inflation.",
+        "slug": "bank-of-japan-raises-main-interest-rate",
+        "keywords": [
+          "Bank of Japan",
+          "Japan interest rate",
+          "Japan inflation",
+          "interest rate increase",
+          "weak yen",
+          "Japan consumer prices"
+        ],
+        "tags": [
+          "interest rates",
+          "Japan",
+          "inflation",
+          "central banks"
+        ]
+      },
+      "imageAlt": "The Bank of Japan headquarters building in Tokyo, seen from the street",
+      "checkedBy": "ai",
+      "importance": 66
+    },
+    {
+      "id": "20261219-oil-price-rises-5-5-per-cent-in-a-week-as-iran-s",
+      "topic": "Economy",
+      "sub": "Oil prices",
+      "region": "Global",
+      "countries": [
+        "364",
+        "784"
+      ],
+      "headline": "Oil price rises 5.5 per cent in a week as Iran steps up tanker attacks",
+      "dek": "Brent crude, a key world oil price, closed at $90.02 a barrel on 18 December, The National reported. The attacks have renewed fears that oil supplies could be disrupted.",
+      "body": [
+        "Oil prices rose over the week to 18 December after Iran stepped up attacks on ships in the Strait of Hormuz, The National reported. The strait is a sea route used by oil tankers. Brent crude, the price used as a guide for two thirds of the world's oil, gained 5.5 per cent over the week.",
+        "On Thursday, maritime security sources said Iran had hit at least eight oil tankers in 24 hours. No other day has seen so many strikes since the war started in late February, according to The National.",
+        "The main US oil price, West Texas Intermediate, also rose by more than 5 per cent over the week, the newspaper reported. It slipped slightly on the final day, to $81.25 a barrel.",
+        "The attacks took place in several parts of the Middle East. Two of the tankers were loading near Iraq's Basra port, according to The National. Another was east of Ras Al Khafji in Saudi Arabia.",
+        "Gulf exporters have been moving oil from one ship to another to get it around Hormuz. The National said the attacks have now spread to the places where this is done.",
+        "The International Energy Agency reported that the world had less oil coming to market in November. Supply was down by 2.3 million barrels a day, which wiped out almost all of October's gains. The agency linked the drop to attacks on tankers and energy sites, which cut production in the Gulf.",
+        "The head of economics at Julius Baer, a Swiss bank, said there was a distant chance of the conflict escalating again and disrupting the oil trade. He said this was causing some unease in the market. But he also said a wider look at oil trade and supplies showed no meaningful disturbances.",
+        "Prices are still well below their highest close of this year. The National's article says Brent reached $118.03 on 29 April, although a summary at the top of the same article dates that peak to 2022."
+      ],
+      "keyPoints": [
+        "At least eight oil tankers were hit in 24 hours, maritime security sources said.",
+        "World oil supply fell in November, the International Energy Agency said.",
+        "A Swiss bank's economist sees no meaningful disturbance to overall oil supplies."
+      ],
+      "impacts": [
+        "If you buy petrol, diesel or heating oil, a lasting rise in crude oil prices can push up what you pay."
+      ],
+      "whyItMatters": "Attacks on tankers and energy sites in the Gulf can reduce the amount of oil reaching the world market and affect prices in many countries.",
+      "contested": false,
+      "sources": [
+        {
+          "name": "The National",
+          "url": "https://www.thenationalnews.com/business/energy/2026/12/19/oil-prices-post-5-per-cent-weekly-gain-as-iran-escalates-hormuz-attacks/"
+        }
+      ],
+      "readMin": 2,
+      "developing": false,
+      "publishedAt": "2026-12-19T11:31:47Z",
+      "format": "standard",
+      "sections": [
+        {
+          "heading": "What happened",
+          "paragraphs": [
+            "Oil prices rose over the week to 18 December after Iran stepped up attacks on ships in the Strait of Hormuz, The National reported. The strait is a sea route used by oil tankers. Brent crude, the price used as a guide for two thirds of the world's oil, gained 5.5 per cent over the week.",
+            "On Thursday, maritime security sources said Iran had hit at least eight oil tankers in 24 hours. No other day has seen so many strikes since the war started in late February, according to The National.",
+            "The main US oil price, West Texas Intermediate, also rose by more than 5 per cent over the week, the newspaper reported. It slipped slightly on the final day, to $81.25 a barrel."
+          ]
+        },
+        {
+          "heading": "Background",
+          "paragraphs": [
+            "The attacks took place in several parts of the Middle East. Two of the tankers were loading near Iraq's Basra port, according to The National. Another was east of Ras Al Khafji in Saudi Arabia.",
+            "Gulf exporters have been moving oil from one ship to another to get it around Hormuz. The National said the attacks have now spread to the places where this is done.",
+            "The International Energy Agency reported that the world had less oil coming to market in November. Supply was down by 2.3 million barrels a day, which wiped out almost all of October's gains. The agency linked the drop to attacks on tankers and energy sites, which cut production in the Gulf."
+          ]
+        },
+        {
+          "heading": "What happens next",
+          "paragraphs": [
+            "The head of economics at Julius Baer, a Swiss bank, said there was a distant chance of the conflict escalating again and disrupting the oil trade. He said this was causing some unease in the market. But he also said a wider look at oil trade and supplies showed no meaningful disturbances.",
+            "Prices are still well below their highest close of this year. The National's article says Brent reached $118.03 on 29 April, although a summary at the top of the same article dates that peak to 2022."
+          ]
+        }
+      ],
+      "seo": {
+        "title": "Oil price up 5.5 per cent in a week after tanker attacks",
+        "description": "Brent crude rose 5.5 per cent in a week as Iran stepped up attacks on oil tankers, renewing fears about world oil supply.",
+        "slug": "oil-price-rises-iran-tanker-attacks",
+        "keywords": [
+          "oil prices",
+          "Brent crude",
+          "Strait of Hormuz",
+          "Iran tanker attacks",
+          "world oil supply",
+          "West Texas Intermediate"
+        ],
+        "tags": [
+          "oil prices",
+          "energy",
+          "Iran",
+          "Middle East",
+          "shipping"
+        ]
+      },
+      "imageAlt": "An oil tanker sailing on calm, open sea under a clear sky",
+      "checkedBy": "ai",
+      "importance": 80
+    },
+    {
+      "id": "20261219-us-senate-passes-five-year-farm-bill-and-delays",
+      "topic": "Politics",
+      "sub": "Farm support",
+      "region": "United States",
+      "countries": [
+        "840"
+      ],
+      "headline": "US Senate passes five-year farm bill and delays food aid costs for states",
+      "dek": "The bill gives more support to farmers. It also puts off for two years a rule that would make some states help pay for SNAP, the national food aid programme.",
+      "body": [
+        "The US Senate passed a five-year farm bill on Friday by 88 votes to 9, the Associated Press news agency reported. The bill aims to strengthen federal support for farmers. It won wide backing from both main parties.",
+        "Lawmakers said it would bring more stability to rural areas. Farmers face high fuel and fertiliser prices. They also face retaliatory tariffs abroad. A tariff is a tax on goods bought from another country.",
+        "The federal government now pays the full cost of SNAP benefits, while states run the programme. Under a law passed last year, states would pay part of the cost if their payment error rate is 6% or higher. Errors include paying people too much or too little. Delaying that rule was key to winning Democratic votes, the agency reported.",
+        "The bill also expands disaster relief for crop farmers and ranchers. It would permanently allow year-round sales of E15, petrol with up to 15% ethanol. The Senate majority leader said E15 lowers pump prices. The majority whip, who voted no, said small refiners may have to close without extra relief.",
+        "The bill is not yet law. It now goes to the president, who said on social media that he would sign it."
+      ],
+      "keyPoints": [
+        "Senators backed the bill by 88 votes to 9.",
+        "E15 petrol could be sold all year round.",
+        "The president says he will sign the bill."
+      ],
+      "impacts": [
+        "If you get SNAP benefits, a change that the Congressional Budget Office said would lead states to limit benefits or eligibility would be put off for two years.",
+        "If you buy beef in the United States, foreign beef would have to carry a label showing its country of origin; critics say such labels raise the cost of beef."
+      ],
+      "whyItMatters": "The bill would shape US farm support and food aid, and its beef labels return to an issue that once led Canada and Mexico to take trade action against the United States.",
+      "contested": true,
+      "sources": [
+        {
+          "name": "lockhaven.com",
+          "url": "https://www.lockhaven.com/news/local-news/2026/12/senate-passes-5-year-farm-bill-to-shore-up-food-and-agriculture-support-and-trump-says-hell-sign-it/"
+        }
+      ],
+      "readMin": 1,
+      "developing": false,
+      "publishedAt": "2026-12-19T11:31:47Z",
+      "views": {
+        "supporters": "Governors, county officials and groups such as Save the Children welcomed the delay to the food aid rule. Corn farmers and ethanol refiners pushed for wider E15 sales, and many cattle producers say shoppers should be able to tell US beef from imports.",
+        "critics": "Some Republicans opposed delaying the food aid rule, and people who want a smaller budget deficit worry about the federal debt. Lawmakers from states with small oil refiners opposed wider E15 sales, and the Senate majority whip said refiners in his state support thousands of jobs."
+      },
+      "format": "breaking",
+      "sections": [
+        {
+          "heading": "What happened",
+          "paragraphs": [
+            "The US Senate passed a five-year farm bill on Friday by 88 votes to 9, the Associated Press news agency reported. The bill aims to strengthen federal support for farmers. It won wide backing from both main parties.",
+            "Lawmakers said it would bring more stability to rural areas. Farmers face high fuel and fertiliser prices. They also face retaliatory tariffs abroad. A tariff is a tax on goods bought from another country."
+          ]
+        },
+        {
+          "heading": "What we know",
+          "paragraphs": [
+            "The federal government now pays the full cost of SNAP benefits, while states run the programme. Under a law passed last year, states would pay part of the cost if their payment error rate is 6% or higher. Errors include paying people too much or too little. Delaying that rule was key to winning Democratic votes, the agency reported.",
+            "The bill also expands disaster relief for crop farmers and ranchers. It would permanently allow year-round sales of E15, petrol with up to 15% ethanol. The Senate majority leader said E15 lowers pump prices. The majority whip, who voted no, said small refiners may have to close without extra relief."
+          ]
+        },
+        {
+          "heading": "What happens next",
+          "paragraphs": [
+            "The bill is not yet law. It now goes to the president, who said on social media that he would sign it."
+          ]
+        }
+      ],
+      "seo": {
+        "title": "US Senate passes five-year farm bill, delays SNAP change",
+        "description": "The US Senate passed a five-year farm bill that supports farmers and delays a rule making some states pay part of food aid costs.",
+        "slug": "us-senate-passes-five-year-farm-bill",
+        "keywords": [
+          "farm bill",
+          "US Senate",
+          "SNAP benefits",
+          "E15 petrol",
+          "food aid",
+          "disaster relief"
+        ],
+        "tags": [
+          "United States",
+          "farming",
+          "food aid",
+          "SNAP",
+          "US Senate"
+        ]
+      },
+      "imageAlt": "Rows of green corn growing in a field on a farm in the United States",
+      "checkedBy": "ai",
+      "importance": 50,
+      "audience": [
+        "840"
+      ]
+    },
+    {
+      "id": "20261219-india-says-canada-will-invest-us-250-billion-ove",
+      "topic": "Economy",
+      "sub": "Trade deals",
+      "region": "South Asia",
+      "countries": [
+        "356",
+        "124"
+      ],
+      "headline": "India says Canada will invest US$250 billion over 15 years under trade deal",
+      "dek": "The pledge is part of a wider pact that would cut taxes on goods traded between the two countries. The deal has been negotiated but not yet signed.",
+      "body": [
+        "Canada has agreed to invest US$250 billion in India over 15 years, India's trade minister said on 18 December. He said the commitment is part of a new trade deal between the two countries.",
+        "The money would be foreign direct investment. The minister said India expects Canadian interest in infrastructure, nuclear energy, and the mining and processing of critical minerals. He said the investments would create jobs and support manufacturing.",
+        "The deal also covers trade in goods and services. Each country would lower its tariffs, which are taxes on goods bought from another country.",
+        "Leaders of both countries want to improve ties, the broadcaster CNA reported. They also want to rely less on trade with the United States. CNA said the US president's tariffs have made commerce less predictable.",
+        "The minister also compared the commitment with other pledges India has secured. He said it is in line with investment pledges from New Zealand and the European Free Trade Association.",
+        "India and Canada negotiated on and off for nearly 16 years, according to CNA. They concluded the talks in the week before the minister's announcement.",
+        "The main figures come from the Indian side. India's trade ministry said Canada would remove tariffs on 97.77 per cent of the product categories that now face them. India would reduce its own tariffs on about 84 per cent.",
+        "The Indian government expects this to help exporters in industries that employ many workers. These include clothing, home furnishings, carpets, leather products and footwear. Indian companies would also be able to offer services in Canada in 111 sectors and sub-sectors, CNA reported, including information technology.",
+        "CNA reported that India has agreed to lower or remove tariffs on a range of Canadian products. These include some farm goods and aerospace exports. Indian officials said the deal also includes provisions for Canadian pension funds to invest in Indian projects.",
+        "The minister also set out a goal for trade, which is separate from the investment pledge. He said agreements on payments, critical minerals and potash aim to lift trade between the countries to US$50 billion by 2030. That is a target, not a result.",
+        "The CNA report does not include a statement from the Canadian government on the investment figure. It also does not say which investors would provide the money, or how much would arrive each year.",
+        "The report does not say what would happen if investment fell short of the pledge. Nor does it give a date for the lower tariffs to begin.",
+        "The agreement must first go through a legal review. It must also be debated in Canada's parliament, the elected body that debates and passes laws. Only then can it be signed.",
+        "Indian officials have said this process could be completed in 2027. That is their estimate, not a fixed date."
+      ],
+      "keyPoints": [
+        "India's trade minister announced the Canadian pledge on 18 December.",
+        "Both countries would cut tariffs on most product categories.",
+        "Signing must wait for a legal review and a debate in Canada."
+      ],
+      "impacts": [
+        "If you work for an Indian company that makes clothes, carpets or shoes, your employer could sell more goods in Canada without import taxes once the deal takes effect.",
+        "If you buy lentils or yellow peas in India, set amounts from Canada could enter the country tariff-free under the deal, CNA reported."
+      ],
+      "whyItMatters": "The deal shows two countries building closer trade links with each other at a time when, CNA reported, US tariffs have made commerce less predictable.",
+      "contested": false,
+      "sources": [
+        {
+          "name": "CNA",
+          "url": "https://www.channelnewsasia.com/asia/canada-india-trade-investments-piyush-goyal-6725421"
+        }
+      ],
+      "readMin": 2,
+      "developing": false,
+      "publishedAt": "2026-12-19T11:31:47Z",
+      "format": "in_depth",
+      "sections": [
+        {
+          "heading": "What happened",
+          "paragraphs": [
+            "Canada has agreed to invest US$250 billion in India over 15 years, India's trade minister said on 18 December. He said the commitment is part of a new trade deal between the two countries.",
+            "The money would be foreign direct investment. The minister said India expects Canadian interest in infrastructure, nuclear energy, and the mining and processing of critical minerals. He said the investments would create jobs and support manufacturing.",
+            "The deal also covers trade in goods and services. Each country would lower its tariffs, which are taxes on goods bought from another country."
+          ]
+        },
+        {
+          "heading": "Background",
+          "paragraphs": [
+            "Leaders of both countries want to improve ties, the broadcaster CNA reported. They also want to rely less on trade with the United States. CNA said the US president's tariffs have made commerce less predictable.",
+            "The minister also compared the commitment with other pledges India has secured. He said it is in line with investment pledges from New Zealand and the European Free Trade Association."
+          ]
+        },
+        {
+          "heading": "How we got here",
+          "paragraphs": [
+            "India and Canada negotiated on and off for nearly 16 years, according to CNA. They concluded the talks in the week before the minister's announcement."
+          ]
+        },
+        {
+          "heading": "The evidence",
+          "paragraphs": [
+            "The main figures come from the Indian side. India's trade ministry said Canada would remove tariffs on 97.77 per cent of the product categories that now face them. India would reduce its own tariffs on about 84 per cent.",
+            "The Indian government expects this to help exporters in industries that employ many workers. These include clothing, home furnishings, carpets, leather products and footwear. Indian companies would also be able to offer services in Canada in 111 sectors and sub-sectors, CNA reported, including information technology.",
+            "CNA reported that India has agreed to lower or remove tariffs on a range of Canadian products. These include some farm goods and aerospace exports. Indian officials said the deal also includes provisions for Canadian pension funds to invest in Indian projects.",
+            "The minister also set out a goal for trade, which is separate from the investment pledge. He said agreements on payments, critical minerals and potash aim to lift trade between the countries to US$50 billion by 2030. That is a target, not a result."
+          ]
+        },
+        {
+          "heading": "What is still unclear",
+          "paragraphs": [
+            "The CNA report does not include a statement from the Canadian government on the investment figure. It also does not say which investors would provide the money, or how much would arrive each year.",
+            "The report does not say what would happen if investment fell short of the pledge. Nor does it give a date for the lower tariffs to begin."
+          ]
+        },
+        {
+          "heading": "What happens next",
+          "paragraphs": [
+            "The agreement must first go through a legal review. It must also be debated in Canada's parliament, the elected body that debates and passes laws. Only then can it be signed.",
+            "Indian officials have said this process could be completed in 2027. That is their estimate, not a fixed date."
+          ]
+        }
+      ],
+      "seo": {
+        "title": "India says Canada will invest US$250 billion in trade deal",
+        "description": "India's trade minister says Canada will invest US$250 billion over 15 years under a trade deal that would also cut tariffs on most product categories.",
+        "slug": "india-says-canada-invest-250-billion-trade-deal",
+        "keywords": [
+          "India Canada trade deal",
+          "Canada investment in India",
+          "India trade minister",
+          "tariffs",
+          "critical minerals",
+          "Indian exporters"
+        ],
+        "tags": [
+          "trade deals",
+          "India",
+          "Canada",
+          "investment",
+          "tariffs"
+        ]
+      },
+      "imageAlt": "Stacked shipping containers and loading cranes at a cargo port",
+      "checkedBy": "ai",
+      "importance": 52
+    },
+    {
+      "id": "20261219-ethiopia-s-central-bank-proposes-tripling-the-mi",
+      "topic": "Economy",
+      "sub": "Banking rules",
+      "region": "East Africa",
+      "countries": [
+        "231"
+      ],
+      "headline": "Ethiopia's central bank proposes tripling the minimum capital for banks",
+      "dek": "The higher minimum would apply in full by 30 June 2032, The Rio Times reports. The central bank says stronger capital would help banks absorb losses.",
+      "body": [
+        "Banks in Ethiopia would need three times as much money from their owners under a proposal from the country's central bank. The National Bank of Ethiopia put the draft rule on its website on 18 December 2026, The Rio Times reported.",
+        "The minimum would rise from 5 billion birr to 15 billion birr (US$93 million). The rule counts paid-up capital, meaning money that shareholders have put in themselves.",
+        "Birr Metrics, an Ethiopian financial analysis site, studied the accounts of 22 banks. It calculated that 19 of them are below the proposed level. Only Awash Bank, Bank of Abyssinia and Dashen Bank already meet it, the site found.",
+        "Under the draft, the central bank could arrange a merger if a bank misses a target and there is no workable alternative. It could also appoint an official administrator to run the bank. For repeated or serious breaches, it could stop a bank from opening new branches.",
+        "The draft leaves its start date blank. Its figures, dates and penalties may still change, The Rio Times said. No bank has been named as a merger partner, and the newspaper found no response from banks or their shareholders in the sources it reviewed.",
+        "Once the rule takes effect, existing banks below the new minimum would have three months to file a plan for raising the money. Those with less than 5 billion birr would have to reach that level first, by 30 June 2028."
+      ],
+      "keyPoints": [
+        "The minimum would go from 5 billion to 15 billion birr.",
+        "Birr Metrics says 19 of 22 banks studied are below the new level.",
+        "The rule is a draft and has no start date yet."
+      ],
+      "impacts": [
+        "If you bank with an Ethiopian lender that misses its targets, it could be merged with another bank or run by an official administrator.",
+        "If you own shares in an Ethiopian bank that falls short, you may face a choice between putting in new money, taking shares instead of cash payouts, or a merger, according to The Rio Times."
+      ],
+      "whyItMatters": "The Rio Times says the effect outside Ethiopia is mostly indirect, through lenders, funds and companies that deal with Ethiopian banks.",
+      "contested": false,
+      "sources": [
+        {
+          "name": "The Rio Times",
+          "url": "https://www.riotimesonline.com/ethiopia-banks-15-billion-birr-capital-draft-directive/"
+        }
+      ],
+      "readMin": 1,
+      "developing": false,
+      "publishedAt": "2026-12-19T11:31:47Z",
+      "format": "breaking",
+      "sections": [
+        {
+          "heading": "What happened",
+          "paragraphs": [
+            "Banks in Ethiopia would need three times as much money from their owners under a proposal from the country's central bank. The National Bank of Ethiopia put the draft rule on its website on 18 December 2026, The Rio Times reported.",
+            "The minimum would rise from 5 billion birr to 15 billion birr (US$93 million). The rule counts paid-up capital, meaning money that shareholders have put in themselves."
+          ]
+        },
+        {
+          "heading": "What we know",
+          "paragraphs": [
+            "Birr Metrics, an Ethiopian financial analysis site, studied the accounts of 22 banks. It calculated that 19 of them are below the proposed level. Only Awash Bank, Bank of Abyssinia and Dashen Bank already meet it, the site found.",
+            "Under the draft, the central bank could arrange a merger if a bank misses a target and there is no workable alternative. It could also appoint an official administrator to run the bank. For repeated or serious breaches, it could stop a bank from opening new branches."
+          ]
+        },
+        {
+          "heading": "What is not yet known",
+          "paragraphs": [
+            "The draft leaves its start date blank. Its figures, dates and penalties may still change, The Rio Times said. No bank has been named as a merger partner, and the newspaper found no response from banks or their shareholders in the sources it reviewed."
+          ]
+        },
+        {
+          "heading": "What happens next",
+          "paragraphs": [
+            "Once the rule takes effect, existing banks below the new minimum would have three months to file a plan for raising the money. Those with less than 5 billion birr would have to reach that level first, by 30 June 2028."
+          ]
+        }
+      ],
+      "seo": {
+        "title": "Ethiopia proposes tripling minimum bank capital",
+        "description": "Ethiopia's central bank proposes tripling the minimum capital for banks by June 2032, and those that fall behind could be merged.",
+        "slug": "ethiopia-central-bank-proposes-tripling-bank-capital",
+        "keywords": [
+          "Ethiopia banks",
+          "National Bank of Ethiopia",
+          "paid-up capital",
+          "15 billion birr",
+          "bank merger",
+          "Awash Bank",
+          "Dashen Bank"
+        ],
+        "tags": [
+          "Ethiopia",
+          "banking rules",
+          "central banks",
+          "East Africa"
+        ]
+      },
+      "imageAlt": "Ethiopian birr banknotes laid out on a plain table",
+      "checkedBy": "ai",
+      "importance": 27,
+      "audience": [
+        "231"
+      ]
+    },
+    {
+      "id": "20261219-ecb-tracker-shows-agreed-pay-growth-of-2-7-in-20",
+      "topic": "Economy",
+      "sub": "Pay growth",
+      "region": "Europe",
+      "countries": [],
+      "headline": "ECB tracker shows agreed pay growth of 2.7% in 2027, up from 2.3% in 2026",
+      "dek": "The European Central Bank describes the outlook for agreed pay as broadly stable. Its figure covers only wage deals signed so far and is not a forecast.",
+      "body": [
+        "Wage deals signed so far in nine euro area countries show average pay growth of 2.7% in 2027, the European Central Bank (ECB) said on 18 December. That is up from 2.3% in 2026.",
+        "The figure comes from the ECB's wage tracker. It measures pay growth in collective agreements, which are wage deals that cover groups of workers. The latest update includes agreements signed up to the end of November 2026.",
+        "The ECB said the increase reflects the fading effect of one-off payments made in 2024.",
+        "One-off payments are sums such as bonuses, back-dated pay or money to help with inflation, the rate at which prices rise over time. The main tracker spreads each payment over 12 months.",
+        "Payments made in the second half of 2024 were therefore partly counted in 2025. This made growth in 2026 look low by comparison, the ECB said. When the payments are not spread out, the tracker shows 2.7% in both years.",
+        "The ECB is the central bank for the countries that use the euro. It says the tracker can be used to help assess wage pressures there. The data come from Belgium, Germany, Greece, Spain, France, Italy, the Netherlands, Austria and Finland.",
+        "The 2027 figure could change. It is based on deals covering 30.6% of employees in the nine countries, compared with 47.5% for 2026. The ECB said this share will grow as more agreements are signed. In some countries, many are signed or renewed in the first three months of the year.",
+        "The tracker shows slower growth in the second half of 2027 than in the first. The ECB urged caution about this, because the data cover fewer workers later in the year.",
+        "For a fuller picture, the ECB pointed to separate staff projections from December. These look at compensation per employee, which can also rise in ways other than negotiated deals. They put growth across the euro area at 3.4% in 2026 and 3.7% in 2027."
+      ],
+      "keyPoints": [
+        "The tracker uses signed wage deals from nine euro area countries.",
+        "One-off payments made in 2024 explain the change from 2026, the ECB says.",
+        "The figure may be revised as more deals are signed."
+      ],
+      "impacts": [
+        "If a collective agreement in one of the nine countries sets your pay, your 2027 rise may already be fixed in a signed deal.",
+        "If the deal that will set your 2027 pay has not been signed yet, it is not part of these figures."
+      ],
+      "whyItMatters": "The tracker is one of the tools that can help the ECB assess wage pressures in the euro area.",
+      "contested": false,
+      "sources": [
+        {
+          "name": "European Central Bank",
+          "url": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261218~93a5f27344.en.html"
+        }
+      ],
+      "readMin": 2,
+      "developing": false,
+      "publishedAt": "2026-12-19T11:31:47Z",
+      "format": "standard",
+      "sections": [
+        {
+          "heading": "What happened",
+          "paragraphs": [
+            "Wage deals signed so far in nine euro area countries show average pay growth of 2.7% in 2027, the European Central Bank (ECB) said on 18 December. That is up from 2.3% in 2026.",
+            "The figure comes from the ECB's wage tracker. It measures pay growth in collective agreements, which are wage deals that cover groups of workers. The latest update includes agreements signed up to the end of November 2026.",
+            "The ECB said the increase reflects the fading effect of one-off payments made in 2024."
+          ]
+        },
+        {
+          "heading": "Background",
+          "paragraphs": [
+            "One-off payments are sums such as bonuses, back-dated pay or money to help with inflation, the rate at which prices rise over time. The main tracker spreads each payment over 12 months.",
+            "Payments made in the second half of 2024 were therefore partly counted in 2025. This made growth in 2026 look low by comparison, the ECB said. When the payments are not spread out, the tracker shows 2.7% in both years.",
+            "The ECB is the central bank for the countries that use the euro. It says the tracker can be used to help assess wage pressures there. The data come from Belgium, Germany, Greece, Spain, France, Italy, the Netherlands, Austria and Finland."
+          ]
+        },
+        {
+          "heading": "What happens next",
+          "paragraphs": [
+            "The 2027 figure could change. It is based on deals covering 30.6% of employees in the nine countries, compared with 47.5% for 2026. The ECB said this share will grow as more agreements are signed. In some countries, many are signed or renewed in the first three months of the year.",
+            "The tracker shows slower growth in the second half of 2027 than in the first. The ECB urged caution about this, because the data cover fewer workers later in the year.",
+            "For a fuller picture, the ECB pointed to separate staff projections from December. These look at compensation per employee, which can also rise in ways other than negotiated deals. They put growth across the euro area at 3.4% in 2026 and 3.7% in 2027."
+          ]
+        }
+      ],
+      "seo": {
+        "title": "ECB wage tracker shows 2.7% agreed pay growth in 2027",
+        "description": "The ECB's wage tracker shows agreed pay growth of 2.7% in 2027, up from 2.3% in 2026, but the bank says the outlook is broadly stable.",
+        "slug": "ecb-tracker-agreed-pay-growth-2027",
+        "keywords": [
+          "ECB wage tracker",
+          "pay growth 2027",
+          "euro area pay",
+          "collective agreements",
+          "one-off payments",
+          "European Central Bank"
+        ],
+        "tags": [
+          "wages",
+          "European Central Bank",
+          "euro area",
+          "jobs"
+        ]
+      },
+      "imageAlt": "Euro banknotes and coins laid out on a plain table",
+      "checkedBy": "ai",
+      "importance": 33,
+      "audience": [
+        "276",
+        "250",
+        "380",
+        "724",
+        "528",
+        "056",
+        "040",
+        "300",
+        "620",
+        "372",
+        "246",
+        "703"
+      ]
+    },
+    {
+      "id": "20261219-canada-s-retail-sales-fell-1-0-in-october-led-by",
+      "topic": "Economy",
+      "sub": "Retail sales",
+      "region": "North America",
+      "countries": [
+        "124"
+      ],
+      "headline": "Canada's retail sales fell 1.0% in October, led by car dealers",
+      "dek": "Sales also fell once price changes are taken out, Statistics Canada said. Its early estimate points to another small fall in November.",
+      "body": [
+        "Retail sales in Canada, meaning how much shops sell, fell 1.0% in October to $74.4 billion. Statistics Canada, the national statistics office, published the figures on 18 December. With price changes taken out, sales fell 1.3%.",
+        "Vehicle and parts dealers had the largest fall, down 2.5% from September. Sales at new car dealers fell for a second month in a row. Sales at used car dealers dropped 5.6%.",
+        "Food shops also took in less money. Sales at supermarkets and other grocery shops fell 0.5%, after a 0.4% fall in September. General merchandise shops, which had a rise in September, saw sales go down in October.",
+        "Statistics Canada also publishes a \"core\" figure. It leaves out fuel sellers and vehicle and parts dealers. Core sales fell 0.7% in October, so the decline was not only about cars.",
+        "Fuel sellers went the other way. Their sales rose 1.1%, the third monthly increase in a row. With price changes taken out, their sales edged up 0.2%.",
+        "The figures are adjusted for seasonal and calendar effects. This makes it fairer to compare one month with another.",
+        "Statistics Canada's early estimate suggests sales fell a further 0.2% in November. The agency calls this estimate unofficial and says it will be revised. It is based on answers from 54.2% of the companies surveyed.",
+        "The October figures may change too. The agency says revisions to its data could be extensive, and could even reverse the direction of a change. The November figures are due on 22 January 2027."
+      ],
+      "keyPoints": [
+        "Sales fell in seven of the nine types of retailer.",
+        "Nine provinces had lower sales; only Prince Edward Island had a rise.",
+        "Online sales fell 2.0% to $5.5 billion."
+      ],
+      "impacts": [],
+      "whyItMatters": "The October fall was spread across most types of shop and nine provinces, so it was not limited to one trade or one part of Canada.",
+      "contested": false,
+      "sources": [
+        {
+          "name": "Statistics Canada",
+          "url": "https://www.statcan.gc.ca/daily-quotidien/261218/dq261218a-eng.htm"
+        }
+      ],
+      "readMin": 1,
+      "developing": false,
+      "publishedAt": "2026-12-19T11:31:47Z",
+      "format": "standard",
+      "sections": [
+        {
+          "heading": "What happened",
+          "paragraphs": [
+            "Retail sales in Canada, meaning how much shops sell, fell 1.0% in October to $74.4 billion. Statistics Canada, the national statistics office, published the figures on 18 December. With price changes taken out, sales fell 1.3%.",
+            "Vehicle and parts dealers had the largest fall, down 2.5% from September. Sales at new car dealers fell for a second month in a row. Sales at used car dealers dropped 5.6%.",
+            "Food shops also took in less money. Sales at supermarkets and other grocery shops fell 0.5%, after a 0.4% fall in September. General merchandise shops, which had a rise in September, saw sales go down in October."
+          ]
+        },
+        {
+          "heading": "Background",
+          "paragraphs": [
+            "Statistics Canada also publishes a \"core\" figure. It leaves out fuel sellers and vehicle and parts dealers. Core sales fell 0.7% in October, so the decline was not only about cars.",
+            "Fuel sellers went the other way. Their sales rose 1.1%, the third monthly increase in a row. With price changes taken out, their sales edged up 0.2%.",
+            "The figures are adjusted for seasonal and calendar effects. This makes it fairer to compare one month with another."
+          ]
+        },
+        {
+          "heading": "What happens next",
+          "paragraphs": [
+            "Statistics Canada's early estimate suggests sales fell a further 0.2% in November. The agency calls this estimate unofficial and says it will be revised. It is based on answers from 54.2% of the companies surveyed.",
+            "The October figures may change too. The agency says revisions to its data could be extensive, and could even reverse the direction of a change. The November figures are due on 22 January 2027."
+          ]
+        }
+      ],
+      "seo": {
+        "title": "Canada retail sales fall 1.0% in October 2026",
+        "description": "Canada's retail sales fell 1.0% to $74.4 billion in October, led by car dealers, and an early estimate points to another small fall in November.",
+        "slug": "canada-retail-sales-fell-october-car-dealers",
+        "keywords": [
+          "Canada retail sales",
+          "retail sales October",
+          "Statistics Canada",
+          "car dealers",
+          "supermarkets",
+          "online sales",
+          "core sales"
+        ],
+        "tags": [
+          "retail sales",
+          "Canada",
+          "economy",
+          "shopping"
+        ]
+      },
+      "imageAlt": "Rows of new cars parked outside a car dealership",
+      "checkedBy": "ai",
+      "importance": 32,
+      "audience": [
+        "124"
+      ]
+    },
+    {
+      "id": "20261219-solar-now-provides-22-percent-of-cuba-s-electric",
+      "topic": "Climate",
+      "sub": "Energy supply",
+      "region": "Caribbean",
+      "countries": [
+        "192",
+        "840"
+      ],
+      "headline": "Solar now provides 22 percent of Cuba's electricity, Africanews reports",
+      "dek": "Cuba is stepping up its move to solar power during a worsening fuel shortage. Africanews links the shortage to a US oil blockade.",
+      "body": [
+        "Solar power now provides 22 percent of Cuba's electricity, Africanews reported on 19 December. In 2022, the share was five percent.",
+        "The island is stepping up its move to renewable energy, which is power from sources that don't run out, such as wind and sun. Africanews says this is happening as a fuel crisis deepens, and links that crisis to a US oil blockade.",
+        "The Cuban government says the country is ending 2026 with 1,500 megawatts of installed solar capacity. More than 190,000 homes now have solar panels, according to the Africanews report. But a basic set-up costs around one thousand dollars, which the outlet says is beyond the reach of many Cubans.",
+        "The owner of a pastry shop in Havana told Africanews he has invested in 20 solar panels and two batteries. They help keep his shop running despite frequent power cuts. He said he started investing in February, when fuel had become very expensive and hard to get because of the US blockade. He said the shop now makes its own power and no longer depends on energy from the government."
+      ],
+      "keyPoints": [
+        "Solar's share of Cuba's electricity was five percent in 2022.",
+        "More than 190,000 homes now have solar panels.",
+        "A basic set-up costs around one thousand dollars."
+      ],
+      "impacts": [],
+      "whyItMatters": "Cuba is an example of a country turning to solar power while fuel is scarce and costly, and of how the price of panels can leave many people out.",
+      "contested": false,
+      "sources": [
+        {
+          "name": "Africanews",
+          "url": "http://www.africanews.com/2026/12/19/cubas-solar-power-drive-gains-momentum-amid-us-oil-blockade/"
+        }
+      ],
+      "readMin": 1,
+      "developing": false,
+      "publishedAt": "2026-12-19T11:31:47Z",
+      "format": "breaking",
+      "sections": [
+        {
+          "heading": "What happened",
+          "paragraphs": [
+            "Solar power now provides 22 percent of Cuba's electricity, Africanews reported on 19 December. In 2022, the share was five percent.",
+            "The island is stepping up its move to renewable energy, which is power from sources that don't run out, such as wind and sun. Africanews says this is happening as a fuel crisis deepens, and links that crisis to a US oil blockade."
+          ]
+        },
+        {
+          "heading": "What we know",
+          "paragraphs": [
+            "The Cuban government says the country is ending 2026 with 1,500 megawatts of installed solar capacity. More than 190,000 homes now have solar panels, according to the Africanews report. But a basic set-up costs around one thousand dollars, which the outlet says is beyond the reach of many Cubans.",
+            "The owner of a pastry shop in Havana told Africanews he has invested in 20 solar panels and two batteries. They help keep his shop running despite frequent power cuts. He said he started investing in February, when fuel had become very expensive and hard to get because of the US blockade. He said the shop now makes its own power and no longer depends on energy from the government."
+          ]
+        }
+      ],
+      "seo": {
+        "title": "Cuba gets 22 percent of its electricity from solar power",
+        "description": "Solar now provides 22 percent of Cuba's electricity, up from five percent in 2022, as the island faces a deepening fuel crisis, Africanews reports.",
+        "slug": "solar-provides-22-percent-cuba-electricity",
+        "keywords": [
+          "Cuba solar power",
+          "Cuba electricity",
+          "Cuba fuel crisis",
+          "US oil blockade",
+          "solar panels",
+          "Havana power cuts",
+          "renewable energy"
+        ],
+        "tags": [
+          "Cuba",
+          "solar power",
+          "renewable energy",
+          "electricity"
+        ]
+      },
+      "imageAlt": "Solar panels on a flat rooftop under a clear blue sky",
+      "checkedBy": "ai",
+      "importance": 40
+    },
+    {
+      "id": "20261219-malaysian-banks-set-temporary-rm10-000-limit-on",
+      "topic": "Economy",
+      "sub": "Digital payments",
+      "region": "Southeast Asia",
+      "countries": [
+        "458"
+      ],
+      "headline": "Malaysian banks set temporary RM10,000 limit on some digital payments",
+      "dek": "The cap covers instant transfers and QR payments made through DuitNow. Payment and banking bodies say it is a precaution to protect customers as cyberthreats rise.",
+      "body": [
+        "Banks in Malaysia have put a temporary limit of RM10,000 (US$2,400) on each payment made through some digital services, CNA reported. The limit took effect on 19 December. It applies to both personal and business customers at all banks and financial institutions.",
+        "The step was set out in a joint statement by Payments Network Malaysia and three banking associations. They said banking and payment services remain available. Customers can still pay amounts within the limit, subject to any limits set by themselves or their bank.",
+        "The limit covers three services: DuitNow Transfer, DuitNow QR and instant transfers through the shared ATM network. DuitNow is Malaysia's service for instant money transfers and QR payments.",
+        "Separately, the central bank said it had told financial institutions to strengthen their defences against cyberattacks. The prime minister said Malaysia faces tens of thousands of cyberattacks each month. He said the targets include banks, government agencies and private companies, and that the attackers' bases are hard to trace.",
+        "The central bank said the extra security steps could temporarily disrupt access to digital services at certain institutions. It did not name those institutions or say how long any disruption could last, according to news website The Vibes, cited by CNA.",
+        "Malaysia's national cybersecurity threat level is due to rise from medium to caution on 24 December. The National Security Council said this is a precaution to protect critical national services. It said the situation was under control."
+      ],
+      "keyPoints": [
+        "The limit is RM10,000 per payment, from 19 December.",
+        "It applies at every bank in Malaysia.",
+        "The national cyber threat level is due to rise on 24 December."
+      ],
+      "impacts": [
+        "If you have a standing instruction with a Malaysian bank for more than RM10,000, it may be affected, and the banking bodies encourage you to speak to your bank."
+      ],
+      "whyItMatters": "The move shows how the threat of cyberattacks can change the way people and businesses across a whole country send money.",
+      "contested": false,
+      "sources": [
+        {
+          "name": "CNA",
+          "url": "https://www.channelnewsasia.com/asia/malaysia-banks-duitnow-limit-digital-payment-cyberthreats-6726951"
+        }
+      ],
+      "readMin": 1,
+      "developing": false,
+      "publishedAt": "2026-12-19T11:31:47Z",
+      "format": "breaking",
+      "sections": [
+        {
+          "heading": "What happened",
+          "paragraphs": [
+            "Banks in Malaysia have put a temporary limit of RM10,000 (US$2,400) on each payment made through some digital services, CNA reported. The limit took effect on 19 December. It applies to both personal and business customers at all banks and financial institutions.",
+            "The step was set out in a joint statement by Payments Network Malaysia and three banking associations. They said banking and payment services remain available. Customers can still pay amounts within the limit, subject to any limits set by themselves or their bank."
+          ]
+        },
+        {
+          "heading": "What we know",
+          "paragraphs": [
+            "The limit covers three services: DuitNow Transfer, DuitNow QR and instant transfers through the shared ATM network. DuitNow is Malaysia's service for instant money transfers and QR payments.",
+            "Separately, the central bank said it had told financial institutions to strengthen their defences against cyberattacks. The prime minister said Malaysia faces tens of thousands of cyberattacks each month. He said the targets include banks, government agencies and private companies, and that the attackers' bases are hard to trace."
+          ]
+        },
+        {
+          "heading": "What is not yet known",
+          "paragraphs": [
+            "The central bank said the extra security steps could temporarily disrupt access to digital services at certain institutions. It did not name those institutions or say how long any disruption could last, according to news website The Vibes, cited by CNA."
+          ]
+        },
+        {
+          "heading": "What happens next",
+          "paragraphs": [
+            "Malaysia's national cybersecurity threat level is due to rise from medium to caution on 24 December. The National Security Council said this is a precaution to protect critical national services. It said the situation was under control."
+          ]
+        }
+      ],
+      "seo": {
+        "title": "Malaysia banks set RM10,000 limit on DuitNow payments",
+        "description": "Banks in Malaysia have set a temporary RM10,000 limit per payment on DuitNow and instant ATM transfers as a precaution against cyberthreats.",
+        "slug": "malaysian-banks-temporary-limit-digital-payments",
+        "keywords": [
+          "DuitNow Transfer",
+          "RM10,000 limit",
+          "banks in Malaysia",
+          "DuitNow QR",
+          "instant transfers",
+          "cyberattacks",
+          "cybersecurity threat level"
+        ],
+        "tags": [
+          "Malaysia",
+          "digital payments",
+          "banking",
+          "cybersecurity"
+        ]
+      },
+      "imageAlt": "A mobile phone showing a QR code for payment on a shop counter",
+      "checkedBy": "ai",
+      "importance": 50,
+      "audience": [
+        "458"
+      ]
+    },
     {
       "id": "20261218-eu-fines-tiktok-1-91-billion-euros-over-design-i",
       "topic": "Tech",
@@ -92,7 +1039,7 @@
       },
       "imageAlt": "European Union flags flying outside the European Commission building in Brussels",
       "checkedBy": "ai",
-      "importance": 46,
+      "importance": 48,
       "image": {
         "src": "img/20261218-eu-fines-tiktok-1-91-billion-euros-over-design-i-1600.jpg",
         "width": 1600,
@@ -145,7 +1092,7 @@
         }
       ],
       "readMin": 2,
-      "developing": true,
+      "developing": false,
       "publishedAt": "2026-12-18T11:28:25Z",
       "format": "standard",
       "sections": [
@@ -194,7 +1141,7 @@
       },
       "imageAlt": "Map of Yemen showing the city of Taiz, the capital Sana'a and the city of Aden",
       "checkedBy": "ai",
-      "importance": 90,
+      "importance": 85,
       "image": {
         "src": "img/20261218-un-warns-of-catastrophe-in-yemen-s-besieged-taiz-1600.jpg",
         "width": 1600,
@@ -293,7 +1240,7 @@
       },
       "imageAlt": "High-voltage electricity pylons and power lines crossing open land under a clear sky",
       "checkedBy": "ai",
-      "importance": 68,
+      "importance": 58,
       "image": {
         "src": "img/20261218-nigeria-s-national-power-grid-fails-twice-within-1600.jpg",
         "width": 1600,
@@ -309,7 +1256,10 @@
         "provider": "commons",
         "approved": true,
         "auto": true
-      }
+      },
+      "audience": [
+        "566"
+      ]
     },
     {
       "id": "20261217-bank-of-england-keeps-interest-rate-at-4-after-a",
@@ -404,7 +1354,7 @@
       },
       "imageAlt": "The stone front of the Bank of England building in the City of London",
       "checkedBy": "ai",
-      "importance": 53,
+      "importance": 52,
       "image": {
         "src": "img/20261217-bank-of-england-keeps-interest-rate-at-4-after-a-1600.jpg",
         "width": 1600,
@@ -420,117 +1370,10 @@
         "provider": "commons",
         "approved": true,
         "auto": true
-      }
-    },
-    {
-      "id": "20261216-around-seven-million-households-in-england-need",
-      "topic": "Economy",
-      "sub": "Energy bills",
-      "region": "United Kingdom",
-      "countries": [
-        "826"
-      ],
-      "headline": "Around seven million households in England need to act to get £100 energy payment promptly",
-      "dek": "Around 20 million households will get £100, mostly paid automatically in January. Letters explain how those not paying Council Tax by Direct Debit can get it paid into their bank account.",
-      "body": [
-        "The government is writing to households in England about how to get a £100 Household Energy Payment this winter, HM Treasury said on 16 December. The Treasury said the payment will go to around 20 million households whose homes are in Council Tax bands A to D. It says that is around 80% of households in England. Most will get the money paid automatically into their bank account in January.",
-        "The Treasury estimates that around seven million eligible households do not pay Council Tax by Direct Debit, an automatic regular payment from a bank account. It said these households need to act if they want their £100 promptly. Letters from the Chancellor are arriving from the week of 16 December. They explain how to share bank details safely with the local council.",
-        "Eligible households that already pay Council Tax by Direct Debit do not need to do anything, the Treasury said. Households that do not share their bank details will still get the £100. But it will be added as credit to their Council Tax account, instead of being paid into their bank account.",
-        "The government says the payment is meant to help with higher energy costs, which it says are caused by global conflicts. It said councils will get an extra £100 million for vulnerable households who are not eligible for the payment. It has also extended a cut to VAT, a tax on goods and services, on electricity bills until 30 June 2027. The government says this takes £50 off the annual price cap.",
-        "The Treasury did not say how big the January price cap rise will be. It gave no deadline for sharing bank details, and no exact date for the automatic payments. It did not say who qualifies for the extra council help, or how people can check that a letter is genuine.",
-        "The announcement covers only bands A to D in England. It does not say whether other parts of the UK or higher bands get similar help. It is the only source for this story and includes no views from outside the government.",
-        "The energy price cap is due to rise in January, the Treasury said. It says around a third of households are on fixed tariffs, deals with a price set for a fixed time, and are protected from the rise while their deal lasts. The Chancellor urged families to shop around and check whether another tariff would be cheaper for their home.",
-        "The government also plans to remove standing charges, the fixed daily part of a bill, from gas bills, but gave no exact date. The Chancellor said he is bringing forward energy reforms to lower bills in the long term, without giving details. The Energy Secretary said the only lasting way to lower bills is to make the energy system less exposed to fossil fuel prices. She urged people to follow the guidance and check what other support they can get."
-      ],
-      "keyPoints": [
-        "The Treasury says around 20 million households in England will get a £100 energy payment.",
-        "Most will get it paid automatically into their bank account in January.",
-        "Around seven million who do not pay Council Tax by Direct Debit need to share bank details to be paid promptly."
-      ],
-      "impacts": [
-        "If you live in England in Council Tax bands A to D and pay by Direct Debit, the government says the £100 should arrive in your bank account automatically in January.",
-        "If you are eligible but pay Council Tax another way, the letter explains how to give your council your bank details; if you do not, the £100 will be added as credit to your Council Tax account instead.",
-        "If you are on a fixed energy tariff, the government says you are protected from the January price cap rise while that deal lasts."
-      ],
-      "whyItMatters": "The payment is part of the government's effort to help households with higher energy costs, which it links to global conflicts, as the energy price cap rises.",
-      "contested": false,
-      "sources": [
-        {
-          "name": "HM Treasury",
-          "url": "https://www.gov.uk/government/news/millions-urged-to-take-steps-to-receive-100-household-energy-payment-from-government-they-are-entitled-to-this-winter"
-        }
-      ],
-      "readMin": 3,
-      "developing": false,
-      "publishedAt": "2026-12-16T19:41:15Z",
-      "format": "breaking",
-      "sections": [
-        {
-          "heading": "What happened",
-          "paragraphs": [
-            "The government is writing to households in England about how to get a £100 Household Energy Payment this winter, HM Treasury said on 16 December. The Treasury said the payment will go to around 20 million households whose homes are in Council Tax bands A to D. It says that is around 80% of households in England. Most will get the money paid automatically into their bank account in January.",
-            "The Treasury estimates that around seven million eligible households do not pay Council Tax by Direct Debit, an automatic regular payment from a bank account. It said these households need to act if they want their £100 promptly. Letters from the Chancellor are arriving from the week of 16 December. They explain how to share bank details safely with the local council."
-          ]
-        },
-        {
-          "heading": "What we know",
-          "paragraphs": [
-            "Eligible households that already pay Council Tax by Direct Debit do not need to do anything, the Treasury said. Households that do not share their bank details will still get the £100. But it will be added as credit to their Council Tax account, instead of being paid into their bank account.",
-            "The government says the payment is meant to help with higher energy costs, which it says are caused by global conflicts. It said councils will get an extra £100 million for vulnerable households who are not eligible for the payment. It has also extended a cut to VAT, a tax on goods and services, on electricity bills until 30 June 2027. The government says this takes £50 off the annual price cap."
-          ]
-        },
-        {
-          "heading": "What is not yet known",
-          "paragraphs": [
-            "The Treasury did not say how big the January price cap rise will be. It gave no deadline for sharing bank details, and no exact date for the automatic payments. It did not say who qualifies for the extra council help, or how people can check that a letter is genuine.",
-            "The announcement covers only bands A to D in England. It does not say whether other parts of the UK or higher bands get similar help. It is the only source for this story and includes no views from outside the government."
-          ]
-        },
-        {
-          "heading": "What happens next",
-          "paragraphs": [
-            "The energy price cap is due to rise in January, the Treasury said. It says around a third of households are on fixed tariffs, deals with a price set for a fixed time, and are protected from the rise while their deal lasts. The Chancellor urged families to shop around and check whether another tariff would be cheaper for their home.",
-            "The government also plans to remove standing charges, the fixed daily part of a bill, from gas bills, but gave no exact date. The Chancellor said he is bringing forward energy reforms to lower bills in the long term, without giving details. The Energy Secretary said the only lasting way to lower bills is to make the energy system less exposed to fossil fuel prices. She urged people to follow the guidance and check what other support they can get."
-          ]
-        }
-      ],
-      "seo": {
-        "title": "£100 Household Energy Payment: who needs to act",
-        "description": "Around 20 million households in England will get a £100 energy payment; around seven million need to share bank details to be paid promptly.",
-        "slug": "seven-million-households-england-act-100-energy-payment",
-        "keywords": [
-          "Household Energy Payment",
-          "£100 energy payment",
-          "Council Tax Direct Debit",
-          "energy price cap",
-          "fixed tariffs"
-        ],
-        "tags": [
-          "energy bills",
-          "United Kingdom",
-          "household finances",
-          "Council Tax"
-        ]
       },
-      "imageAlt": "A household energy bill and an envelope lying on a doormat inside a front door",
-      "checkedBy": "person",
-      "importance": 58,
-      "image": {
-        "src": "img/20261216-around-seven-million-households-in-england-need-1600.jpg",
-        "width": 1600,
-        "srcset": "img/20261216-around-seven-million-households-in-england-need-1600.jpg 1600w, img/20261216-around-seven-million-households-in-england-need-800.jpg 800w",
-        "height": 885,
-        "alt": "The City of London viewed from the balcony at City Hall .",
-        "caption": "Illustrative image: The City of London viewed from the balcony at City Hall.",
-        "credit": "\"City of London skyline from London City Hall - Sept 2015 - Crop Aligned\" by User:Colin and Kim Hansen / Wikimedia Commons / CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0) / https://commons.wikimedia.org/wiki/File:City_of_London_skyline_from_London_City_Hall_-_Sept_2015_-_Crop_Aligned.jpg",
-        "creditHtml": "&ldquo;<a href=\"https://commons.wikimedia.org/wiki/File:City_of_London_skyline_from_London_City_Hall_-_Sept_2015_-_Crop_Aligned.jpg\" rel=\"noopener\">City of London skyline from London City Hall - Sept 2015 - Crop Aligned</a>&rdquo; by <a href=\"https://commons.wikimedia.org/wiki/User:Colin\" rel=\"noopener\">User:Colin and Kim Hansen</a> / Wikimedia Commons / <a href=\"https://creativecommons.org/licenses/by-sa/4.0\" rel=\"license noopener\">CC BY-SA 4.0</a>",
-        "license": "CC BY-SA 4.0",
-        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-        "sourcePage": "https://commons.wikimedia.org/wiki/File:City_of_London_skyline_from_London_City_Hall_-_Sept_2015_-_Crop_Aligned.jpg",
-        "provider": "commons",
-        "approved": true,
-        "auto": true
-      }
+      "audience": [
+        "826"
+      ]
     }
   ],
   "markets": [
@@ -1657,9 +2500,69 @@
     {
       "term": "Dialysis",
       "def": "A medical treatment that cleans a person's blood when their kidneys no longer work properly."
+    },
+    {
+      "term": "Naval mine",
+      "def": "A bomb placed in the water that lies in wait and can damage or sink a passing ship."
+    },
+    {
+      "term": "Wholesale prices",
+      "def": "The prices businesses charge each other for goods, before those goods reach shoppers."
+    },
+    {
+      "term": "Core consumer prices",
+      "def": "A measure of what shoppers pay that leaves out certain items whose prices change sharply, such as fresh food."
+    },
+    {
+      "term": "Brent crude",
+      "def": "A type of oil whose price is used as a guide for pricing much of the oil sold around the world."
+    },
+    {
+      "term": "Barrel",
+      "def": "The standard unit used to measure and price oil."
+    },
+    {
+      "term": "SNAP",
+      "def": "The Supplemental Nutrition Assistance Program, a US government programme that helps people pay for food."
+    },
+    {
+      "term": "Ethanol",
+      "def": "A type of alcohol, often made from crops such as corn, that is mixed into petrol as a fuel."
+    },
+    {
+      "term": "Foreign direct investment",
+      "def": "Money that a company or investor from one country puts into businesses or projects in another country, usually for the long term."
+    },
+    {
+      "term": "Potash",
+      "def": "A group of minerals containing potassium, used mostly to make fertiliser for crops."
+    },
+    {
+      "term": "Paid-up capital",
+      "def": "Money that shareholders have put into a company or bank themselves."
+    },
+    {
+      "term": "Collective agreement",
+      "def": "A deal on pay and working conditions that covers a group of workers, usually negotiated between trade unions and employers."
+    },
+    {
+      "term": "One-off payment",
+      "def": "A sum paid once on top of normal wages, such as a bonus, which does not permanently raise a worker's regular pay."
+    },
+    {
+      "term": "Retail sales",
+      "def": "How much shops sell over a set period, such as a month."
+    },
+    {
+      "term": "Seasonally adjusted",
+      "def": "Changed to remove the usual effects of seasons and the calendar, so that different months can be compared fairly."
+    },
+    {
+      "term": "Megawatt",
+      "def": "A unit of power, equal to one million watts, often used to show how much electricity a power source can produce at one time."
     }
   ],
   "marketsSample": false,
   "marketsUpdatedAt": "2026-12-19T10:42:48+00:00",
-  "rankedAt": "2026-12-18T12:23:52Z"
+  "rankedAt": "2026-12-19T11:31:58Z"
 }

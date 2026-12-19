@@ -2,10 +2,10 @@
    News must be fresh, so pages and data are always fetched from the network first; the saved copy is only
    used when there is no connection or a very slow one. The font and map library (lib/) never change, so they come from
    the saved copy. */
-const CACHE = 'ripple-v15';
+const CACHE = 'ripple-v16';
 const SLOW = 4000; // after this many milliseconds on a bad connection, the saved copy is shown
 const SHELL = ['./', './index.html', './manifest.webmanifest', './icons/icon-192.png',
-  './lib/inter-latin.woff2', './lib/d3.min.js', './lib/topojson.min.js',
+  './lib/inter-latin.woff2', './lib/d3.min.js', './lib/topojson.min.js', './lib/zones.json',
   './data/news.json', './data/countries.json', './data/site.json', './data/world-110m.json', './data/laws.json', './data/elections.json'];
 
 self.addEventListener('install', (e) => {
