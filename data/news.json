@@ -1,7 +1,946 @@
 {
-  "updatedAt": "2026-12-19T12:16:33Z",
+  "updatedAt": "2026-12-19T14:17:41Z",
   "sample": false,
   "articles": [
+    {
+      "id": "20261219-france-passes-its-2027-budget-without-a-vote-aft",
+      "topic": "Politics",
+      "sub": "National budget",
+      "region": "Europe",
+      "countries": [
+        "250"
+      ],
+      "headline": "France passes its 2027 budget without a vote after no-confidence motions fail",
+      "dek": "The minority government used a special clause in the constitution. The plan aims to shrink the gap between what France spends and collects, but weaker growth makes that harder.",
+      "body": [
+        "France's 2027 budget was finally adopted late on Friday 18 December 2026. The government used a special clause in the constitution to pass it without a vote by lawmakers on the budget itself.",
+        "Far-left parties responded with four no-confidence motions. These are votes that can force a government out if enough lawmakers support them. All four failed, so the government stays and the budget stands.",
+        "Other opposition parties chose not to bring down the government and force new elections, according to one news report.",
+        "The government does not have a majority in parliament, the elected body that debates and passes laws. The clause lets it pass a budget without a vote. Lawmakers can then ask for a no-confidence vote.",
+        "France's budget comes in two parts. One covers social security, and the other covers central government spending. Both parts have now been approved.",
+        "This is the president's last budget. He is due to step down next year after two terms.",
+        "The prime minister passed the budget in stages. The government had already survived several no-confidence votes earlier in the week before the final four on Friday.",
+        "Two reports said it survived largely because of concessions to the far-right National Rally, the largest single party in parliament. Reuters described these concessions as costly.",
+        "One report said France has seen nationwide protests since September over the rising cost of living. Protesters have also called for more spending on education.",
+        "The government wants to cut the budget deficit, the gap when a government spends more than it collects. This year's deficit is projected at 5.4 percent of economic output. The economy minister said the budget would bring that down to 5 percent next year. One report said this would still be among the largest deficits in the European Union.",
+        "The same report said the government needs to find savings of €47 billion in 2027 alone. It said around two-thirds of its planned savings are projected to come from tax increases.",
+        "Growth has also become weaker than planned for. The week before the budget passed, France lowered its growth forecast for 2027 from 1 percent to 0.5 percent. Two reports said this means the government will need extra savings to reach its deficit target. Reuters also reported sharp falls in consumer spending and business investment.",
+        "France already owes a lot. Its public debt, the total a government owes, is around 120 percent of GDP, according to one report. The EU limit is 60 percent.",
+        "The prime minister told lawmakers the budget was sound and honest. He accepted that some reforms may be hard on the French public. The economy minister said the plan would bring down the deficit, and praised lawmakers for acting responsibly.",
+        "Left-wing parties criticised the budget for cutting social security while spending more on the military and police. They also objected to the loss of civil service jobs. Another complaint was that immigrants would wait longer to receive certain state services.",
+        "It is not certain that France will meet its deficit target. The High Council for Public Finances, which checks the government's spending plans, said on Friday that the target could be met. But it warned that the risks are mostly unfavourable.",
+        "It is also not known how a legal check on some of the spending plans will end. One report said lawmakers have sent them to the Constitutional Council. This court decides whether laws fit the constitution.",
+        "Lawmakers are now on a break, which lasts until 4 January. Their session then finishes at the end of February, before the presidential election.",
+        "The French will choose a new president in two rounds of voting in April and May 2027. Reuters said the budget's approval allows the minority government to continue until then. One report said new parliamentary elections are also likely next year.",
+        "The prime minister said the risk of a financial crisis before spring is remote. He made an exception for a major outside shock and for a few of the election candidates' proposals."
+      ],
+      "keyPoints": [
+        "France's 2027 budget is now fully adopted.",
+        "The government survived four no-confidence motions from the far left.",
+        "A public finance watchdog says the deficit target is possible but at risk."
+      ],
+      "impacts": [
+        "If you are a wealthy pensioner in France or run a large company there, you could pay more tax, as these groups are among those facing planned increases.",
+        "If you work in the French civil service, or hope to, there may be fewer posts, as left-wing parties say the budget cuts jobs there."
+      ],
+      "whyItMatters": "France is the second-largest economy among the countries that use the euro, and Reuters said the approved budget would reassure investors worried about its debt and politics before the presidential election.",
+      "contested": true,
+      "sources": [
+        {
+          "name": "ghanamma.com",
+          "url": "https://www.ghanamma.com/2026/12/19/frances-parliament-finally-passes-2027-budget-without-a-vote/"
+        },
+        {
+          "name": "chronicle.lu",
+          "url": "https://www.chronicle.lu/category/international/65347"
+        },
+        {
+          "name": "RFI",
+          "url": "https://www.rfi.fr/en/france/20261219-france-s-parliament-finally-passes-2027-budget-without-a-vote"
+        },
+        {
+          "name": "France 24",
+          "url": "https://www.france24.com/en/french-parliament-passes-2027-budget-as-no-confidence-measures-fail"
+        }
+      ],
+      "readMin": 3,
+      "developing": false,
+      "publishedAt": "2026-12-19T14:17:41Z",
+      "views": {
+        "supporters": "The prime minister says the budget is sound and honest, while accepting that some reforms may be hard on the public. The economy minister says it will reduce the deficit in 2027.",
+        "critics": "Left-wing parties say the budget cuts social security and civil service jobs while spending more on the military and police. They also oppose making immigrants wait longer for certain state services."
+      },
+      "format": "in_depth",
+      "sections": [
+        {
+          "heading": "What happened",
+          "paragraphs": [
+            "France's 2027 budget was finally adopted late on Friday 18 December 2026. The government used a special clause in the constitution to pass it without a vote by lawmakers on the budget itself.",
+            "Far-left parties responded with four no-confidence motions. These are votes that can force a government out if enough lawmakers support them. All four failed, so the government stays and the budget stands.",
+            "Other opposition parties chose not to bring down the government and force new elections, according to one news report."
+          ]
+        },
+        {
+          "heading": "Background",
+          "paragraphs": [
+            "The government does not have a majority in parliament, the elected body that debates and passes laws. The clause lets it pass a budget without a vote. Lawmakers can then ask for a no-confidence vote.",
+            "France's budget comes in two parts. One covers social security, and the other covers central government spending. Both parts have now been approved.",
+            "This is the president's last budget. He is due to step down next year after two terms."
+          ]
+        },
+        {
+          "heading": "How we got here",
+          "paragraphs": [
+            "The prime minister passed the budget in stages. The government had already survived several no-confidence votes earlier in the week before the final four on Friday.",
+            "Two reports said it survived largely because of concessions to the far-right National Rally, the largest single party in parliament. Reuters described these concessions as costly.",
+            "One report said France has seen nationwide protests since September over the rising cost of living. Protesters have also called for more spending on education."
+          ]
+        },
+        {
+          "heading": "The evidence",
+          "paragraphs": [
+            "The government wants to cut the budget deficit, the gap when a government spends more than it collects. This year's deficit is projected at 5.4 percent of economic output. The economy minister said the budget would bring that down to 5 percent next year. One report said this would still be among the largest deficits in the European Union.",
+            "The same report said the government needs to find savings of €47 billion in 2027 alone. It said around two-thirds of its planned savings are projected to come from tax increases.",
+            "Growth has also become weaker than planned for. The week before the budget passed, France lowered its growth forecast for 2027 from 1 percent to 0.5 percent. Two reports said this means the government will need extra savings to reach its deficit target. Reuters also reported sharp falls in consumer spending and business investment.",
+            "France already owes a lot. Its public debt, the total a government owes, is around 120 percent of GDP, according to one report. The EU limit is 60 percent."
+          ]
+        },
+        {
+          "heading": "Different views",
+          "paragraphs": [
+            "The prime minister told lawmakers the budget was sound and honest. He accepted that some reforms may be hard on the French public. The economy minister said the plan would bring down the deficit, and praised lawmakers for acting responsibly.",
+            "Left-wing parties criticised the budget for cutting social security while spending more on the military and police. They also objected to the loss of civil service jobs. Another complaint was that immigrants would wait longer to receive certain state services."
+          ]
+        },
+        {
+          "heading": "What is still unclear",
+          "paragraphs": [
+            "It is not certain that France will meet its deficit target. The High Council for Public Finances, which checks the government's spending plans, said on Friday that the target could be met. But it warned that the risks are mostly unfavourable.",
+            "It is also not known how a legal check on some of the spending plans will end. One report said lawmakers have sent them to the Constitutional Council. This court decides whether laws fit the constitution."
+          ]
+        },
+        {
+          "heading": "What happens next",
+          "paragraphs": [
+            "Lawmakers are now on a break, which lasts until 4 January. Their session then finishes at the end of February, before the presidential election.",
+            "The French will choose a new president in two rounds of voting in April and May 2027. Reuters said the budget's approval allows the minority government to continue until then. One report said new parliamentary elections are also likely next year.",
+            "The prime minister said the risk of a financial crisis before spring is remote. He made an exception for a major outside shock and for a few of the election candidates' proposals."
+          ]
+        }
+      ],
+      "seo": {
+        "title": "France passes 2027 budget without a vote in parliament",
+        "description": "France's 2027 budget has passed without a vote after four no-confidence motions failed, but weaker growth makes its deficit target harder to reach.",
+        "slug": "france-passes-budget-without-vote",
+        "keywords": [
+          "France 2027 budget",
+          "no-confidence motions",
+          "French parliament",
+          "France budget deficit",
+          "French public debt",
+          "National Rally",
+          "Constitutional Council"
+        ],
+        "tags": [
+          "France",
+          "national budget",
+          "public debt",
+          "French politics"
+        ]
+      },
+      "imageAlt": "The French parliament building in Paris with a French flag flying above its columns",
+      "checkedBy": "ai",
+      "importance": 58,
+      "audience": [
+        "250"
+      ]
+    },
+    {
+      "id": "20261219-drones-hit-three-merchant-ships-off-romania-s-bl",
+      "topic": "World",
+      "sub": "Black Sea",
+      "region": "Europe",
+      "countries": [
+        "642",
+        "643",
+        "804"
+      ],
+      "headline": "Drones hit three merchant ships off Romania's Black Sea coast",
+      "dek": "A ship's captain is missing after the strikes near Ukraine's main export route. Romania's president blames Russia, which has repeatedly denied targeting NATO states.",
+      "body": [
+        "Drones struck three merchant ships in or near Romanian waters in the Black Sea on 18 December. The captain of one ship is missing and one of its sailors was injured, Romania's deputy interior minister said.",
+        "That ship was carrying oil and chemicals, and a fire broke out on board. It was hit one nautical mile outside Romania's waters. Thirteen crew members, including the injured sailor, were brought ashore.",
+        "Two more ships were hit inside Romanian waters late that evening. An early report said officials could not reach one of the crews by radio. A later Reuters report said both crews were unharmed and the fires were out.",
+        "All three ships were hit near the Sulina Canal, which links the Black Sea to the Danube River. The canal has become the main export route for Ukraine, a major seller of grain and food oil. Ukrinform, Ukraine's state news agency, says this followed Russian attacks on Ukrainian seaports.",
+        "The ships had left Turkish ports and were heading for ports on the Danube, the deputy interior minister said. Two were going to Ukraine and one to Romania.",
+        "Eighteen ships have been hit off Romania and Bulgaria since October, according to Reuters. Both countries belong to NATO, a military alliance of North American and European countries. Romania's president said such incidents have become noticeably more frequent since the summer.",
+        "The search for the captain was still going on when Ukrinform published its report on 19 December.",
+        "After a security briefing on 19 December, Romania's president blamed Russia for the strikes. He said the drones' flight paths showed they were Russian and had been launched from the Crimean Peninsula. He also said tests on drone wreckage had given scientific proof in past incidents.",
+        "Russia has repeatedly denied targeting NATO states. On 18 December, it accused Ukraine of raising tensions in the Black Sea."
+      ],
+      "keyPoints": [
+        "Two ships were hit inside Romanian waters and one just outside.",
+        "Eighteen ships have been hit off Romania and Bulgaria since October.",
+        "Russia accuses Ukraine of raising tensions in the Black Sea."
+      ],
+      "impacts": [
+        "If you work on a cargo ship heading for the Danube, the waters near the Sulina Canal carry a risk of drone strikes, even on the Romanian side."
+      ],
+      "whyItMatters": "Ships are being hit in and near the waters of NATO countries, along a route used by one of the world's biggest grain exporters.",
+      "contested": false,
+      "sources": [
+        {
+          "name": "The Straits Times",
+          "url": "https://www.straitstimes.com/world/europe/romanian-president-blames-russia-for-drone-strikes-on-ships-in-the-black-sea"
+        },
+        {
+          "name": "Ukrinform",
+          "url": "https://www.ukrinform.net/rubric-ato/4196973-drones-strike-three-ships-in-black-sea-off-romanian-coast.html"
+        },
+        {
+          "name": "rri.ro",
+          "url": "https://www.rri.ro/en/news-and-current-affairs/newsflash/december-19-2026-id1096258.html"
+        }
+      ],
+      "readMin": 2,
+      "developing": true,
+      "publishedAt": "2026-12-19T14:17:41Z",
+      "format": "standard",
+      "sections": [
+        {
+          "heading": "What happened",
+          "paragraphs": [
+            "Drones struck three merchant ships in or near Romanian waters in the Black Sea on 18 December. The captain of one ship is missing and one of its sailors was injured, Romania's deputy interior minister said.",
+            "That ship was carrying oil and chemicals, and a fire broke out on board. It was hit one nautical mile outside Romania's waters. Thirteen crew members, including the injured sailor, were brought ashore.",
+            "Two more ships were hit inside Romanian waters late that evening. An early report said officials could not reach one of the crews by radio. A later Reuters report said both crews were unharmed and the fires were out."
+          ]
+        },
+        {
+          "heading": "Background",
+          "paragraphs": [
+            "All three ships were hit near the Sulina Canal, which links the Black Sea to the Danube River. The canal has become the main export route for Ukraine, a major seller of grain and food oil. Ukrinform, Ukraine's state news agency, says this followed Russian attacks on Ukrainian seaports.",
+            "The ships had left Turkish ports and were heading for ports on the Danube, the deputy interior minister said. Two were going to Ukraine and one to Romania.",
+            "Eighteen ships have been hit off Romania and Bulgaria since October, according to Reuters. Both countries belong to NATO, a military alliance of North American and European countries. Romania's president said such incidents have become noticeably more frequent since the summer."
+          ]
+        },
+        {
+          "heading": "What happens next",
+          "paragraphs": [
+            "The search for the captain was still going on when Ukrinform published its report on 19 December.",
+            "After a security briefing on 19 December, Romania's president blamed Russia for the strikes. He said the drones' flight paths showed they were Russian and had been launched from the Crimean Peninsula. He also said tests on drone wreckage had given scientific proof in past incidents.",
+            "Russia has repeatedly denied targeting NATO states. On 18 December, it accused Ukraine of raising tensions in the Black Sea."
+          ]
+        }
+      ],
+      "seo": {
+        "title": "Drones hit three merchant ships off Romania's coast",
+        "description": "Drones hit three merchant ships near Romania's Sulina Canal, the main export route for Ukraine, and one captain is missing.",
+        "slug": "drones-hit-three-merchant-ships-off-romania",
+        "keywords": [
+          "Black Sea",
+          "drones",
+          "merchant ships",
+          "Romania",
+          "Sulina Canal",
+          "Ukraine export route",
+          "captain missing"
+        ],
+        "tags": [
+          "Black Sea",
+          "Romania",
+          "shipping",
+          "Ukraine",
+          "Russia"
+        ]
+      },
+      "imageAlt": "Map of the western Black Sea showing Romania's coast, the Danube River and the Sulina Canal",
+      "checkedBy": "ai",
+      "importance": 70,
+      "audience": [
+        "642",
+        "804",
+        "643",
+        "100",
+        "792",
+        "498",
+        "616",
+        "268"
+      ]
+    },
+    {
+      "id": "20261219-us-suspends-dealings-with-libya-s-central-bank-s",
+      "topic": "Economy",
+      "sub": "Import financing",
+      "region": "North Africa",
+      "countries": [
+        "434",
+        "840"
+      ],
+      "headline": "US suspends dealings with Libya's central bank, straining import payments, officials say",
+      "dek": "Libya buys much of its food and consumer goods from other countries.",
+      "body": [
+        "The US Federal Reserve, the central bank of the United States, suspended transactions with Libya's central bank this autumn. That is according to three Libyan officials and a US official who spoke to Reuters. They said Libya's ability to pay for imports is now under strain.",
+        "The US official said the move was motivated by the process around choosing a new Libyan central bank governor. The parliament based in eastern Libya made that appointment on 2 November. Libya is divided between rival eastern and western administrations. The US State Department said it is concerned about efforts to undermine the country's key economic institutions.",
+        "Libya pays for imports with letters of credit, which need the central bank to supply foreign currency. One Libyan official said the bank will not be able to cover them, because it cannot move its money held at the Federal Reserve. The official said Libya is still selling oil, but cannot use the money it earns.",
+        "Libya's currency, the dinar, has also lost value on unofficial markets. It has fallen to almost 12 to the dollar, from 9 in October, the Libya Herald and The New Arab reported. A Libyan central bank official said prices are now rising daily, not just monthly.",
+        "The officials who described the suspension were not named. When asked about it, neither the US Treasury nor the New York Federal Reserve would comment. Libya's central bank and its new governor did not immediately answer emailed questions.",
+        "Leadership changes have also been reported at Libyan Foreign Bank, where the country's oil money is deposited. The United Nations envoy for Libya called for a transparent process there."
+      ],
+      "keyPoints": [
+        "The reported suspension began this autumn.",
+        "A US official linked it to the choice of a new bank governor.",
+        "Libya's currency has weakened on unofficial markets since October."
+      ],
+      "impacts": [
+        "If you live in Libya, imported food and everyday goods may cost more, as the dinar buys fewer dollars on unofficial markets.",
+        "If your business sells goods to Libya, some payments may be refused, as a Libyan official said other banks have rejected some transactions."
+      ],
+      "whyItMatters": "The case shows how a country that earns money from oil can still struggle to pay for imports if it cannot reach its funds held abroad.",
+      "contested": false,
+      "sources": [
+        {
+          "name": "The New Arab",
+          "url": "https://www.newarab.com/news/libya-faces-import-financing-squeeze-after-us-suspends-central-bank-transfers"
+        },
+        {
+          "name": "Libya Herald",
+          "url": "https://libyaherald.com/2026/12/libyas-ability-to-finance-imports-under-strain-after-us-fed-suspended-transactions-with-the-central-bank-of-libya/"
+        }
+      ],
+      "readMin": 1,
+      "developing": false,
+      "publishedAt": "2026-12-19T14:17:41Z",
+      "format": "breaking",
+      "sections": [
+        {
+          "heading": "What happened",
+          "paragraphs": [
+            "The US Federal Reserve, the central bank of the United States, suspended transactions with Libya's central bank this autumn. That is according to three Libyan officials and a US official who spoke to Reuters. They said Libya's ability to pay for imports is now under strain.",
+            "The US official said the move was motivated by the process around choosing a new Libyan central bank governor. The parliament based in eastern Libya made that appointment on 2 November. Libya is divided between rival eastern and western administrations. The US State Department said it is concerned about efforts to undermine the country's key economic institutions."
+          ]
+        },
+        {
+          "heading": "What we know",
+          "paragraphs": [
+            "Libya pays for imports with letters of credit, which need the central bank to supply foreign currency. One Libyan official said the bank will not be able to cover them, because it cannot move its money held at the Federal Reserve. The official said Libya is still selling oil, but cannot use the money it earns.",
+            "Libya's currency, the dinar, has also lost value on unofficial markets. It has fallen to almost 12 to the dollar, from 9 in October, the Libya Herald and The New Arab reported. A Libyan central bank official said prices are now rising daily, not just monthly."
+          ]
+        },
+        {
+          "heading": "What is not yet known",
+          "paragraphs": [
+            "The officials who described the suspension were not named. When asked about it, neither the US Treasury nor the New York Federal Reserve would comment. Libya's central bank and its new governor did not immediately answer emailed questions.",
+            "Leadership changes have also been reported at Libyan Foreign Bank, where the country's oil money is deposited. The United Nations envoy for Libya called for a transparent process there."
+          ]
+        }
+      ],
+      "seo": {
+        "title": "US suspends dealings with Libya's central bank",
+        "description": "Officials say the US Federal Reserve suspended transactions with Libya's central bank, straining the country's ability to pay for imports.",
+        "slug": "us-suspends-dealings-libya-central-bank",
+        "keywords": [
+          "Libya central bank",
+          "US Federal Reserve",
+          "Libya imports",
+          "dinar",
+          "letters of credit",
+          "Libyan Foreign Bank"
+        ],
+        "tags": [
+          "Libya",
+          "central banks",
+          "imports",
+          "currency"
+        ]
+      },
+      "imageAlt": "Cargo ship loaded with containers at a port on the Mediterranean coast",
+      "checkedBy": "ai",
+      "importance": 58,
+      "audience": [
+        "434"
+      ]
+    },
+    {
+      "id": "20261219-imf-approves-about-755-million-for-dr-congo-as-e",
+      "topic": "Economy",
+      "sub": "IMF support",
+      "region": "Central Africa",
+      "countries": [
+        "180"
+      ],
+      "headline": "IMF approves about $755 million for DR Congo as Ebola strains its economy",
+      "dek": "The money comes with extra support to fight Ebola and prepare for future health emergencies. The outbreak and conflict in the east are putting pressure on public finances.",
+      "body": [
+        "The International Monetary Fund (IMF) said on 18 December that it had unlocked about $755 million for the Democratic Republic of Congo. The IMF is an international organisation that lends to countries in financial difficulty. It also approved additional support to help the country deal with a large Ebola outbreak.",
+        "The IMF made the decision after completing reviews of two lending programmes, according to Report News Agency, which cited Reuters. It also raised the amount of financing the country can access. That increase is meant to help tackle Ebola and prepare for later health emergencies.",
+        "The IMF said the funding will support reforms. The aim is to make the country better prepared for pandemics and better able to respond. The reforms are also meant to limit the damage that future health emergencies could do to the economy, it said.",
+        "The current outbreak was declared in mid-May, Anadolu Agency reported. More than 13,000 people have been infected and more than 6,000 have died, according to news agency reports. Anadolu described it as the largest Ebola outbreak ever recorded in the country.",
+        "It is caused by a rare type of the virus called Bundibugyo. Report News Agency said no approved vaccine or treatment is available. It also said fighting and attacks on health facilities have made the outbreak harder to contain.",
+        "The IMF said economic activity slowed somewhat this year. It pointed to the outbreak, the war in the Middle East and slower activity in industries that take raw materials from the ground. Even so, growth is forecast to stay above 5% in 2026 and over the medium term.",
+        "The authorities have adopted a plan to respond to Ebola. The IMF's deputy managing director said it now needs to be carried out diligently.",
+        "The IMF also urged the country to control its spending and raise more money at home. It said the country still faces a moderate risk of debt problems."
+      ],
+      "keyPoints": [
+        "The IMF has unlocked about $755 million for DR Congo.",
+        "More than 13,000 people have caught Ebola in the outbreak.",
+        "The IMF wants tighter control of government spending."
+      ],
+      "impacts": [
+        "If you live in DR Congo, the IMF's call to limit spending and raise more money at home could affect public services or taxes."
+      ],
+      "whyItMatters": "The outbreak is a public health emergency of international concern, and the IMF support is meant to help tackle it and prepare for future ones.",
+      "contested": false,
+      "sources": [
+        {
+          "name": "Anadolu Agency",
+          "url": "https://www.aa.com.tr/en/africa/imf-announces-755m-in-support-for-dr-congo-amid-ebola-outbreak/4164535"
+        },
+        {
+          "name": "Report News Agency",
+          "url": "https://report.az/en/other-countries/imf-unlocks-755m-for-congo-as-ebola-outbreak-spreads"
+        }
+      ],
+      "readMin": 2,
+      "developing": false,
+      "publishedAt": "2026-12-19T14:17:41Z",
+      "format": "standard",
+      "sections": [
+        {
+          "heading": "What happened",
+          "paragraphs": [
+            "The International Monetary Fund (IMF) said on 18 December that it had unlocked about $755 million for the Democratic Republic of Congo. The IMF is an international organisation that lends to countries in financial difficulty. It also approved additional support to help the country deal with a large Ebola outbreak.",
+            "The IMF made the decision after completing reviews of two lending programmes, according to Report News Agency, which cited Reuters. It also raised the amount of financing the country can access. That increase is meant to help tackle Ebola and prepare for later health emergencies.",
+            "The IMF said the funding will support reforms. The aim is to make the country better prepared for pandemics and better able to respond. The reforms are also meant to limit the damage that future health emergencies could do to the economy, it said."
+          ]
+        },
+        {
+          "heading": "Background",
+          "paragraphs": [
+            "The current outbreak was declared in mid-May, Anadolu Agency reported. More than 13,000 people have been infected and more than 6,000 have died, according to news agency reports. Anadolu described it as the largest Ebola outbreak ever recorded in the country.",
+            "It is caused by a rare type of the virus called Bundibugyo. Report News Agency said no approved vaccine or treatment is available. It also said fighting and attacks on health facilities have made the outbreak harder to contain.",
+            "The IMF said economic activity slowed somewhat this year. It pointed to the outbreak, the war in the Middle East and slower activity in industries that take raw materials from the ground. Even so, growth is forecast to stay above 5% in 2026 and over the medium term."
+          ]
+        },
+        {
+          "heading": "What happens next",
+          "paragraphs": [
+            "The authorities have adopted a plan to respond to Ebola. The IMF's deputy managing director said it now needs to be carried out diligently.",
+            "The IMF also urged the country to control its spending and raise more money at home. It said the country still faces a moderate risk of debt problems."
+          ]
+        }
+      ],
+      "seo": {
+        "title": "IMF approves $755 million for DR Congo amid Ebola outbreak",
+        "description": "The IMF has unlocked about $755 million for DR Congo, with extra support to tackle an Ebola outbreak that is straining its economy.",
+        "slug": "imf-approves-funding-dr-congo-ebola-outbreak",
+        "keywords": [
+          "IMF",
+          "DR Congo",
+          "Ebola outbreak",
+          "Democratic Republic of Congo",
+          "Bundibugyo",
+          "health emergencies"
+        ],
+        "tags": [
+          "IMF",
+          "DR Congo",
+          "Ebola",
+          "economy"
+        ]
+      },
+      "imageAlt": "Map of Central Africa with the Democratic Republic of Congo highlighted",
+      "checkedBy": "ai",
+      "importance": 57,
+      "audience": [
+        "180",
+        "800",
+        "646",
+        "108",
+        "728",
+        "178"
+      ]
+    },
+    {
+      "id": "20261219-us-moves-ahead-with-nearly-7-billion-in-arms-sal",
+      "topic": "World",
+      "sub": "Arms sales",
+      "region": "Middle East",
+      "countries": [
+        "840",
+        "376"
+      ],
+      "headline": "US moves ahead with nearly $7 billion in arms sales to Israel despite objections",
+      "dek": "The State Department says Congress was fully consulted. Lawmakers have 15 days to try to block the sales.",
+      "body": [
+        "The US State Department formally told Congress on 18 December that it plans to sell more weapons to Israel. The proposed sales are worth nearly $7 billion. They include heavy bombs, guided weapons for fighter jets and missiles for air defence.",
+        "Two senior Democrats had been holding up the bomb package, worth $2.8 billion, since September. The administration went ahead without their approval. Both lawmakers criticised the decision.",
+        "The State Department said the sales were fully consulted with Congress. It said they would help important security partners defend themselves and would benefit the US defence industry.",
+        "Smaller sales to the United Arab Emirates (UAE), El Salvador and Georgia are also moving ahead. The weapons for the UAE are mainly machine guns, while the other two countries would get rifles.",
+        "Large US arms sales abroad usually go through two stages. First comes an informal review by senior members of both parties on two committees, one in each chamber of Congress. They can hold up a deal at this point, Garowe Online reported.",
+        "The law does not force a government to respect those objections. However, both Republican and Democratic governments have usually done so, according to the same report.",
+        "The second stage is the formal notice to Congress. For most major sales to Israel, lawmakers then have 15 days to pass legislation to block them. That clock keeps running during a recess, when Congress does not meet.",
+        "Israel launched its war in Gaza after Hamas attacked Israel on 7 October 2023. A ceasefire, an agreement to stop fighting, was brokered by the US and took effect in October 2025. Israel has continued to carry out attacks in Gaza since then, The National and Gulf News reported.",
+        "In February 2026, the US and Israel attacked Iran. The National reported that this set off a wider regional conflict and disrupted global energy supplies.",
+        "Politics has since shifted in both countries. Israel has a new prime minister, after the previous leader was voted out of office. In the US, Democrats made large gains in the November elections and are due to control both chambers of Congress in January.",
+        "Details of the weapons come mainly from The New York Times, which cited State Department documents. It reported that the $2.8 billion package includes 40,000 heavy bombs.",
+        "Each of the bombs weighs 2,000 pounds, or about 900 kg. The same package includes warheads designed to break into bunkers.",
+        "A separate deal, worth $3.2 billion, would have Boeing supply guided weapons for Israel's fighter jets. Another $1 billion would pay for interceptor missiles for Israel's air defence.",
+        "In all, the State Department notified Congress of 13 arms sales cases, worth nearly $7.8 billion, the news agency ANI reported. That total covers all four countries, not only Israel.",
+        "The State Department says the US commitment to Israel's security is firm. It says the weapons would help Israel refill stocks used over years of defending itself. It named Hamas, Hezbollah and other threats backed by Iran.",
+        "The senior Democrat on the Senate Foreign Relations Committee called the sales premature and asked the administration to reverse them. She welcomed signs that Israel's new government would take a different approach. But she said Israel should fully respect the Gaza ceasefire and stop settlement expansion in the West Bank. She also wants a credible path to a Palestinian state.",
+        "The two sides also disagree about the process. The senator said the move disregarded her concerns and the role Congress plays in arms sales. The senior Democrat on the House Foreign Affairs Committee accused the administration of using the holidays to keep Congress in the dark. The State Department says lawmakers were fully consulted.",
+        "Reports differ on the value of the sales to Israel. Several say nearly $7 billion, a figure that in two reports includes the air defence missiles. The National put the value at more than $6 billion, and Gulf News at $6 billion.",
+        "Reports also describe the stage of the deal differently. Gulf News said the White House had approved the sale. Garowe Online and ANI describe proposed sales that Congress has been formally told about and has 15 days to block.",
+        "How the weapons would be used is also in dispute. The senior House Democrat said he was concerned they could be used in Lebanon and Gaza in ways that break US and international law. That is a concern he raised, not a finding.",
+        "The US president is due to host Israel's prime minister on 22 December. They are expected to meet at the president's Mar-a-Lago resort in Florida.",
+        "The 15-day period will end shortly before the new Congress takes office on 3 January. Garowe Online reported that the timing leaves lawmakers little chance to challenge the sales before they return. To stop the sales in that time, Congress would have to pass legislation."
+      ],
+      "keyPoints": [
+        "The US formally notified Congress of the planned sales on 18 December.",
+        "Heavy bombs and guided weapons for fighter jets make up most of the value.",
+        "The time to block the sales runs out just before a new Congress starts on 3 January."
+      ],
+      "impacts": [],
+      "whyItMatters": "The decision affects which weapons reach a region with recent wars, and how much say US lawmakers have over arms sales abroad.",
+      "contested": true,
+      "sources": [
+        {
+          "name": "Garowe Online",
+          "url": "https://www.garoweonline.com/en/news/world/north-america/trump-white-house-accused-of-bypassing-congress-on-7bn-israel-arms-sale"
+        },
+        {
+          "name": "irishsun.com",
+          "url": "http://www.irishsun.com/news/279513114/trump-administration-moves-to-advance-nearly-7b-in-arms-sales-to-israel-bypassing-congress"
+        },
+        {
+          "name": "The National",
+          "url": "https://www.thenationalnews.com/news/us/2026/12/19/trump-administration-notifies-congress-of-more-than-6-billion-in-arms-sales-to-israel/"
+        },
+        {
+          "name": "Gulf News",
+          "url": "https://gulfnews.com/world/americas/us-approves-6b-arms-sale-to-israel-bypasses-congress-1.500789356"
+        },
+        {
+          "name": "The New Arab",
+          "url": "https://www.newarab.com/news/trump-administration-moves-send-israel-7-billion-arms"
+        },
+        {
+          "name": "The Jerusalem Post",
+          "url": "https://www.jpost.com/international/article-918679"
+        }
+      ],
+      "readMin": 4,
+      "developing": false,
+      "publishedAt": "2026-12-19T14:17:41Z",
+      "views": {
+        "supporters": "The State Department says the weapons would help Israel refill stocks used to defend itself against Hamas, Hezbollah and other Iran-backed threats. It says Congress was fully consulted and the US defence industry will benefit.",
+        "critics": "The senior Democrat on the Senate Foreign Relations Committee says the sales are premature and that Israel must fully respect the Gaza ceasefire. She says the administration disregarded her concerns and Congress's role in arms sales."
+      },
+      "format": "in_depth",
+      "sections": [
+        {
+          "heading": "What happened",
+          "paragraphs": [
+            "The US State Department formally told Congress on 18 December that it plans to sell more weapons to Israel. The proposed sales are worth nearly $7 billion. They include heavy bombs, guided weapons for fighter jets and missiles for air defence.",
+            "Two senior Democrats had been holding up the bomb package, worth $2.8 billion, since September. The administration went ahead without their approval. Both lawmakers criticised the decision.",
+            "The State Department said the sales were fully consulted with Congress. It said they would help important security partners defend themselves and would benefit the US defence industry.",
+            "Smaller sales to the United Arab Emirates (UAE), El Salvador and Georgia are also moving ahead. The weapons for the UAE are mainly machine guns, while the other two countries would get rifles."
+          ]
+        },
+        {
+          "heading": "Background",
+          "paragraphs": [
+            "Large US arms sales abroad usually go through two stages. First comes an informal review by senior members of both parties on two committees, one in each chamber of Congress. They can hold up a deal at this point, Garowe Online reported.",
+            "The law does not force a government to respect those objections. However, both Republican and Democratic governments have usually done so, according to the same report.",
+            "The second stage is the formal notice to Congress. For most major sales to Israel, lawmakers then have 15 days to pass legislation to block them. That clock keeps running during a recess, when Congress does not meet."
+          ]
+        },
+        {
+          "heading": "How we got here",
+          "paragraphs": [
+            "Israel launched its war in Gaza after Hamas attacked Israel on 7 October 2023. A ceasefire, an agreement to stop fighting, was brokered by the US and took effect in October 2025. Israel has continued to carry out attacks in Gaza since then, The National and Gulf News reported.",
+            "In February 2026, the US and Israel attacked Iran. The National reported that this set off a wider regional conflict and disrupted global energy supplies.",
+            "Politics has since shifted in both countries. Israel has a new prime minister, after the previous leader was voted out of office. In the US, Democrats made large gains in the November elections and are due to control both chambers of Congress in January."
+          ]
+        },
+        {
+          "heading": "The evidence",
+          "paragraphs": [
+            "Details of the weapons come mainly from The New York Times, which cited State Department documents. It reported that the $2.8 billion package includes 40,000 heavy bombs.",
+            "Each of the bombs weighs 2,000 pounds, or about 900 kg. The same package includes warheads designed to break into bunkers.",
+            "A separate deal, worth $3.2 billion, would have Boeing supply guided weapons for Israel's fighter jets. Another $1 billion would pay for interceptor missiles for Israel's air defence.",
+            "In all, the State Department notified Congress of 13 arms sales cases, worth nearly $7.8 billion, the news agency ANI reported. That total covers all four countries, not only Israel."
+          ]
+        },
+        {
+          "heading": "Different views",
+          "paragraphs": [
+            "The State Department says the US commitment to Israel's security is firm. It says the weapons would help Israel refill stocks used over years of defending itself. It named Hamas, Hezbollah and other threats backed by Iran.",
+            "The senior Democrat on the Senate Foreign Relations Committee called the sales premature and asked the administration to reverse them. She welcomed signs that Israel's new government would take a different approach. But she said Israel should fully respect the Gaza ceasefire and stop settlement expansion in the West Bank. She also wants a credible path to a Palestinian state.",
+            "The two sides also disagree about the process. The senator said the move disregarded her concerns and the role Congress plays in arms sales. The senior Democrat on the House Foreign Affairs Committee accused the administration of using the holidays to keep Congress in the dark. The State Department says lawmakers were fully consulted."
+          ]
+        },
+        {
+          "heading": "What is still unclear",
+          "paragraphs": [
+            "Reports differ on the value of the sales to Israel. Several say nearly $7 billion, a figure that in two reports includes the air defence missiles. The National put the value at more than $6 billion, and Gulf News at $6 billion.",
+            "Reports also describe the stage of the deal differently. Gulf News said the White House had approved the sale. Garowe Online and ANI describe proposed sales that Congress has been formally told about and has 15 days to block.",
+            "How the weapons would be used is also in dispute. The senior House Democrat said he was concerned they could be used in Lebanon and Gaza in ways that break US and international law. That is a concern he raised, not a finding."
+          ]
+        },
+        {
+          "heading": "What happens next",
+          "paragraphs": [
+            "The US president is due to host Israel's prime minister on 22 December. They are expected to meet at the president's Mar-a-Lago resort in Florida.",
+            "The 15-day period will end shortly before the new Congress takes office on 3 January. Garowe Online reported that the timing leaves lawmakers little chance to challenge the sales before they return. To stop the sales in that time, Congress would have to pass legislation."
+          ]
+        }
+      ],
+      "seo": {
+        "title": "US advances nearly $7 billion in arms sales to Israel",
+        "description": "The US has formally told Congress of nearly $7 billion in planned arms sales to Israel, and lawmakers have 15 days to try to block them.",
+        "slug": "us-moves-ahead-arms-sales-israel",
+        "keywords": [
+          "arms sales to Israel",
+          "State Department",
+          "US Congress",
+          "heavy bombs",
+          "Boeing guided weapons",
+          "Gaza ceasefire",
+          "interceptor missiles"
+        ],
+        "tags": [
+          "arms sales",
+          "Israel",
+          "United States",
+          "US Congress",
+          "Middle East"
+        ]
+      },
+      "imageAlt": "The US Capitol building in Washington, where Congress meets, seen from outside",
+      "checkedBy": "ai",
+      "importance": 56,
+      "audience": [
+        "840",
+        "376",
+        "275",
+        "422",
+        "364",
+        "760"
+      ]
+    },
+    {
+      "id": "20261219-un-security-council-plans-a-caretaker-chief-afte",
+      "brief": true,
+      "topic": "World",
+      "sub": "In brief",
+      "region": "Global",
+      "countries": [
+        "840"
+      ],
+      "headline": "UN Security Council plans a caretaker chief after failing to agree on a new leader",
+      "dek": "Panama's ambassador to the UN said on 18 December that members will meet again on Monday to seek agreement on a caretaker.",
+      "body": [
+        "The current secretary-general's term ends on 31 December.",
+        "No UN chief has ever finished a term without a replacement, and the UN Charter does not say what to do."
+      ],
+      "keyPoints": [],
+      "impacts": [],
+      "whyItMatters": "",
+      "contested": false,
+      "developing": false,
+      "readMin": 1,
+      "publishedAt": "2026-12-19T14:17:41Z",
+      "importance": 74,
+      "sources": [
+        {
+          "name": "Cyprus Mail",
+          "url": "https://cyprus-mail.com/2026/12/19/un-to-pick-caretaker-chief-after-no-deal-on-secretary-general"
+        },
+        {
+          "name": "DVB English",
+          "url": "https://english.dvb.no/un-to-pick-caretaker-chief-after-no-deal-on-secretary-general-diplomat-says/"
+        }
+      ],
+      "checkedBy": "ai"
+    },
+    {
+      "id": "20261219-us-says-somali-refugees-without-permanent-reside",
+      "brief": true,
+      "topic": "Politics",
+      "sub": "In brief",
+      "region": "North America",
+      "countries": [
+        "840",
+        "706"
+      ],
+      "headline": "US says Somali refugees without permanent residence can be deported",
+      "dek": "The State Department said on 18 December that their presence harms US foreign policy, citing terrorism risks in Somalia and alleged benefits fraud.",
+      "body": [
+        "The White House said the decision affects more than 4,440 people who came as refugees but did not get permanent residence."
+      ],
+      "keyPoints": [],
+      "impacts": [],
+      "whyItMatters": "",
+      "contested": false,
+      "developing": false,
+      "readMin": 1,
+      "publishedAt": "2026-12-19T14:17:41Z",
+      "importance": 66,
+      "sources": [
+        {
+          "name": "The New Arab",
+          "url": "https://www.newarab.com/news/us-says-somali-refugees-without-permanent-residence-can-be-deported"
+        },
+        {
+          "name": "nigerianeye.com",
+          "url": "https://www.nigerianeye.com/2026/12/us-to-deport-thousands-of-somali.html"
+        }
+      ],
+      "audience": [
+        "840",
+        "706"
+      ],
+      "checkedBy": "ai"
+    },
+    {
+      "id": "20261219-israeli-strike-kills-a-woman-and-a-15-year-old-g",
+      "brief": true,
+      "topic": "World",
+      "sub": "In brief",
+      "region": "Middle East",
+      "countries": [
+        "275",
+        "376"
+      ],
+      "headline": "Israeli strike kills a woman and a 15-year-old girl in Gaza, health officials say",
+      "dek": "The strike hit the Maghazi refugee camp in central Gaza early on 19 December.",
+      "body": [
+        "Israel's military said it targeted a Hamas militant and was reviewing the results.",
+        "Gaza's Health Ministry says at least 1,788 Palestinians have been killed since the ceasefire of October 2025."
+      ],
+      "keyPoints": [],
+      "impacts": [],
+      "whyItMatters": "",
+      "contested": false,
+      "developing": false,
+      "readMin": 1,
+      "publishedAt": "2026-12-19T14:17:41Z",
+      "importance": 68,
+      "sources": [
+        {
+          "name": "newindianexpress.com",
+          "url": "https://www.newindianexpress.com/world/2026/Dec/19/israeli-strike-kills-2-in-gaza-as-army-ramps-up-forces-in-west-bank"
+        },
+        {
+          "name": "Asharq Al-Awsat",
+          "url": "https://english.aawsat.com/node/5354481"
+        }
+      ],
+      "checkedBy": "ai"
+    },
+    {
+      "id": "20261219-france-plans-to-deploy-70-000-officers-for-prote",
+      "brief": true,
+      "topic": "Politics",
+      "sub": "In brief",
+      "region": "Europe",
+      "countries": [
+        "250"
+      ],
+      "headline": "France plans to deploy 70,000 officers for protests on last weekend before Christmas",
+      "dek": "The interior minister warned of possible violence and wide disruption at protests planned for 19 December.",
+      "body": [
+        "The protests began in September with student demands and grew to cover the cost of living.",
+        "Most have been peaceful, but some turned into riots and looting on 17 October."
+      ],
+      "keyPoints": [],
+      "impacts": [],
+      "whyItMatters": "",
+      "contested": false,
+      "developing": false,
+      "readMin": 1,
+      "publishedAt": "2026-12-19T14:17:41Z",
+      "importance": 62,
+      "sources": [
+        {
+          "name": "Dawn",
+          "url": "https://www.dawn.com/news/2052326/france-faces-fresh-protests-amid-christmas-shopping-rush"
+        },
+        {
+          "name": "France 24",
+          "url": "https://www.france24.com/en/video/20261218-france-braces-for-fresh-cost-of-living-protests-last-weekend-before-christmas"
+        }
+      ],
+      "audience": [
+        "250"
+      ],
+      "checkedBy": "ai"
+    },
+    {
+      "id": "20261219-japan-pledges-3-5-billion-to-support-ukraine-s-b",
+      "brief": true,
+      "topic": "Economy",
+      "sub": "In brief",
+      "region": "Europe",
+      "countries": [
+        "392",
+        "804"
+      ],
+      "headline": "Japan pledges $3.5 billion to support Ukraine's budget, Ukraine's president says",
+      "dek": "He announced the pledge on 19 December and said the money will come through the World Bank.",
+      "body": [
+        "The Kyiv Independent reported that it will help fill a 70 billion euro gap in Ukraine's 2027 finances.",
+        "EU leaders have delayed decisions on a larger loan until January."
+      ],
+      "keyPoints": [],
+      "impacts": [],
+      "whyItMatters": "",
+      "contested": false,
+      "developing": false,
+      "readMin": 1,
+      "publishedAt": "2026-12-19T14:17:41Z",
+      "importance": 60,
+      "sources": [
+        {
+          "name": "kyivpost.com",
+          "url": "https://www.kyivpost.com/post/93447"
+        },
+        {
+          "name": "Kyiv Independent",
+          "url": "https://kyivindependent.com/japan-pledges-3-5-billion-world-bank-2027-budget-support-to-ukraine-zelensky-says/"
+        }
+      ],
+      "audience": [
+        "804",
+        "392"
+      ],
+      "checkedBy": "ai"
+    },
+    {
+      "id": "20261219-un-security-council-condemns-killing-of-four-nep",
+      "brief": true,
+      "topic": "World",
+      "sub": "In brief",
+      "region": "Middle East",
+      "countries": [
+        "524",
+        "376",
+        "760"
+      ],
+      "headline": "UN Security Council condemns killing of four Nepali peacekeepers by Israeli fire",
+      "dek": "An artillery shell hit their UN post in the Golan Heights, Syrian territory occupied by Israel, on 16 December.",
+      "body": [
+        "Israel said its fire hit the post by accident, expressed regret and announced an investigation.",
+        "On 18 December the council called for a UN investigation."
+      ],
+      "keyPoints": [],
+      "impacts": [],
+      "whyItMatters": "",
+      "contested": false,
+      "developing": false,
+      "readMin": 1,
+      "publishedAt": "2026-12-19T14:17:41Z",
+      "importance": 59,
+      "sources": [
+        {
+          "name": "timesofoman.com",
+          "url": "https://timesofoman.com/article/180532-nepal-fm-shisir-khanal-to-visit-israel-syria-after-four-undof-peacekeepers-killed-in-artillery-strike"
+        },
+        {
+          "name": "bignewsnetwork.com",
+          "url": "http://www.bignewsnetwork.com/news/279513001/un-security-council-condemns-killing-of-peacekeepers-in-golan-heights"
+        }
+      ],
+      "audience": [
+        "524",
+        "376",
+        "760"
+      ],
+      "checkedBy": "ai"
+    },
+    {
+      "id": "20261219-ukraine-charges-a-man-over-kyiv-car-bombing-that",
+      "brief": true,
+      "topic": "World",
+      "sub": "In brief",
+      "region": "Europe",
+      "countries": [
+        "804",
+        "643",
+        "112"
+      ],
+      "headline": "Ukraine charges a man over Kyiv car bombing that killed a military commander",
+      "dek": "Ukraine's security service said on 19 December that he acted on orders from Russian intelligence and fled to Belarus.",
+      "body": [
+        "The bombing on 11 December killed four people in the centre of the capital.",
+        "The service said the attackers used invitations to a fake defence industry event to lure officers into the vehicle."
+      ],
+      "keyPoints": [],
+      "impacts": [],
+      "whyItMatters": "",
+      "contested": false,
+      "developing": false,
+      "readMin": 1,
+      "publishedAt": "2026-12-19T14:17:41Z",
+      "importance": 52,
+      "sources": [
+        {
+          "name": "manilatimes.net",
+          "url": "https://www.manilatimes.net/2026/12/19/world/ukraine-charges-suspect-over-car-bombing-that-killed-military-commander-in-kyiv/2494773"
+        },
+        {
+          "name": "asianimage.co.uk",
+          "url": "https://www.asianimage.co.uk/news/national/26832249.ukraine-charges-suspect-kyiv-car-bombing-killed-military-commander/"
+        }
+      ],
+      "audience": [
+        "804",
+        "643",
+        "112"
+      ],
+      "checkedBy": "ai"
+    },
+    {
+      "id": "20261219-us-lifts-sanctions-on-nine-tankers-it-had-linked",
+      "brief": true,
+      "topic": "Economy",
+      "sub": "In brief",
+      "region": "Middle East",
+      "countries": [
+        "840",
+        "364",
+        "368",
+        "784"
+      ],
+      "headline": "US lifts sanctions on nine tankers it had linked to smuggling of Iranian oil",
+      "dek": "The US Treasury also removed six companies from its sanctions list on 18 December, The Jerusalem Post reported.",
+      "body": [
+        "The notice gave no reason.",
+        "In 2025 the Treasury accused the network of mixing Iranian oil with Iraqi oil and selling it as Iraqi."
+      ],
+      "keyPoints": [],
+      "impacts": [],
+      "whyItMatters": "",
+      "contested": false,
+      "developing": false,
+      "readMin": 1,
+      "publishedAt": "2026-12-19T14:17:41Z",
+      "importance": 46,
+      "sources": [
+        {
+          "name": "The Jerusalem Post",
+          "url": "http://www.jpost.com/middle-east/iran-news/article-918688"
+        }
+      ],
+      "audience": [
+        "840",
+        "364",
+        "368",
+        "784"
+      ],
+      "checkedBy": "ai"
+    },
     {
       "id": "20261219-israel-s-prime-minister-says-troops-will-stay-in",
       "brief": true,
@@ -341,7 +1280,7 @@
       },
       "imageAlt": "Map showing the Strait of Hormuz between Iran and Oman",
       "checkedBy": "ai",
-      "importance": 80,
+      "importance": 76,
       "image": {
         "src": "img/20261219-iran-says-mines-hit-two-tankers-in-hormuz-shippi-1600.jpg",
         "width": 1600,
@@ -459,7 +1398,7 @@
       },
       "imageAlt": "The Bank of Japan headquarters building in Tokyo, seen from the street",
       "checkedBy": "ai",
-      "importance": 58,
+      "importance": 62,
       "audience": [
         "392"
       ]
@@ -552,7 +1491,7 @@
       },
       "imageAlt": "An oil tanker sailing on calm, open sea under a clear sky",
       "checkedBy": "ai",
-      "importance": 76,
+      "importance": 74,
       "image": {
         "src": "img/20261219-oil-price-rises-5-5-per-cent-in-a-week-as-iran-s-1600.jpg",
         "width": 1600,
@@ -656,7 +1595,7 @@
       },
       "imageAlt": "Rows of green corn growing in a field on a farm in the United States",
       "checkedBy": "ai",
-      "importance": 50,
+      "importance": 52,
       "image": {
         "src": "img/20261219-us-senate-passes-five-year-farm-bill-and-delays-1600.jpg",
         "width": 1600,
@@ -888,7 +1827,7 @@
       },
       "imageAlt": "Ethiopian birr banknotes laid out on a plain table",
       "checkedBy": "ai",
-      "importance": 24,
+      "importance": 27,
       "image": {
         "src": "img/20261219-ethiopia-s-central-bank-proposes-tripling-the-mi-1600.jpg",
         "width": 1600,
@@ -996,7 +1935,7 @@
       },
       "imageAlt": "Euro banknotes and coins laid out on a plain table",
       "checkedBy": "ai",
-      "importance": 32,
+      "importance": 35,
       "image": {
         "src": "img/20261219-ecb-tracker-shows-agreed-pay-growth-of-2-7-in-20-1600.jpg",
         "width": 1600,
@@ -1122,7 +2061,7 @@
       },
       "imageAlt": "Rows of new cars parked outside a car dealership",
       "checkedBy": "ai",
-      "importance": 30,
+      "importance": 33,
       "image": {
         "src": "img/20261219-canada-s-retail-sales-fell-1-0-in-october-led-by-1600.jpg",
         "width": 1600,
@@ -1217,7 +2156,7 @@
       },
       "imageAlt": "Solar panels on a flat rooftop under a clear blue sky",
       "checkedBy": "ai",
-      "importance": 33,
+      "importance": 40,
       "audience": [
         "192"
       ]
@@ -1310,7 +2249,7 @@
       },
       "imageAlt": "A mobile phone showing a QR code for payment on a shop counter",
       "checkedBy": "ai",
-      "importance": 48,
+      "importance": 55,
       "audience": [
         "458"
       ]
@@ -2963,5 +3902,5 @@
   ],
   "marketsSample": false,
   "marketsUpdatedAt": "2026-12-19T10:42:48+00:00",
-  "rankedAt": "2026-12-19T11:51:42Z"
+  "rankedAt": "2026-12-19T14:17:54Z"
 }
