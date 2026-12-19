@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T14:20:27Z",
+  "updatedAt": "2026-12-19T14:26:59Z",
   "sample": false,
   "articles": [
     {
@@ -15,24 +15,17 @@
       "body": [
         "France's 2027 budget was finally adopted late on Friday 18 December 2026. The government used a special clause in the constitution to pass it without a vote by lawmakers on the budget itself.",
         "Far-left parties responded with four no-confidence motions. These are votes that can force a government out if enough lawmakers support them. All four failed, so the government stays and the budget stands.",
-        "Other opposition parties chose not to bring down the government and force new elections, according to one news report.",
-        "The government does not have a majority in parliament, the elected body that debates and passes laws. The clause lets it pass a budget without a vote. Lawmakers can then ask for a no-confidence vote.",
-        "France's budget comes in two parts. One covers social security, and the other covers central government spending. Both parts have now been approved.",
+        "The government does not have a majority in parliament, the elected body that debates and passes laws. It had already survived several no-confidence votes before the final four on Friday.",
+        "It survived because of costly concessions to the far-right National Rally, the largest single party in parliament, Reuters reported.",
         "This is the president's last budget. He is due to step down next year after two terms.",
-        "The prime minister passed the budget in stages. The government had already survived several no-confidence votes earlier in the week before the final four on Friday.",
-        "Two reports said it survived largely because of concessions to the far-right National Rally, the largest single party in parliament. Reuters described these concessions as costly.",
-        "One report said France has seen nationwide protests since September over the rising cost of living. Protesters have also called for more spending on education.",
-        "The government wants to cut the budget deficit, the gap when a government spends more than it collects. This year's deficit is projected at 5.4 percent of economic output. The economy minister said the budget would bring that down to 5 percent next year. One report said this would still be among the largest deficits in the European Union.",
-        "The same report said the government needs to find savings of €47 billion in 2027 alone. It said around two-thirds of its planned savings are projected to come from tax increases.",
-        "Growth has also become weaker than planned for. The week before the budget passed, France lowered its growth forecast for 2027 from 1 percent to 0.5 percent. Two reports said this means the government will need extra savings to reach its deficit target. Reuters also reported sharp falls in consumer spending and business investment.",
-        "France already owes a lot. Its public debt, the total a government owes, is around 120 percent of GDP, according to one report. The EU limit is 60 percent.",
-        "The prime minister told lawmakers the budget was sound and honest. He accepted that some reforms may be hard on the French public. The economy minister said the plan would bring down the deficit, and praised lawmakers for acting responsibly.",
-        "Left-wing parties criticised the budget for cutting social security while spending more on the military and police. They also objected to the loss of civil service jobs. Another complaint was that immigrants would wait longer to receive certain state services.",
+        "The government wants to cut the budget deficit, the gap when a government spends more than it collects. This year's deficit is projected at 5.4 percent of economic output. The target for next year is 5 percent.",
+        "That has become harder. The week before the budget passed, France lowered its growth forecast for 2027 from 1 percent to 0.5 percent, so the government will need extra savings. Reuters also reported sharp falls in consumer spending and business investment.",
+        "The government needs savings of €47 billion in 2027, the news site Ghanamma.com reported. Tax rises, some of them on large companies and wealthy pensioners, are expected to provide around two-thirds of the savings.",
+        "The prime minister told lawmakers the budget was sound and honest. He accepted that some reforms may be hard on the French public. The economy minister said the plan would bring down the deficit.",
+        "Left-wing parties criticised the budget for cutting social security while spending more on the military and police. They also objected to the loss of civil service jobs, and to immigrants waiting longer for certain state services.",
         "It is not certain that France will meet its deficit target. The High Council for Public Finances, which checks the government's spending plans, said on Friday that the target could be met. But it warned that the risks are mostly unfavourable.",
-        "It is also not known how a legal check on some of the spending plans will end. One report said lawmakers have sent them to the Constitutional Council. This court decides whether laws fit the constitution.",
-        "Lawmakers are now on a break, which lasts until 4 January. Their session then finishes at the end of February, before the presidential election.",
-        "The French will choose a new president in two rounds of voting in April and May 2027. Reuters said the budget's approval allows the minority government to continue until then. One report said new parliamentary elections are also likely next year.",
-        "The prime minister said the risk of a financial crisis before spring is remote. He made an exception for a major outside shock and for a few of the election candidates' proposals."
+        "Lawmakers have also sent some of the spending plans to the Constitutional Council. This court decides whether laws fit the constitution.",
+        "Parliament is on a break until 4 January. The French will choose a new president in two rounds of voting in April and May 2027. Reuters said the budget's approval allows the minority government to continue until then."
       ],
       "keyPoints": [
         "France's 2027 budget is now fully adopted.",
@@ -63,7 +56,7 @@
           "url": "https://www.france24.com/en/french-parliament-passes-2027-budget-as-no-confidence-measures-fail"
         }
       ],
-      "readMin": 3,
+      "readMin": 2,
       "developing": false,
       "publishedAt": "2026-12-19T14:17:41Z",
       "views": {
@@ -76,55 +69,43 @@
           "heading": "What happened",
           "paragraphs": [
             "France's 2027 budget was finally adopted late on Friday 18 December 2026. The government used a special clause in the constitution to pass it without a vote by lawmakers on the budget itself.",
-            "Far-left parties responded with four no-confidence motions. These are votes that can force a government out if enough lawmakers support them. All four failed, so the government stays and the budget stands.",
-            "Other opposition parties chose not to bring down the government and force new elections, according to one news report."
+            "Far-left parties responded with four no-confidence motions. These are votes that can force a government out if enough lawmakers support them. All four failed, so the government stays and the budget stands."
           ]
         },
         {
           "heading": "Background",
           "paragraphs": [
-            "The government does not have a majority in parliament, the elected body that debates and passes laws. The clause lets it pass a budget without a vote. Lawmakers can then ask for a no-confidence vote.",
-            "France's budget comes in two parts. One covers social security, and the other covers central government spending. Both parts have now been approved.",
+            "The government does not have a majority in parliament, the elected body that debates and passes laws. It had already survived several no-confidence votes before the final four on Friday.",
+            "It survived because of costly concessions to the far-right National Rally, the largest single party in parliament, Reuters reported.",
             "This is the president's last budget. He is due to step down next year after two terms."
-          ]
-        },
-        {
-          "heading": "How we got here",
-          "paragraphs": [
-            "The prime minister passed the budget in stages. The government had already survived several no-confidence votes earlier in the week before the final four on Friday.",
-            "Two reports said it survived largely because of concessions to the far-right National Rally, the largest single party in parliament. Reuters described these concessions as costly.",
-            "One report said France has seen nationwide protests since September over the rising cost of living. Protesters have also called for more spending on education."
           ]
         },
         {
           "heading": "The evidence",
           "paragraphs": [
-            "The government wants to cut the budget deficit, the gap when a government spends more than it collects. This year's deficit is projected at 5.4 percent of economic output. The economy minister said the budget would bring that down to 5 percent next year. One report said this would still be among the largest deficits in the European Union.",
-            "The same report said the government needs to find savings of €47 billion in 2027 alone. It said around two-thirds of its planned savings are projected to come from tax increases.",
-            "Growth has also become weaker than planned for. The week before the budget passed, France lowered its growth forecast for 2027 from 1 percent to 0.5 percent. Two reports said this means the government will need extra savings to reach its deficit target. Reuters also reported sharp falls in consumer spending and business investment.",
-            "France already owes a lot. Its public debt, the total a government owes, is around 120 percent of GDP, according to one report. The EU limit is 60 percent."
+            "The government wants to cut the budget deficit, the gap when a government spends more than it collects. This year's deficit is projected at 5.4 percent of economic output. The target for next year is 5 percent.",
+            "That has become harder. The week before the budget passed, France lowered its growth forecast for 2027 from 1 percent to 0.5 percent, so the government will need extra savings. Reuters also reported sharp falls in consumer spending and business investment.",
+            "The government needs savings of €47 billion in 2027, the news site Ghanamma.com reported. Tax rises, some of them on large companies and wealthy pensioners, are expected to provide around two-thirds of the savings."
           ]
         },
         {
           "heading": "Different views",
           "paragraphs": [
-            "The prime minister told lawmakers the budget was sound and honest. He accepted that some reforms may be hard on the French public. The economy minister said the plan would bring down the deficit, and praised lawmakers for acting responsibly.",
-            "Left-wing parties criticised the budget for cutting social security while spending more on the military and police. They also objected to the loss of civil service jobs. Another complaint was that immigrants would wait longer to receive certain state services."
+            "The prime minister told lawmakers the budget was sound and honest. He accepted that some reforms may be hard on the French public. The economy minister said the plan would bring down the deficit.",
+            "Left-wing parties criticised the budget for cutting social security while spending more on the military and police. They also objected to the loss of civil service jobs, and to immigrants waiting longer for certain state services."
           ]
         },
         {
           "heading": "What is still unclear",
           "paragraphs": [
             "It is not certain that France will meet its deficit target. The High Council for Public Finances, which checks the government's spending plans, said on Friday that the target could be met. But it warned that the risks are mostly unfavourable.",
-            "It is also not known how a legal check on some of the spending plans will end. One report said lawmakers have sent them to the Constitutional Council. This court decides whether laws fit the constitution."
+            "Lawmakers have also sent some of the spending plans to the Constitutional Council. This court decides whether laws fit the constitution."
           ]
         },
         {
           "heading": "What happens next",
           "paragraphs": [
-            "Lawmakers are now on a break, which lasts until 4 January. Their session then finishes at the end of February, before the presidential election.",
-            "The French will choose a new president in two rounds of voting in April and May 2027. Reuters said the budget's approval allows the minority government to continue until then. One report said new parliamentary elections are also likely next year.",
-            "The prime minister said the risk of a financial crisis before spring is remote. He made an exception for a major outside shock and for a few of the election candidates' proposals."
+            "Parliament is on a break until 4 January. The French will choose a new president in two rounds of voting in April and May 2027. Reuters said the budget's approval allows the minority government to continue until then."
           ]
         }
       ],
@@ -169,7 +150,8 @@
         "provider": "commons",
         "approved": true,
         "auto": true
-      }
+      },
+      "updatedAt": "2026-12-19T14:26:59Z"
     },
     {
       "id": "20261219-drones-hit-three-merchant-ships-off-romania-s-bl",
@@ -504,28 +486,19 @@
       "headline": "US moves ahead with nearly $7 billion in arms sales to Israel despite objections",
       "dek": "The State Department says Congress was fully consulted. Lawmakers have 15 days to try to block the sales.",
       "body": [
-        "The US State Department formally told Congress on 18 December that it plans to sell more weapons to Israel. The proposed sales are worth nearly $7 billion. They include heavy bombs, guided weapons for fighter jets and missiles for air defence.",
-        "Two senior Democrats had been holding up the bomb package, worth $2.8 billion, since September. The administration went ahead without their approval. Both lawmakers criticised the decision.",
-        "The State Department said the sales were fully consulted with Congress. It said they would help important security partners defend themselves and would benefit the US defence industry.",
-        "Smaller sales to the United Arab Emirates (UAE), El Salvador and Georgia are also moving ahead. The weapons for the UAE are mainly machine guns, while the other two countries would get rifles.",
-        "Large US arms sales abroad usually go through two stages. First comes an informal review by senior members of both parties on two committees, one in each chamber of Congress. They can hold up a deal at this point, Garowe Online reported.",
-        "The law does not force a government to respect those objections. However, both Republican and Democratic governments have usually done so, according to the same report.",
-        "The second stage is the formal notice to Congress. For most major sales to Israel, lawmakers then have 15 days to pass legislation to block them. That clock keeps running during a recess, when Congress does not meet.",
-        "Israel launched its war in Gaza after Hamas attacked Israel on 7 October 2023. A ceasefire, an agreement to stop fighting, was brokered by the US and took effect in October 2025. Israel has continued to carry out attacks in Gaza since then, The National and Gulf News reported.",
-        "In February 2026, the US and Israel attacked Iran. The National reported that this set off a wider regional conflict and disrupted global energy supplies.",
-        "Politics has since shifted in both countries. Israel has a new prime minister, after the previous leader was voted out of office. In the US, Democrats made large gains in the November elections and are due to control both chambers of Congress in January.",
-        "Details of the weapons come mainly from The New York Times, which cited State Department documents. It reported that the $2.8 billion package includes 40,000 heavy bombs.",
-        "Each of the bombs weighs 2,000 pounds, or about 900 kg. The same package includes warheads designed to break into bunkers.",
-        "A separate deal, worth $3.2 billion, would have Boeing supply guided weapons for Israel's fighter jets. Another $1 billion would pay for interceptor missiles for Israel's air defence.",
-        "In all, the State Department notified Congress of 13 arms sales cases, worth nearly $7.8 billion, the news agency ANI reported. That total covers all four countries, not only Israel.",
-        "The State Department says the US commitment to Israel's security is firm. It says the weapons would help Israel refill stocks used over years of defending itself. It named Hamas, Hezbollah and other threats backed by Iran.",
-        "The senior Democrat on the Senate Foreign Relations Committee called the sales premature and asked the administration to reverse them. She welcomed signs that Israel's new government would take a different approach. But she said Israel should fully respect the Gaza ceasefire and stop settlement expansion in the West Bank. She also wants a credible path to a Palestinian state.",
-        "The two sides also disagree about the process. The senator said the move disregarded her concerns and the role Congress plays in arms sales. The senior Democrat on the House Foreign Affairs Committee accused the administration of using the holidays to keep Congress in the dark. The State Department says lawmakers were fully consulted.",
-        "Reports differ on the value of the sales to Israel. Several say nearly $7 billion, a figure that in two reports includes the air defence missiles. The National put the value at more than $6 billion, and Gulf News at $6 billion.",
-        "Reports also describe the stage of the deal differently. Gulf News said the White House had approved the sale. Garowe Online and ANI describe proposed sales that Congress has been formally told about and has 15 days to block.",
-        "How the weapons would be used is also in dispute. The senior House Democrat said he was concerned they could be used in Lebanon and Gaza in ways that break US and international law. That is a concern he raised, not a finding.",
-        "The US president is due to host Israel's prime minister on 22 December. They are expected to meet at the president's Mar-a-Lago resort in Florida.",
-        "The 15-day period will end shortly before the new Congress takes office on 3 January. Garowe Online reported that the timing leaves lawmakers little chance to challenge the sales before they return. To stop the sales in that time, Congress would have to pass legislation."
+        "The US State Department formally told Congress on 18 December that it plans to sell more weapons to Israel, worth nearly $7 billion.",
+        "Two senior Democrats had been holding up one part of the plan, a package of heavy bombs, since September. The administration went ahead without their approval.",
+        "The State Department notified Congress of 13 arms sales cases in all, to four countries. The others are the United Arab Emirates, El Salvador and Georgia, whose sales are much smaller.",
+        "Large US arms sales abroad usually go through two stages. First, senior members of both parties on two committees look at the plan informally. They can hold it up. The law does not force a government to respect their objections, but governments of both parties have usually done so.",
+        "The second stage is the formal notice to Congress. For most major sales to Israel, lawmakers then have 15 days to pass a law to block them. The days keep counting even when Congress is on a break.",
+        "Israel has continued to strike Gaza since a ceasefire brokered by the US took effect in October 2025, The National and Gulf News reported.",
+        "Details of the weapons come mainly from The New York Times, which cited State Department documents. The bomb package is worth $2.8 billion. It includes 40,000 bombs of 2,000 pounds each, about 900 kg, and warheads designed to break into bunkers.",
+        "In a separate deal worth $3.2 billion, Boeing would supply guided weapons for Israel's fighter jets. Another $1 billion would pay for missiles for Israel's air defence.",
+        "The State Department says the weapons would help Israel refill stocks used over years of defending itself against Hamas, Hezbollah and other threats backed by Iran. It says Congress was fully consulted and that the sales benefit the US defence industry.",
+        "The senior Democrat on the Senate Foreign Relations Committee called the sales premature and asked the administration to reverse them. She said Israel should fully respect the Gaza ceasefire and stop expanding settlements in the West Bank.",
+        "Her counterpart on the House Foreign Affairs Committee accused the administration of using the holidays to keep Congress in the dark. He said he was concerned the weapons could be used in Lebanon and Gaza in ways that break US and international law.",
+        "The US president is due to host Israel's new prime minister in Florida on 22 December.",
+        "The 15 days end shortly before a new Congress takes office on 3 January, when Democrats are due to take control of both chambers. Garowe Online reported that this leaves lawmakers little chance to challenge the sales in time."
       ],
       "keyPoints": [
         "The US formally notified Congress of the planned sales on 18 December.",
@@ -561,7 +534,7 @@
           "url": "https://www.jpost.com/international/article-918679"
         }
       ],
-      "readMin": 4,
+      "readMin": 2,
       "developing": false,
       "publishedAt": "2026-12-19T14:17:41Z",
       "views": {
@@ -573,58 +546,39 @@
         {
           "heading": "What happened",
           "paragraphs": [
-            "The US State Department formally told Congress on 18 December that it plans to sell more weapons to Israel. The proposed sales are worth nearly $7 billion. They include heavy bombs, guided weapons for fighter jets and missiles for air defence.",
-            "Two senior Democrats had been holding up the bomb package, worth $2.8 billion, since September. The administration went ahead without their approval. Both lawmakers criticised the decision.",
-            "The State Department said the sales were fully consulted with Congress. It said they would help important security partners defend themselves and would benefit the US defence industry.",
-            "Smaller sales to the United Arab Emirates (UAE), El Salvador and Georgia are also moving ahead. The weapons for the UAE are mainly machine guns, while the other two countries would get rifles."
+            "The US State Department formally told Congress on 18 December that it plans to sell more weapons to Israel, worth nearly $7 billion.",
+            "Two senior Democrats had been holding up one part of the plan, a package of heavy bombs, since September. The administration went ahead without their approval.",
+            "The State Department notified Congress of 13 arms sales cases in all, to four countries. The others are the United Arab Emirates, El Salvador and Georgia, whose sales are much smaller."
           ]
         },
         {
           "heading": "Background",
           "paragraphs": [
-            "Large US arms sales abroad usually go through two stages. First comes an informal review by senior members of both parties on two committees, one in each chamber of Congress. They can hold up a deal at this point, Garowe Online reported.",
-            "The law does not force a government to respect those objections. However, both Republican and Democratic governments have usually done so, according to the same report.",
-            "The second stage is the formal notice to Congress. For most major sales to Israel, lawmakers then have 15 days to pass legislation to block them. That clock keeps running during a recess, when Congress does not meet."
-          ]
-        },
-        {
-          "heading": "How we got here",
-          "paragraphs": [
-            "Israel launched its war in Gaza after Hamas attacked Israel on 7 October 2023. A ceasefire, an agreement to stop fighting, was brokered by the US and took effect in October 2025. Israel has continued to carry out attacks in Gaza since then, The National and Gulf News reported.",
-            "In February 2026, the US and Israel attacked Iran. The National reported that this set off a wider regional conflict and disrupted global energy supplies.",
-            "Politics has since shifted in both countries. Israel has a new prime minister, after the previous leader was voted out of office. In the US, Democrats made large gains in the November elections and are due to control both chambers of Congress in January."
+            "Large US arms sales abroad usually go through two stages. First, senior members of both parties on two committees look at the plan informally. They can hold it up. The law does not force a government to respect their objections, but governments of both parties have usually done so.",
+            "The second stage is the formal notice to Congress. For most major sales to Israel, lawmakers then have 15 days to pass a law to block them. The days keep counting even when Congress is on a break.",
+            "Israel has continued to strike Gaza since a ceasefire brokered by the US took effect in October 2025, The National and Gulf News reported."
           ]
         },
         {
           "heading": "The evidence",
           "paragraphs": [
-            "Details of the weapons come mainly from The New York Times, which cited State Department documents. It reported that the $2.8 billion package includes 40,000 heavy bombs.",
-            "Each of the bombs weighs 2,000 pounds, or about 900 kg. The same package includes warheads designed to break into bunkers.",
-            "A separate deal, worth $3.2 billion, would have Boeing supply guided weapons for Israel's fighter jets. Another $1 billion would pay for interceptor missiles for Israel's air defence.",
-            "In all, the State Department notified Congress of 13 arms sales cases, worth nearly $7.8 billion, the news agency ANI reported. That total covers all four countries, not only Israel."
+            "Details of the weapons come mainly from The New York Times, which cited State Department documents. The bomb package is worth $2.8 billion. It includes 40,000 bombs of 2,000 pounds each, about 900 kg, and warheads designed to break into bunkers.",
+            "In a separate deal worth $3.2 billion, Boeing would supply guided weapons for Israel's fighter jets. Another $1 billion would pay for missiles for Israel's air defence."
           ]
         },
         {
           "heading": "Different views",
           "paragraphs": [
-            "The State Department says the US commitment to Israel's security is firm. It says the weapons would help Israel refill stocks used over years of defending itself. It named Hamas, Hezbollah and other threats backed by Iran.",
-            "The senior Democrat on the Senate Foreign Relations Committee called the sales premature and asked the administration to reverse them. She welcomed signs that Israel's new government would take a different approach. But she said Israel should fully respect the Gaza ceasefire and stop settlement expansion in the West Bank. She also wants a credible path to a Palestinian state.",
-            "The two sides also disagree about the process. The senator said the move disregarded her concerns and the role Congress plays in arms sales. The senior Democrat on the House Foreign Affairs Committee accused the administration of using the holidays to keep Congress in the dark. The State Department says lawmakers were fully consulted."
-          ]
-        },
-        {
-          "heading": "What is still unclear",
-          "paragraphs": [
-            "Reports differ on the value of the sales to Israel. Several say nearly $7 billion, a figure that in two reports includes the air defence missiles. The National put the value at more than $6 billion, and Gulf News at $6 billion.",
-            "Reports also describe the stage of the deal differently. Gulf News said the White House had approved the sale. Garowe Online and ANI describe proposed sales that Congress has been formally told about and has 15 days to block.",
-            "How the weapons would be used is also in dispute. The senior House Democrat said he was concerned they could be used in Lebanon and Gaza in ways that break US and international law. That is a concern he raised, not a finding."
+            "The State Department says the weapons would help Israel refill stocks used over years of defending itself against Hamas, Hezbollah and other threats backed by Iran. It says Congress was fully consulted and that the sales benefit the US defence industry.",
+            "The senior Democrat on the Senate Foreign Relations Committee called the sales premature and asked the administration to reverse them. She said Israel should fully respect the Gaza ceasefire and stop expanding settlements in the West Bank.",
+            "Her counterpart on the House Foreign Affairs Committee accused the administration of using the holidays to keep Congress in the dark. He said he was concerned the weapons could be used in Lebanon and Gaza in ways that break US and international law."
           ]
         },
         {
           "heading": "What happens next",
           "paragraphs": [
-            "The US president is due to host Israel's prime minister on 22 December. They are expected to meet at the president's Mar-a-Lago resort in Florida.",
-            "The 15-day period will end shortly before the new Congress takes office on 3 January. Garowe Online reported that the timing leaves lawmakers little chance to challenge the sales before they return. To stop the sales in that time, Congress would have to pass legislation."
+            "The US president is due to host Israel's new prime minister in Florida on 22 December.",
+            "The 15 days end shortly before a new Congress takes office on 3 January, when Democrats are due to take control of both chambers. Garowe Online reported that this leaves lawmakers little chance to challenge the sales in time."
           ]
         }
       ],
@@ -675,7 +629,8 @@
         "provider": "commons",
         "approved": true,
         "auto": true
-      }
+      },
+      "updatedAt": "2026-12-19T14:26:59Z"
     },
     {
       "id": "20261219-un-security-council-plans-a-caretaker-chief-afte",
