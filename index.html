@@ -862,6 +862,10 @@ html[data-numbers=on] .numrow .off,html:not([data-numbers=on]) .numrow .on{displ
 .phome{display:grid;gap:16px}
 @media(min-width:900px){.phome{grid-template-columns:3fr 2fr}}
 .phome>div{padding:18px 20px 12px}
+.phome>[hidden]{display:none}
+@media(min-width:900px){.phome.one{grid-template-columns:1fr}}
+.brt{margin:2px 0 0;font:400 15px/1.5 var(--sans);color:var(--soft)}
+#inshort .btn{margin:8px 0 10px}
 .phome h2{font:700 22px/1.2 var(--sans);letter-spacing:-.02em;margin:0 0 8px}
 .phome .prow a{min-height:24px}
 .phome .seeall{display:inline-flex;align-items:center;min-height:44px}
@@ -952,6 +956,11 @@ html[data-numbers=on] .numrow .off,html:not([data-numbers=on]) .numrow .on{displ
    <section class="fp-sec" id="top-stories" aria-labelledby="ts-h">
     <div class="fp-sh"><h2 id="ts-h" tabindex="-1" data-edit="home.top" data-edit-label="Title of this part">More stories</h2><span class="meta" id="prog"></span></div>
     <div class="fp-bento" id="tgrid"><div class="skel" style="height:360px"></div><div class="skel" style="height:360px"></div></div>
+   </section>
+
+   <section class="fp-sec phome" id="inshort" aria-label="More news" hidden>
+    <div class="fp-panel" id="br-box"><h2 tabindex="-1">News in brief</h2><div id="br-list"></div><button class="btn ghost" type="button" id="br-more">Show more</button></div>
+    <div class="fp-panel" id="el-box"><h2 tabindex="-1">From other countries</h2><div id="el-list"></div><button class="btn ghost" type="button" id="el-more">Show more</button></div>
    </section>
 
    <div class="numrow"><span class="off">Like numbers? See prices, interest rates and a check on your pay.</span><span class="on">You also see prices, interest rates and the pay check.</span><button class="btn ghost" type="button" id="numbtn" aria-pressed="false"><span class="off">Show the numbers</span><span class="on">Hide the numbers</span></button></div>
@@ -1312,10 +1321,13 @@ const rankFront = (list) => list.map((a, i) => [a, storyScore(a), i]).sort((p, q
 let ZONE = null;
 const homeIso = () => store.get('ripple-country') || ZONE || guessCountry();
 const forReader = (a, home = homeIso()) => !(a.audience || []).length || a.audience.includes(home);
-const frontAll = () => ARTS.filter((a) => !a.offFront);
+const frontAll = () => ARTS.filter((a) => !a.offFront && !a.brief);
+/* the top of the page is for the last 24 hours (a day and a half for very big news); older stories come after the new ones */
+const isRecent = (a) => ageH(a.updatedAt || a.publishedAt) <= ((a.importance || 0) >= 75 ? 36 : 24);
+const newestFirst = (list) => [...list.filter(isRecent), ...list.filter((a) => !isRecent(a))];
 /* on a quiet day the page is filled up to four stories with the most important ones from elsewhere, after the reader's own */
 function makeFront() {
-  const home = homeIso(), all = frontAll(), mine = rankFront(all.filter((a) => forReader(a, home)));
+  const home = homeIso(), all = frontAll(), mine = newestFirst(rankFront(all.filter((a) => forReader(a, home))));
   if (mine.length >= 4) return mine;
   const rest = rankFront(all.filter((a) => !mine.includes(a))), big = rest.filter((a) => a.topic === 'World'); // another country's money news comes last
   return [...mine, ...big, ...rest.filter((a) => !big.includes(a))].slice(0, 4);
@@ -1487,13 +1499,27 @@ function renderProgress() {
 }
 /* "Today in one minute": the next most important stories after the lead, headline only, and then it ends */
 function renderLatest() {
-  const left = frontAll().length - FRONT.length;
   const upd = NEWS && NEWS.updatedAt ? new Date(NEWS.updatedAt) : null;
   const when = upd && !isNaN(upd) ? `Updated ${timeEl(NEWS.updatedAt, upd.toLocaleTimeString([], { hour: '2-digit', minute: '2-digit' }))} · ` : '';
-  $('#latest-box').innerHTML = `<ol>${FRONT.slice(1, afterList()).map((a) => `<li><div><a href="${pageOf(a.id)}">${esc(a.headline)}</a><span class="meta">${(a.audience || []).length && forReader(a) ? '<b class="isnew">For your country</b>' : ''}${newTag(a)}<span>${esc(a.topic)} · ${timeEl(a.publishedAt, ago(a.publishedAt))}</span>${srcLine(a)}</span></div></li>`).join('')}</ol><p class="lt-foot">${when}${left ? `${plural(left, 'story', 'stories')} that mostly ${left === 1 ? 'matters' : 'matter'} in other countries ${left === 1 ? 'is' : 'are'} not shown here. ` : ''}<a href="a/">Every story we have published</a> · <a href="#search">Search</a></p>`;
+  $('#latest-box').innerHTML = `<ol>${FRONT.slice(1, afterList()).map((a) => `<li><div><a href="${pageOf(a.id)}">${esc(a.headline)}</a><span class="meta">${(a.audience || []).length && forReader(a) ? '<b class="isnew">For your country</b>' : ''}${newTag(a)}<span>${esc(a.topic)} · ${timeEl(a.publishedAt, ago(a.publishedAt))}</span>${srcLine(a)}</span></div></li>`).join('')}</ol><p class="lt-foot">${when}<a href="a/">Every story we have published</a> · <a href="#search">Search</a></p>`;
   const kp = smallEdition() && FRONT[0] ? (FRONT[0].keyPoints || []).slice(0, 3) : []; // room for the main story in short
   $('#rail-kp').innerHTML = kp.length ? `<h3>The main story in ${kp.length} points</h3><ul>${kp.map((p) => `<li>${esc(p)}</li>`).join('')}</ul>` : '';
 }
+/* two lists below the pictures: many short items, and the full stories that mostly matter somewhere else */
+const inShort = { br: 8, el: 8 };
+function renderShort() {
+  const row = (a) => `<div class="prow" data-id="${esc(a.id)}"><a href="${pageOf(a.id)}">${esc(a.headline)}</a>${a.brief ? `<p class="brt">${esc(a.dek)}</p>` : ''}<span class="meta">${newTag(a)} ${esc((a.countries || []).slice(0, 2).map(countryName).join(', ') || rname(a.region))} · ${timeEl(a.publishedAt, ago(a.publishedAt))}</span></div>`;
+  const score = (a) => storyScore(a) - (forReader(a) ? 0 : 25);
+  const br = newestFirst(ARTS.filter((a) => a.brief && !a.offFront).sort((a, b) => score(b) - score(a)));
+  const el = newestFirst(rankFront(frontAll().filter((a) => !FRONT.includes(a))));
+  [['br', br], ['el', el]].forEach(([k, list]) => {
+    $(`#${k}-box`).hidden = !list.length;
+    $(`#${k}-list`).innerHTML = list.slice(0, inShort[k]).map(row).join('');
+    $(`#${k}-more`).hidden = list.length <= inShort[k];
+  });
+  $('#inshort').hidden = !br.length && !el.length; $('#inshort').classList.toggle('one', !br.length || !el.length);
+}
+['br', 'el'].forEach((k) => $(`#${k}-more`).addEventListener('click', () => { const n = inShort[k]; inShort[k] += 12; renderShort(); const a = $$(`#${k}-list a`)[n]; if (a) a.focus(); }));
 function renderHighlights() {
   const mine = me ? me.iso_n3 : null, isMine = (a) => !!mine && (a.countries || []).includes(mine);
   const list = FRONT.slice(1).filter((a) => forLine(a)[0] === 'What it means for you'); // the lead's line is already at the top
@@ -2318,7 +2344,7 @@ const fileMsg = location.protocol === 'file:' ? ' Open the site through a web se
 const fail = (el, msg, retry) => { el.innerHTML = `<div class="err" style="grid-column:1/-1"><span>${esc(msg + fileMsg)}</span><button class="btn ghost sm" type="button">Try again</button></div>`; el.querySelector('button').onclick = retry; };
 function renderAll() {
   derive(); buildIndex();
-  renderEditionWords(); renderNav(); renderDevBar(); renderLead(); renderCountryList(); renderTop(); renderLatest(); renderHighlights(); renderTopics(); renderRegions(); renderTerms(); renderMarkets(); orderSections();
+  renderEditionWords(); renderNav(); renderDevBar(); renderLead(); renderCountryList(); renderTop(); renderLatest(); renderShort(); renderHighlights(); renderTopics(); renderRegions(); renderTerms(); renderMarkets(); orderSections();
   countriesDone.then(() => { const cs = COUNTRIES.some(figSample), ms = NEWS.marketsSample ?? NEWS.sample;
     $('#fine-note').textContent = NEWS.sample ? 'Prototype: all stories and figures are samples, not live news'
       : 'Stories written with AI from official and public sources, then checked.' + (cs || ms ? ` ${[cs && 'Some country figures', ms && 'market numbers'].filter(Boolean).join(' and ')} are still samples.` : ' Figures come from official sources, named next to each one.'); });

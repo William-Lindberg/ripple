@@ -1,7 +1,257 @@
 {
-  "updatedAt": "2026-12-19T11:35:58Z",
+  "updatedAt": "2026-12-19T12:16:33Z",
   "sample": false,
   "articles": [
+    {
+      "id": "20261219-israel-s-prime-minister-says-troops-will-stay-in",
+      "brief": true,
+      "topic": "World",
+      "sub": "In brief",
+      "region": "Middle East",
+      "countries": [
+        "376",
+        "275"
+      ],
+      "headline": "Israel's prime minister says troops will stay in Gaza for a very long time",
+      "dek": "Speaking at the Gaza border on 18 December, he said the war's goal of dismantling Hamas and Islamic Jihad had not been met.",
+      "body": [
+        "He said he saw no end to the deployment in the foreseeable future.",
+        "The same day, an Israeli strike in Gaza City killed two children, Gaza's civil defence spokesman said."
+      ],
+      "keyPoints": [],
+      "impacts": [],
+      "whyItMatters": "",
+      "contested": false,
+      "developing": false,
+      "readMin": 1,
+      "publishedAt": "2026-12-19T12:16:33Z",
+      "importance": 80,
+      "sources": [
+        {
+          "name": "Dawn",
+          "url": "https://www.dawn.com/news/2052174/eisenkot-says-israel-will-not-leave-gaza-for-foreseeable-future"
+        },
+        {
+          "name": "RTE News",
+          "url": "https://www.rte.ie/news/middle-east/2026/1218/1603414-israel-gaza/"
+        }
+      ],
+      "checkedBy": "ai"
+    },
+    {
+      "id": "20261219-trump-says-he-could-pull-us-troops-from-south-ko",
+      "brief": true,
+      "topic": "World",
+      "sub": "In brief",
+      "region": "East Asia",
+      "countries": [
+        "840",
+        "410",
+        "408"
+      ],
+      "headline": "US president says he could pull troops from South Korea without a deal",
+      "dek": "The US president said on 18 December that South Korea must agree terms on trade and military costs, PBS NewsHour reported.",
+      "body": [
+        "He was meeting South Korea's president.",
+        "He also said he expected a meeting with North Korea's leader to be scheduled sometime in 2027."
+      ],
+      "keyPoints": [],
+      "impacts": [],
+      "whyItMatters": "",
+      "contested": false,
+      "developing": false,
+      "readMin": 1,
+      "publishedAt": "2026-12-19T12:16:33Z",
+      "importance": 74,
+      "sources": [
+        {
+          "name": "South China Morning Post",
+          "url": "https://www.scmp.com/news/world/united-states-canada/article/3378683/trump-says-meeting-north-koreas-kim-jong-un-will-be-scheduled-next-year"
+        },
+        {
+          "name": "PBS NewsHour",
+          "url": "https://www.pbs.org/newshour/politics/trump-threatens-to-pull-u-s-troops-from-south-korea-unless-deal-on-trade-is-reached"
+        }
+      ],
+      "audience": [
+        "410",
+        "408",
+        "840",
+        "392"
+      ],
+      "checkedBy": "ai"
+    },
+    {
+      "id": "20261219-japan-releases-security-plan-to-prepare-for-a-lo",
+      "brief": true,
+      "topic": "World",
+      "sub": "In brief",
+      "region": "East Asia",
+      "countries": [
+        "392",
+        "408"
+      ],
+      "headline": "Japan releases security plan to prepare for a long conflict",
+      "dek": "The plan, published on 18 December, covers both the military and wider society.",
+      "body": [
+        "It moves Japan further from the pacifism, or rejection of war, it adopted after the Second World War.",
+        "North Korea's state media called Japan a war state and warned that more areas of the country could become targets."
+      ],
+      "keyPoints": [],
+      "impacts": [],
+      "whyItMatters": "",
+      "contested": false,
+      "developing": false,
+      "readMin": 1,
+      "publishedAt": "2026-12-19T12:16:33Z",
+      "importance": 66,
+      "sources": [
+        {
+          "name": "CNA",
+          "url": "https://www.channelnewsasia.com/east-asia/north-korea-japan-war-state-nuclear-6725266"
+        },
+        {
+          "name": "South China Morning Post",
+          "url": "https://www.scmp.com/news/asia/east-asia/article/3378626/north-korea-blasts-japans-conspiratorial-way-build-nuclear-submarines"
+        }
+      ],
+      "audience": [
+        "392",
+        "408",
+        "410",
+        "156",
+        "158",
+        "840"
+      ],
+      "checkedBy": "ai"
+    },
+    {
+      "id": "20261219-us-and-china-disagree-over-what-trump-told-xi-ab",
+      "brief": true,
+      "topic": "World",
+      "sub": "In brief",
+      "region": "East Asia",
+      "countries": [
+        "840",
+        "156",
+        "158"
+      ],
+      "headline": "US and China disagree over what their leaders said about Taiwan",
+      "dek": "China says the US president told its leader at a 15 December dinner in Miami that he does not support the views and actions of Taiwan's leader.",
+      "body": [
+        "The US State Department disputed China's account.",
+        "On 18 December, the US president said they had hardly discussed Taiwan."
+      ],
+      "keyPoints": [],
+      "impacts": [],
+      "whyItMatters": "",
+      "contested": false,
+      "developing": false,
+      "readMin": 1,
+      "publishedAt": "2026-12-19T12:16:33Z",
+      "importance": 62,
+      "sources": [
+        {
+          "name": "indiapost.com",
+          "url": "https://indiapost.com/didnt-really-talk-about-taiwan-trump-downplays-beijings-readout-of-xi-dinner/"
+        },
+        {
+          "name": "shanghaisun.com",
+          "url": "http://www.shanghaisun.com/news/279512760/didnt-really-talk-about-taiwan-trump-downplays-beijing-readout-of-xi-dinner"
+        }
+      ],
+      "audience": [
+        "158",
+        "156",
+        "840",
+        "392",
+        "410"
+      ],
+      "checkedBy": "ai"
+    },
+    {
+      "id": "20261219-egypt-signs-deal-to-help-train-new-police-recrui",
+      "brief": true,
+      "topic": "World",
+      "sub": "In brief",
+      "region": "Middle East",
+      "countries": [
+        "818",
+        "275"
+      ],
+      "headline": "Egypt signs deal to help train new police recruits for Gaza",
+      "dek": "The US-led Board of Peace, which oversees the Gaza ceasefire, announced the agreement on 17 December.",
+      "body": [
+        "Egyptian interior ministry institutions will deliver the training.",
+        "The board says it is a step towards a vetted Palestinian police force and the removal of weapons from Gaza."
+      ],
+      "keyPoints": [],
+      "impacts": [],
+      "whyItMatters": "",
+      "contested": false,
+      "developing": false,
+      "readMin": 1,
+      "publishedAt": "2026-12-19T12:16:33Z",
+      "importance": 56,
+      "sources": [
+        {
+          "name": "Dawn",
+          "url": "https://www.dawn.com/news/2052124/trump-led-board-of-peace-says-egypt-to-help-train-gaza-police"
+        },
+        {
+          "name": "Africanews",
+          "url": "http://www.africanews.com/2026/12/18/egypt-signs-deal-with-us-backed-board-of-peace-to-train-gaza-police/"
+        }
+      ],
+      "audience": [
+        "275",
+        "818",
+        "376"
+      ],
+      "checkedBy": "ai"
+    },
+    {
+      "id": "20261219-us-military-says-it-killed-three-people-in-a-str",
+      "brief": true,
+      "topic": "World",
+      "sub": "In brief",
+      "region": "Caribbean",
+      "countries": [
+        "840"
+      ],
+      "headline": "US military says it killed three people in a strike on a boat in the Caribbean",
+      "dek": "The military said the boat, hit on 17 December, was trafficking drugs, but gave no evidence.",
+      "body": [
+        "Such strikes have killed at least 253 people since September 2025, Al Jazeera reported.",
+        "The US president says they cut drug supply and overdose deaths; human rights groups call them unlawful killings."
+      ],
+      "keyPoints": [],
+      "impacts": [],
+      "whyItMatters": "",
+      "contested": false,
+      "developing": false,
+      "readMin": 1,
+      "publishedAt": "2026-12-19T12:16:33Z",
+      "importance": 54,
+      "sources": [
+        {
+          "name": "dailymirror.lk",
+          "url": "https://www.dailymirror.lk/breaking-news/US-military-strike-on-boat-in-the-Caribbean-kills-three-people/108-357608"
+        },
+        {
+          "name": "iheart.com",
+          "url": "https://wbex.iheart.com/content/2026-12-18-us-strike-kills-three-on-suspected-drug-boat-in-caribbean/"
+        }
+      ],
+      "audience": [
+        "840",
+        "780",
+        "862",
+        "170",
+        "218"
+      ],
+      "checkedBy": "ai"
+    },
     {
       "id": "20261219-iran-says-mines-hit-two-tankers-in-hormuz-shippi",
       "topic": "World",
