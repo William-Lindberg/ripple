@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T12:05:40Z",
+  "updatedAt": "2026-12-19T11:36:23Z",
   "sources": [
     {
       "iso": "840",
@@ -95,7 +95,7 @@
       "iso": "152",
       "country": "Chile",
       "source": "Biblioteca del Congreso Nacional (LeyChile)",
-      "ok": true
+      "ok": false
     },
     {
       "iso": "392",
@@ -123,6 +123,19 @@
       "source": "e-Gov Laws (Digital Agency)",
       "plainTitle": "Temporary cut in consumption tax on food and drink, and support payments for workers",
       "reach": 97
+    },
+    {
+      "id": "pt-71-a-2026-1206704943",
+      "iso": "620",
+      "country": "Portugal",
+      "date": "2026-12-18",
+      "dateKind": "published",
+      "title": "Lei n.º 71-A/2026: Regula os meios de contenção ou de treino e reforça os deveres de vigilância de animais de companhia, alterando o Decreto-Lei n.º 276/2001, de 17 de outubro.",
+      "lang": "pt",
+      "url": "https://diariodarepublica.pt/dr/detalhe/lei/71-a-2026-1206704943",
+      "source": "Diário da República",
+      "plainTitle": "Rules on restraint and training devices for pets and stronger duties to supervise them",
+      "reach": 60
     },
     {
       "id": "jp-508ac0000000097",
@@ -187,6 +200,20 @@
       "reach": 60
     },
     {
+      "id": "pl-2026-1728",
+      "iso": "616",
+      "country": "Poland",
+      "date": "2026-12-17",
+      "dateKind": "published",
+      "title": "Ustawa z dnia 6 listopada 2026 r. zmieniająca ustawę o zmianie ustawy - Prawo oświatowe oraz niektórych innych ustaw, ustawę o zmianie ustawy o systemie oświaty oraz niektórych innych ustaw oraz ustawę o rynku pracy i służbach zatrudnienia",
+      "lang": "pl",
+      "url": "https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20260001728",
+      "source": "Sejm (Journal of Laws)",
+      "plainTitle": "Changes to laws on schools, the education system, the labour market and job services",
+      "reach": 50,
+      "startsOn": "2026-12-18"
+    },
+    {
       "id": "se-sfs-2026-2163",
       "iso": "752",
       "country": "Sweden",
@@ -198,6 +225,29 @@
       "source": "Sveriges riksdag",
       "plainTitle": "Law on courts and judges",
       "reach": 25
+    },
+    {
+      "id": "ca-45-1-c-42",
+      "iso": "124",
+      "country": "Canada",
+      "date": "2026-12-16",
+      "dateKind": "signed",
+      "title": "Grocery and Housing Affordability Act",
+      "lang": "en",
+      "url": "https://www.parl.ca/legisinfo/en/bill/45-1/c-42",
+      "source": "Parliament of Canada (LEGISinfo)",
+      "plainTitle": "Measures on affordability and housing",
+      "reach": 75,
+      "card": {
+        "headline": "Canada raises its maximum groceries benefit by 50% for the 2026-2027 benefit year",
+        "changes": [
+          "The most a person can get from the Canada Groceries and Essentials Benefit goes up by 50% for the 2026-2027 benefit year.",
+          "The increase comes as an extra payment in January 2027. It is based on a person's 2025 tax return.",
+          "The law that bans non-Canadians from buying homes will end on January 1, 2029."
+        ],
+        "who": "",
+        "starts": "The extra benefit payment is set for January 2027."
+      }
     },
     {
       "id": "pl-2026-1713",
@@ -222,19 +272,6 @@
         "starts": "Most of it starts 14 days after it was published on 16 December 2026. The new refund decision starts 12 months after publication.",
         "part": true
       }
-    },
-    {
-      "id": "ca-45-1-c-42",
-      "iso": "124",
-      "country": "Canada",
-      "date": "2026-12-16",
-      "dateKind": "signed",
-      "title": "Grocery and Housing Affordability Act",
-      "lang": "en",
-      "url": "https://www.parl.ca/legisinfo/en/bill/45-1/c-42",
-      "source": "Parliament of Canada (LEGISinfo)",
-      "plainTitle": "Measures on affordability and housing",
-      "reach": 75
     },
     {
       "id": "ca-45-1-c-31",
@@ -910,6 +947,45 @@
       "plainTitle": "Changes to the code of criminal procedure",
       "reach": 40,
       "startsOn": "2027-03-01"
+    },
+    {
+      "id": "us-119publ158",
+      "iso": "840",
+      "country": "United States",
+      "date": "2026-12-09",
+      "dateKind": "signed",
+      "title": "Expanding Access to Capital for Rural Job Creators Act",
+      "lang": "en",
+      "url": "https://www.govinfo.gov/app/details/PLAW-119publ158",
+      "source": "US Government Publishing Office",
+      "plainTitle": "Expanding access to capital for businesses that create jobs in rural areas",
+      "reach": 35
+    },
+    {
+      "id": "us-119publ160",
+      "iso": "840",
+      "country": "United States",
+      "date": "2026-12-09",
+      "dateKind": "signed",
+      "title": "Skills-Based Federal Contracting Act of 2025",
+      "lang": "en",
+      "url": "https://www.govinfo.gov/app/details/PLAW-119publ160",
+      "source": "US Government Publishing Office",
+      "plainTitle": "Skills-based rules for federal contracting",
+      "reach": 30
+    },
+    {
+      "id": "us-119publ157",
+      "iso": "840",
+      "country": "United States",
+      "date": "2026-12-09",
+      "dateKind": "signed",
+      "title": "Recovery of Stolen Checks Act",
+      "lang": "en",
+      "url": "https://www.govinfo.gov/app/details/PLAW-119publ157",
+      "source": "US Government Publishing Office",
+      "plainTitle": "Recovery of stolen checks",
+      "reach": 30
     },
     {
       "id": "jp-508ac0000000092",
@@ -2625,7 +2701,18 @@
       "url": "https://www.legislation.gov.au/C2026A00099/asmade",
       "source": "Federal Register of Legislation",
       "plainTitle": "Changes to consumer protection rules for telecommunications",
-      "reach": 70
+      "reach": 70,
+      "card": {
+        "headline": "Australia requires certain telecom companies to register before serving the public",
+        "changes": [
+          "Certain telecom companies may not sell or offer certain services to the public unless they are registered with the regulator, called the ACMA.",
+          "Companies must follow the registered industry codes that cover them. Before, this was voluntary unless the regulator ordered a company to comply.",
+          "The regulator can cancel a company's registration. It must first write to the company to say what it plans to do."
+        ],
+        "who": "People who use telecom services, the companies that sell them, and telemarketing and fax marketing firms.",
+        "starts": "The industry code rules started on 27 October 2026. Registration starts on a date still to be set, or after 12 months at the latest.",
+        "part": true
+      }
     },
     {
       "id": "au-c2026a00101",
@@ -2859,7 +2946,17 @@
       "url": "https://www.recht.bund.de/eli/bund/bgbl-1/2026/307",
       "source": "Bundesgesetzblatt (recht.bund.de)",
       "plainTitle": "Child benefit to be paid without an application",
-      "reach": 75
+      "reach": 75,
+      "card": {
+        "headline": "Germany lets family offices grant child benefit for newborns without an application",
+        "changes": [
+          "After a birth, the family benefits office can go ahead without an application for child benefit. It may do this, but does not have to.",
+          "When a newborn gets a tax ID number, the federal tax office must quickly send the family benefits office data to check the claim.",
+          "If parents with equal rights do not say who should get the money, the office picks one in these cases. Parents can still name someone later."
+        ],
+        "who": "Parents of newborn babies, plus the family benefits offices and the federal tax office.",
+        "starts": "It starts on 1 January 2027."
+      }
     },
     {
       "id": "de-2026-309",

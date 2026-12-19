@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T11:31:47Z",
+  "updatedAt": "2026-12-19T11:35:58Z",
   "sample": false,
   "articles": [
     {
@@ -91,7 +91,23 @@
       },
       "imageAlt": "Map showing the Strait of Hormuz between Iran and Oman",
       "checkedBy": "ai",
-      "importance": 82
+      "importance": 82,
+      "image": {
+        "src": "img/20261219-iran-says-mines-hit-two-tankers-in-hormuz-shippi-1600.jpg",
+        "width": 1600,
+        "srcset": "img/20261219-iran-says-mines-hit-two-tankers-in-hormuz-shippi-1600.jpg 1600w, img/20261219-iran-says-mines-hit-two-tankers-in-hormuz-shippi-800.jpg 800w",
+        "height": 1077,
+        "alt": "View over the town on Hormuz Island from the Portuguese fort, Iran in 1999",
+        "caption": "Illustrative image: View over the town on Hormuz Island from the Portuguese fort, Iran in 1999.",
+        "credit": "\"Hormuz Island, Iran 1999 VB (2)\" by Valdemar Bednarz / Wikimedia Commons / CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0) / https://commons.wikimedia.org/wiki/File:Hormuz_Island,_Iran_1999_VB_(2).jpg",
+        "creditHtml": "&ldquo;<a href=\"https://commons.wikimedia.org/wiki/File:Hormuz_Island,_Iran_1999_VB_(2).jpg\" rel=\"noopener\">Hormuz Island, Iran 1999 VB (2)</a>&rdquo; by Valdemar Bednarz / Wikimedia Commons / <a href=\"https://creativecommons.org/licenses/by-sa/4.0\" rel=\"license noopener\">CC BY-SA 4.0</a>",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "sourcePage": "https://commons.wikimedia.org/wiki/File:Hormuz_Island,_Iran_1999_VB_(2).jpg",
+        "provider": "commons",
+        "approved": true,
+        "auto": true
+      }
     },
     {
       "id": "20261219-bank-of-japan-raises-its-main-interest-rate-to-1",
@@ -283,7 +299,23 @@
       },
       "imageAlt": "An oil tanker sailing on calm, open sea under a clear sky",
       "checkedBy": "ai",
-      "importance": 80
+      "importance": 80,
+      "image": {
+        "src": "img/20261219-oil-price-rises-5-5-per-cent-in-a-week-as-iran-s-1600.jpg",
+        "width": 1600,
+        "srcset": "img/20261219-oil-price-rises-5-5-per-cent-in-a-week-as-iran-s-1600.jpg 1600w, img/20261219-oil-price-rises-5-5-per-cent-in-a-week-as-iran-s-800.jpg 800w",
+        "height": 1067,
+        "alt": "Oil pumpjack operating on a well in the Permian Basin near Monahans, Texas, one of the most productive oil-producing regions in the United States.",
+        "caption": "Illustrative image: Oil pumpjack operating on a well in the Permian Basin near Monahans, Texas, one of the most productive oil-producing regions in the United.",
+        "credit": "\"Oil pumpjack in the Permian Basin\" by Quintin Soloviev / Wikimedia Commons / CC BY 4.0 (https://creativecommons.org/licenses/by/4.0) / https://commons.wikimedia.org/wiki/File:Oil_pumpjack_in_the_Permian_Basin.jpg",
+        "creditHtml": "&ldquo;<a href=\"https://commons.wikimedia.org/wiki/File:Oil_pumpjack_in_the_Permian_Basin.jpg\" rel=\"noopener\">Oil pumpjack in the Permian Basin</a>&rdquo; by <a href=\"https://commons.wikimedia.org/wiki/User:Quintin_Soloviev\" rel=\"noopener\">Quintin Soloviev</a> / Wikimedia Commons / <a href=\"https://creativecommons.org/licenses/by/4.0\" rel=\"license noopener\">CC BY 4.0</a>",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+        "sourcePage": "https://commons.wikimedia.org/wiki/File:Oil_pumpjack_in_the_Permian_Basin.jpg",
+        "provider": "commons",
+        "approved": true,
+        "auto": true
+      }
     },
     {
       "id": "20261219-us-senate-passes-five-year-farm-bill-and-delays",
@@ -374,7 +406,23 @@
       "importance": 50,
       "audience": [
         "840"
-      ]
+      ],
+      "image": {
+        "src": "img/20261219-us-senate-passes-five-year-farm-bill-and-delays-1600.jpg",
+        "width": 1600,
+        "srcset": "img/20261219-us-senate-passes-five-year-farm-bill-and-delays-1600.jpg 1600w, img/20261219-us-senate-passes-five-year-farm-bill-and-delays-800.jpg 800w",
+        "height": 982,
+        "alt": "Outside during the US Capitol during the January 6, 2021 attack on the building",
+        "caption": "Illustrative image: Outside during the US Capitol during the January 6, 2021 attack on the building.",
+        "credit": "\"2021 storming of the United States Capitol DSC09254-2 (50820534063) (retouched)\" by Tyler Merbler from USA / Wikimedia Commons / CC BY 2.0 (https://creativecommons.org/licenses/by/2.0) / https://commons.wikimedia.org/wiki/File:2021_storming_of_the_United_States_Capitol_DSC09254-2_(50820534063)_(retouched).jpg",
+        "creditHtml": "&ldquo;<a href=\"https://commons.wikimedia.org/wiki/File:2021_storming_of_the_United_States_Capitol_DSC09254-2_(50820534063)_(retouched).jpg\" rel=\"noopener\">2021 storming of the United States Capitol DSC09254-2 (50820534063) (retouched)</a>&rdquo; by <a href=\"https://www.flickr.com/people/37527185@N05\" rel=\"noopener\">Tyler Merbler from USA</a> / Wikimedia Commons / <a href=\"https://creativecommons.org/licenses/by/2.0\" rel=\"license noopener\">CC BY 2.0</a>",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+        "sourcePage": "https://commons.wikimedia.org/wiki/File:2021_storming_of_the_United_States_Capitol_DSC09254-2_(50820534063)_(retouched).jpg",
+        "provider": "commons",
+        "approved": true,
+        "auto": true
+      }
     },
     {
       "id": "20261219-india-says-canada-will-invest-us-250-billion-ove",
@@ -586,7 +634,23 @@
       "importance": 27,
       "audience": [
         "231"
-      ]
+      ],
+      "image": {
+        "src": "img/20261219-ethiopia-s-central-bank-proposes-tripling-the-mi-1600.jpg",
+        "width": 1600,
+        "srcset": "img/20261219-ethiopia-s-central-bank-proposes-tripling-the-mi-1600.jpg 1600w, img/20261219-ethiopia-s-central-bank-proposes-tripling-the-mi-800.jpg 800w",
+        "height": 1067,
+        "alt": "Today, Ethiopia's capital Addis Ababa is a bustling centre of business and trade – as well as being home to the African Union's headquarters.",
+        "caption": "Illustrative image: Today, Ethiopia's capital Addis Ababa is a bustling centre of business and trade – as well as being home to the African Union's.",
+        "credit": "\"Golden opportunities in Ethiopia (8757866414)\" by DFID - UK Department for International Development / Wikimedia Commons / CC BY 2.0 (https://creativecommons.org/licenses/by/2.0) / https://commons.wikimedia.org/wiki/File:Golden_opportunities_in_Ethiopia_(8757866414).jpg",
+        "creditHtml": "&ldquo;<a href=\"https://commons.wikimedia.org/wiki/File:Golden_opportunities_in_Ethiopia_(8757866414).jpg\" rel=\"noopener\">Golden opportunities in Ethiopia (8757866414)</a>&rdquo; by <a href=\"https://www.flickr.com/people/14214150@N02\" rel=\"noopener\">DFID - UK Department for International Development</a> / Wikimedia Commons / <a href=\"https://creativecommons.org/licenses/by/2.0\" rel=\"license noopener\">CC BY 2.0</a>",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+        "sourcePage": "https://commons.wikimedia.org/wiki/File:Golden_opportunities_in_Ethiopia_(8757866414).jpg",
+        "provider": "commons",
+        "approved": true,
+        "auto": true
+      }
     },
     {
       "id": "20261219-ecb-tracker-shows-agreed-pay-growth-of-2-7-in-20",
@@ -689,7 +753,23 @@
         "372",
         "246",
         "703"
-      ]
+      ],
+      "image": {
+        "src": "img/20261219-ecb-tracker-shows-agreed-pay-growth-of-2-7-in-20-1600.jpg",
+        "width": 1600,
+        "srcset": "img/20261219-ecb-tracker-shows-agreed-pay-growth-of-2-7-in-20-1600.jpg 1600w, img/20261219-ecb-tracker-shows-agreed-pay-growth-of-2-7-in-20-800.jpg 800w",
+        "height": 1233,
+        "alt": "European Central Bank at Frankfurt , Germany",
+        "caption": "Illustrative image: European Central Bank at Frankfurt , Germany.",
+        "credit": "\"Europäische Zentralbank Frankfurt\" by Thomas Wolf , www.foto-tw.de / Wikimedia Commons / CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0/de/deed.en) / https://commons.wikimedia.org/wiki/File:Europ%C3%A4ische_Zentralbank_Frankfurt.jpg",
+        "creditHtml": "&ldquo;<a href=\"https://commons.wikimedia.org/wiki/File:Europ%C3%A4ische_Zentralbank_Frankfurt.jpg\" rel=\"noopener\">Europäische Zentralbank Frankfurt</a>&rdquo; by <a href=\"https://commons.wikimedia.org/wiki/User:Der_Wolf_im_Wald\" rel=\"noopener\">Thomas Wolf , www.foto-tw.de</a> / Wikimedia Commons / <a href=\"https://creativecommons.org/licenses/by-sa/3.0/de/deed.en\" rel=\"license noopener\">CC BY-SA 3.0</a>",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
+        "sourcePage": "https://commons.wikimedia.org/wiki/File:Europ%C3%A4ische_Zentralbank_Frankfurt.jpg",
+        "provider": "commons",
+        "approved": true,
+        "auto": true
+      }
     },
     {
       "id": "20261219-canada-s-retail-sales-fell-1-0-in-october-led-by",
@@ -779,7 +859,23 @@
       "importance": 32,
       "audience": [
         "124"
-      ]
+      ],
+      "image": {
+        "src": "img/20261219-canada-s-retail-sales-fell-1-0-in-october-led-by-1600.jpg",
+        "width": 1600,
+        "srcset": "img/20261219-canada-s-retail-sales-fell-1-0-in-october-led-by-1600.jpg 1600w, img/20261219-canada-s-retail-sales-fell-1-0-in-october-led-by-800.jpg 800w",
+        "height": 822,
+        "alt": "This is the first ISS 300PS by Giesecke+Devrient (G+D) installed at the Deutsche Bundesbank in 1986 and processing 8 banknotes per second.",
+        "caption": "Illustrative image: This is the first ISS 300PS by Giesecke+Devrient (G+D) installed at the Deutsche Bundesbank in 1986 and processing 8 banknotes per second.",
+        "credit": "\"Banknote Processing System ISS 300PS with transparent covers\" by SchmiAlf / Wikimedia Commons / CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0) / https://commons.wikimedia.org/wiki/File:Banknote_Processing_System_ISS_300PS_with_transparent_covers.jpg",
+        "creditHtml": "&ldquo;<a href=\"https://commons.wikimedia.org/wiki/File:Banknote_Processing_System_ISS_300PS_with_transparent_covers.jpg\" rel=\"noopener\">Banknote Processing System ISS 300PS with transparent covers</a>&rdquo; by <a href=\"https://commons.wikimedia.org/wiki/User:SchmiAlf\" rel=\"noopener\">SchmiAlf</a> / Wikimedia Commons / <a href=\"https://creativecommons.org/licenses/by-sa/4.0\" rel=\"license noopener\">CC BY-SA 4.0</a>",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "sourcePage": "https://commons.wikimedia.org/wiki/File:Banknote_Processing_System_ISS_300PS_with_transparent_covers.jpg",
+        "provider": "commons",
+        "approved": true,
+        "auto": true
+      }
     },
     {
       "id": "20261219-solar-now-provides-22-percent-of-cuba-s-electric",
