@@ -299,7 +299,7 @@
       },
       "imageAlt": "An oil tanker sailing on calm, open sea under a clear sky",
       "checkedBy": "ai",
-      "importance": 80,
+      "importance": 78,
       "image": {
         "src": "img/20261219-oil-price-rises-5-5-per-cent-in-a-week-as-iran-s-1600.jpg",
         "width": 1600,
@@ -403,10 +403,7 @@
       },
       "imageAlt": "Rows of green corn growing in a field on a farm in the United States",
       "checkedBy": "ai",
-      "importance": 50,
-      "audience": [
-        "840"
-      ],
+      "importance": 48,
       "image": {
         "src": "img/20261219-us-senate-passes-five-year-farm-bill-and-delays-1600.jpg",
         "width": 1600,
@@ -422,7 +419,10 @@
         "provider": "commons",
         "approved": true,
         "auto": true
-      }
+      },
+      "audience": [
+        "840"
+      ]
     },
     {
       "id": "20261219-india-says-canada-will-invest-us-250-billion-ove",
@@ -540,7 +540,7 @@
       },
       "imageAlt": "Stacked shipping containers and loading cranes at a cargo port",
       "checkedBy": "ai",
-      "importance": 52
+      "importance": 54
     },
     {
       "id": "20261219-ethiopia-s-central-bank-proposes-tripling-the-mi",
@@ -631,10 +631,7 @@
       },
       "imageAlt": "Ethiopian birr banknotes laid out on a plain table",
       "checkedBy": "ai",
-      "importance": 27,
-      "audience": [
-        "231"
-      ],
+      "importance": 24,
       "image": {
         "src": "img/20261219-ethiopia-s-central-bank-proposes-tripling-the-mi-1600.jpg",
         "width": 1600,
@@ -650,7 +647,10 @@
         "provider": "commons",
         "approved": true,
         "auto": true
-      }
+      },
+      "audience": [
+        "231"
+      ]
     },
     {
       "id": "20261219-ecb-tracker-shows-agreed-pay-growth-of-2-7-in-20",
@@ -739,21 +739,7 @@
       },
       "imageAlt": "Euro banknotes and coins laid out on a plain table",
       "checkedBy": "ai",
-      "importance": 33,
-      "audience": [
-        "276",
-        "250",
-        "380",
-        "724",
-        "528",
-        "056",
-        "040",
-        "300",
-        "620",
-        "372",
-        "246",
-        "703"
-      ],
+      "importance": 30,
       "image": {
         "src": "img/20261219-ecb-tracker-shows-agreed-pay-growth-of-2-7-in-20-1600.jpg",
         "width": 1600,
@@ -769,7 +755,22 @@
         "provider": "commons",
         "approved": true,
         "auto": true
-      }
+      },
+      "numbers": true,
+      "audience": [
+        "276",
+        "250",
+        "380",
+        "724",
+        "528",
+        "056",
+        "040",
+        "300",
+        "620",
+        "372",
+        "246",
+        "703"
+      ]
     },
     {
       "id": "20261219-canada-s-retail-sales-fell-1-0-in-october-led-by",
@@ -856,10 +857,7 @@
       },
       "imageAlt": "Rows of new cars parked outside a car dealership",
       "checkedBy": "ai",
-      "importance": 32,
-      "audience": [
-        "124"
-      ],
+      "importance": 31,
       "image": {
         "src": "img/20261219-canada-s-retail-sales-fell-1-0-in-october-led-by-1600.jpg",
         "width": 1600,
@@ -875,7 +873,11 @@
         "provider": "commons",
         "approved": true,
         "auto": true
-      }
+      },
+      "numbers": true,
+      "audience": [
+        "124"
+      ]
     },
     {
       "id": "20261219-solar-now-provides-22-percent-of-cuba-s-electric",
@@ -1040,7 +1042,7 @@
       },
       "imageAlt": "A mobile phone showing a QR code for payment on a shop counter",
       "checkedBy": "ai",
-      "importance": 50,
+      "importance": 46,
       "audience": [
         "458"
       ]
@@ -1135,7 +1137,7 @@
       },
       "imageAlt": "European Union flags flying outside the European Commission building in Brussels",
       "checkedBy": "ai",
-      "importance": 48,
+      "importance": 50,
       "image": {
         "src": "img/20261218-eu-fines-tiktok-1-91-billion-euros-over-design-i-1600.jpg",
         "width": 1600,
@@ -1336,7 +1338,7 @@
       },
       "imageAlt": "High-voltage electricity pylons and power lines crossing open land under a clear sky",
       "checkedBy": "ai",
-      "importance": 58,
+      "importance": 56,
       "image": {
         "src": "img/20261218-nigeria-s-national-power-grid-fails-twice-within-1600.jpg",
         "width": 1600,
@@ -1450,7 +1452,7 @@
       },
       "imageAlt": "The stone front of the Bank of England building in the City of London",
       "checkedBy": "ai",
-      "importance": 52,
+      "importance": 47,
       "image": {
         "src": "img/20261217-bank-of-england-keeps-interest-rate-at-4-after-a-1600.jpg",
         "width": 1600,
@@ -2660,5 +2662,5 @@
   ],
   "marketsSample": false,
   "marketsUpdatedAt": "2026-12-19T10:42:48+00:00",
-  "rankedAt": "2026-12-19T11:31:58Z"
+  "rankedAt": "2026-12-19T11:46:59Z"
 }
