@@ -91,7 +91,7 @@
       },
       "imageAlt": "Map showing the Strait of Hormuz between Iran and Oman",
       "checkedBy": "ai",
-      "importance": 82,
+      "importance": 80,
       "image": {
         "src": "img/20261219-iran-says-mines-hit-two-tankers-in-hormuz-shippi-1600.jpg",
         "width": 1600,
@@ -209,7 +209,10 @@
       },
       "imageAlt": "The Bank of Japan headquarters building in Tokyo, seen from the street",
       "checkedBy": "ai",
-      "importance": 66
+      "importance": 58,
+      "audience": [
+        "392"
+      ]
     },
     {
       "id": "20261219-oil-price-rises-5-5-per-cent-in-a-week-as-iran-s",
@@ -299,7 +302,7 @@
       },
       "imageAlt": "An oil tanker sailing on calm, open sea under a clear sky",
       "checkedBy": "ai",
-      "importance": 78,
+      "importance": 76,
       "image": {
         "src": "img/20261219-oil-price-rises-5-5-per-cent-in-a-week-as-iran-s-1600.jpg",
         "width": 1600,
@@ -403,7 +406,7 @@
       },
       "imageAlt": "Rows of green corn growing in a field on a farm in the United States",
       "checkedBy": "ai",
-      "importance": 48,
+      "importance": 50,
       "image": {
         "src": "img/20261219-us-senate-passes-five-year-farm-bill-and-delays-1600.jpg",
         "width": 1600,
@@ -540,7 +543,11 @@
       },
       "imageAlt": "Stacked shipping containers and loading cranes at a cargo port",
       "checkedBy": "ai",
-      "importance": 54
+      "importance": 48,
+      "audience": [
+        "356",
+        "124"
+      ]
     },
     {
       "id": "20261219-ethiopia-s-central-bank-proposes-tripling-the-mi",
@@ -739,7 +746,7 @@
       },
       "imageAlt": "Euro banknotes and coins laid out on a plain table",
       "checkedBy": "ai",
-      "importance": 30,
+      "importance": 32,
       "image": {
         "src": "img/20261219-ecb-tracker-shows-agreed-pay-growth-of-2-7-in-20-1600.jpg",
         "width": 1600,
@@ -758,18 +765,26 @@
       },
       "numbers": true,
       "audience": [
-        "276",
-        "250",
-        "380",
-        "724",
-        "528",
-        "056",
         "040",
-        "300",
-        "620",
-        "372",
+        "056",
+        "100",
+        "191",
+        "196",
+        "233",
         "246",
-        "703"
+        "250",
+        "276",
+        "300",
+        "372",
+        "380",
+        "428",
+        "440",
+        "442",
+        "528",
+        "620",
+        "703",
+        "705",
+        "724"
       ]
     },
     {
@@ -857,7 +872,7 @@
       },
       "imageAlt": "Rows of new cars parked outside a car dealership",
       "checkedBy": "ai",
-      "importance": 31,
+      "importance": 30,
       "image": {
         "src": "img/20261219-canada-s-retail-sales-fell-1-0-in-october-led-by-1600.jpg",
         "width": 1600,
@@ -952,7 +967,10 @@
       },
       "imageAlt": "Solar panels on a flat rooftop under a clear blue sky",
       "checkedBy": "ai",
-      "importance": 40
+      "importance": 33,
+      "audience": [
+        "192"
+      ]
     },
     {
       "id": "20261219-malaysian-banks-set-temporary-rm10-000-limit-on",
@@ -1042,7 +1060,7 @@
       },
       "imageAlt": "A mobile phone showing a QR code for payment on a shop counter",
       "checkedBy": "ai",
-      "importance": 46,
+      "importance": 48,
       "audience": [
         "458"
       ]
@@ -1137,7 +1155,7 @@
       },
       "imageAlt": "European Union flags flying outside the European Commission building in Brussels",
       "checkedBy": "ai",
-      "importance": 50,
+      "importance": 48,
       "image": {
         "src": "img/20261218-eu-fines-tiktok-1-91-billion-euros-over-design-i-1600.jpg",
         "width": 1600,
@@ -1153,7 +1171,35 @@
         "provider": "commons",
         "approved": true,
         "auto": true
-      }
+      },
+      "audience": [
+        "040",
+        "056",
+        "100",
+        "191",
+        "196",
+        "203",
+        "208",
+        "233",
+        "246",
+        "250",
+        "276",
+        "300",
+        "348",
+        "372",
+        "380",
+        "428",
+        "440",
+        "442",
+        "528",
+        "616",
+        "620",
+        "642",
+        "703",
+        "705",
+        "724",
+        "752"
+      ]
     },
     {
       "id": "20261218-un-warns-of-catastrophe-in-yemen-s-besieged-taiz",
@@ -1239,7 +1285,7 @@
       },
       "imageAlt": "Map of Yemen showing the city of Taiz, the capital Sana'a and the city of Aden",
       "checkedBy": "ai",
-      "importance": 85,
+      "importance": 78,
       "image": {
         "src": "img/20261218-un-warns-of-catastrophe-in-yemen-s-besieged-taiz-1600.jpg",
         "width": 1600,
@@ -1255,7 +1301,12 @@
         "provider": "commons",
         "approved": true,
         "auto": true
-      }
+      },
+      "audience": [
+        "887",
+        "682",
+        "512"
+      ]
     },
     {
       "id": "20261218-nigeria-s-national-power-grid-fails-twice-within",
@@ -1338,7 +1389,7 @@
       },
       "imageAlt": "High-voltage electricity pylons and power lines crossing open land under a clear sky",
       "checkedBy": "ai",
-      "importance": 56,
+      "importance": 57,
       "image": {
         "src": "img/20261218-nigeria-s-national-power-grid-fails-twice-within-1600.jpg",
         "width": 1600,
@@ -1452,7 +1503,7 @@
       },
       "imageAlt": "The stone front of the Bank of England building in the City of London",
       "checkedBy": "ai",
-      "importance": 47,
+      "importance": 50,
       "image": {
         "src": "img/20261217-bank-of-england-keeps-interest-rate-at-4-after-a-1600.jpg",
         "width": 1600,
@@ -2662,5 +2713,5 @@
   ],
   "marketsSample": false,
   "marketsUpdatedAt": "2026-12-19T10:42:48+00:00",
-  "rankedAt": "2026-12-19T11:46:59Z"
+  "rankedAt": "2026-12-19T11:51:42Z"
 }

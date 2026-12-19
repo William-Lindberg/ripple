@@ -1313,10 +1313,12 @@ let ZONE = null;
 const homeIso = () => store.get('ripple-country') || ZONE || guessCountry();
 const forReader = (a, home = homeIso()) => !(a.audience || []).length || a.audience.includes(home);
 const frontAll = () => ARTS.filter((a) => !a.offFront);
-/* on a quiet day the page is filled up to five stories with the most important ones from elsewhere, after the reader's own */
+/* on a quiet day the page is filled up to four stories with the most important ones from elsewhere, after the reader's own */
 function makeFront() {
   const home = homeIso(), all = frontAll(), mine = rankFront(all.filter((a) => forReader(a, home)));
-  return mine.length >= 5 ? mine : [...mine, ...rankFront(all.filter((a) => !mine.includes(a))).slice(0, 5 - mine.length)];
+  if (mine.length >= 4) return mine;
+  const rest = rankFront(all.filter((a) => !mine.includes(a))), big = rest.filter((a) => a.topic === 'World'); // another country's money news comes last
+  return [...mine, ...big, ...rest.filter((a) => !big.includes(a))].slice(0, 4);
 }
 /* "New": stories that came after the reader's last visit (kept on the device only) */
 const lastSeen = sstore.get('ripple-since') ?? store.get('ripple-seen') ?? '';
