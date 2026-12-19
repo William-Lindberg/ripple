@@ -2,14 +2,14 @@
    News must be fresh, so pages and data are always fetched from the network first; the saved copy is only
    used when there is no connection or a very slow one. The font and map library (lib/) never change, so they come from
    the saved copy. */
-const CACHE = 'ripple-v17';
+const CACHE = 'ripple-v18';
 const SLOW = 4000; // after this many milliseconds on a bad connection, the saved copy is shown
 const SHELL = ['./', './index.html', './manifest.webmanifest', './icons/icon-192.png',
   './lib/inter-latin.woff2', './lib/d3.min.js', './lib/topojson.min.js', './lib/zones.json',
   './data/news.json', './data/countries.json', './data/site.json', './data/world-110m.json', './data/laws.json', './data/elections.json'];
 
 self.addEventListener('install', (e) => {
-  e.waitUntil(caches.open(CACHE).then((c) => c.addAll(SHELL)).catch(() => {}).then(() => self.skipWaiting()));
+  e.waitUntil(caches.open(CACHE).then((c) => c.addAll(SHELL.map((u) => new Request(u, { cache: 'no-cache' })))).catch(() => {}).then(() => self.skipWaiting()));
 });
 
 self.addEventListener('activate', (e) => {
@@ -23,7 +23,8 @@ self.addEventListener('fetch', (e) => {
   e.respondWith((async () => {
     const hit = await caches.match(req);
     if (hit && new URL(req.url).pathname.includes('/lib/')) return hit;
-    const net = fetch(req).then((res) => {
+    // a page is always asked for again: the browser would otherwise keep its own copy for ten minutes
+    const net = fetch(req.mode === 'navigate' ? new Request(req, { cache: 'no-cache' }) : req).then((res) => {
       if (res.ok) { const copy = res.clone(); caches.open(CACHE).then((c) => c.put(req, copy)).catch(() => {}); }
       return res;
     });
