@@ -701,24 +701,20 @@
     {
       "id": "us10y",
       "label": "US 10-year government loan rate",
-      "value": "4.99%",
-      "change": 1.8,
+      "value": "4.98%",
+      "change": -0.2,
       "changePeriod": "day",
-      "note": "US long-term borrowing dearer; mortgage rates may edge up",
+      "note": "US long-term borrowing a bit cheaper; mortgage rates may ease",
       "term": "Bond yield",
-      "asOf": "2026-12-17",
-      "prev": 4.9,
-      "prevAsOf": "2026-12-16",
+      "asOf": "2026-12-18",
+      "prev": 4.99,
+      "prevAsOf": "2026-12-17",
       "source": "US Treasury (daily par yield curve)",
       "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve",
       "license": "Public domain (US government work)",
       "sample": false,
       "stale": false,
       "history": [
-        [
-          "2026-09-08",
-          4.8
-        ],
         [
           "2026-09-09",
           4.83
@@ -994,21 +990,25 @@
         [
           "2026-12-17",
           4.99
+        ],
+        [
+          "2026-12-18",
+          4.98
         ]
       ],
-      "changePoints": 0.09
+      "changePoints": -0.01
     },
     {
       "id": "eur_usd",
       "label": "1 euro in dollars",
-      "value": "1.0711",
-      "change": 0.1,
+      "value": "1.0704",
+      "change": -0.1,
       "changePeriod": "day",
-      "note": "Euro buys a bit more in dollars",
+      "note": "Euro buys a bit less in dollars",
       "term": "Exchange rate",
-      "asOf": "2026-12-17",
-      "prev": 1.0704,
-      "prevAsOf": "2026-12-16",
+      "asOf": "2026-12-18",
+      "prev": 1.0711,
+      "prevAsOf": "2026-12-17",
       "source": "European Central Bank (euro reference rates)",
       "url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html",
       "license": "Free to reuse with the source named",
@@ -1270,20 +1270,24 @@
         [
           "2026-12-17",
           1.0711
+        ],
+        [
+          "2026-12-18",
+          1.0704
         ]
       ]
     },
     {
       "id": "eur_gbp",
       "label": "1 euro in pounds",
-      "value": "0.83848",
-      "change": -0.0,
+      "value": "0.83648",
+      "change": -0.2,
       "changePeriod": "day",
-      "note": "Euro worth about the same in pounds",
+      "note": "Euro buys a bit less in pounds",
       "term": "Exchange rate",
-      "asOf": "2026-12-17",
-      "prev": 0.83885,
-      "prevAsOf": "2026-12-16",
+      "asOf": "2026-12-18",
+      "prev": 0.83848,
+      "prevAsOf": "2026-12-17",
       "source": "European Central Bank (euro reference rates)",
       "url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html",
       "license": "Free to reuse with the source named",
@@ -1545,6 +1549,10 @@
         [
           "2026-12-17",
           0.83848
+        ],
+        [
+          "2026-12-18",
+          0.83648
         ]
       ]
     }
@@ -1652,6 +1660,6 @@
     }
   ],
   "marketsSample": false,
-  "marketsUpdatedAt": "2026-12-18T11:13:43+00:00",
+  "marketsUpdatedAt": "2026-12-19T10:42:48+00:00",
   "rankedAt": "2026-12-18T12:23:52Z"
 }
