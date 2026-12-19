@@ -6,7 +6,7 @@
 <title>Ripple: the news, explained for you</title>
 <script>
 /* theme before first paint: dark is the default, light is saved in localStorage */
-(function () { var t = 'dark'; try { t = localStorage.getItem('ripple-theme') === 'light' ? 'light' : 'dark'; } catch (e) {} document.documentElement.dataset.theme = t; document.documentElement.classList.add('loading'); try { if (localStorage.getItem('ripple-motion') === 'off') document.documentElement.dataset.motion = 'off'; } catch (e) {} })();
+(function () { var t = 'dark'; try { t = localStorage.getItem('ripple-theme') === 'light' ? 'light' : 'dark'; } catch (e) {} document.documentElement.dataset.theme = t; document.documentElement.classList.add('loading'); try { if (localStorage.getItem('ripple-numbers') === 'on') document.documentElement.dataset.numbers = 'on'; if (localStorage.getItem('ripple-motion') === 'off') document.documentElement.dataset.motion = 'off'; } catch (e) {} })();
 </script>
 <meta name="description" content="The day's news in plain English, with what each story means for you. Economy, world, politics, tech, climate and health.">
 <meta property="og:title" content="Ripple: the news, explained for you">
@@ -617,6 +617,13 @@ body{background:var(--bg)}
 .lt-foot{margin:14px 0 0;font:400 13px/1.5 var(--sans);color:var(--soft)}
 .lt-foot a{color:var(--accent-text);font-weight:600;text-underline-offset:3px}
 .fp-ai a:hover{text-decoration-thickness:2px}
+/* stories only, or stories with the numbers (prices, rates, pay check): the reader chooses, stories come first */
+html:not([data-numbers=on]) :is(#ticker,#markets,#fc-h,#fc,#fc~.fp-more,#paycheck){display:none!important}
+html[data-numbers=on] .numrow .off,html:not([data-numbers=on]) .numrow .on{display:none}
+.numrow{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px;margin:26px 0 0;padding:14px 18px;border:1px solid var(--line-2);font:400 15px/1.5 var(--sans);color:var(--soft)}
+.numrow button{min-height:44px;flex:none}
+.isnew{color:var(--accent-text);font-weight:700}
+#newbar{position:fixed;left:50%;bottom:84px;transform:translateX(-50%);z-index:60;box-shadow:0 8px 30px rgba(0,0,0,.45)}
 .fp-go{display:inline-flex;align-items:center;gap:12px;margin-top:16px;min-height:44px;font:600 16px/1.2 var(--sans);color:#fff;text-decoration:none}
 .fp-go:hover{text-decoration:underline;text-underline-offset:5px}
 .fp-go i{display:grid;place-items:center;flex:none;width:40px;height:40px;border-radius:50%;background:#f5c21b;color:#141414;font:700 18px/1 var(--sans)}
@@ -946,6 +953,8 @@ body{background:var(--bg)}
     <div class="fp-sh"><h2 id="ts-h" tabindex="-1" data-edit="home.top" data-edit-label="Title of this part">More stories</h2><span class="meta" id="prog"></span></div>
     <div class="fp-bento" id="tgrid"><div class="skel" style="height:360px"></div><div class="skel" style="height:360px"></div></div>
    </section>
+
+   <div class="numrow"><span class="off">Like numbers? See prices, interest rates and a check on your pay.</span><span class="on">You also see prices, interest rates and the pay check.</span><button class="btn ghost" type="button" id="numbtn" aria-pressed="false"><span class="off">Show the numbers</span><span class="on">Hide the numbers</span></button></div>
 
    <section class="sec" id="for-you" aria-labelledby="fy-h">
     <div class="sh"><h2 id="fy-h" tabindex="-1" data-edit="home.you" data-edit-label="Title of this part">What it means for you</h2><span class="meta" id="fy-meta"></span></div>
@@ -1291,9 +1300,11 @@ function renderDevBar() {
 
 /* ================= front page ================= */
 /* The order of the day. Stories: how important (a score Claude gives after each news run, data/news.json "importance")
-   minus a little for every hour after the first half day, so big news stays on top and old news sinks. */
+   minus some for every hour after the first six, so yesterday's news makes room for today's. A story that is mainly a
+   new figure ("numbers" in data/news.json) sits lower, unless the reader asked for the numbers. */
+const numbersOn = () => document.documentElement.dataset.numbers === 'on';
 const ageH = (t) => Math.max(0, (Date.now() - Date.parse(t)) / 36e5);
-const storyScore = (a) => (Number.isFinite(a.importance) ? a.importance : 50) + ((a.audience || []).length ? 20 : 0) - Math.max(0, ageH(a.updatedAt || a.publishedAt) - 12) * 0.6;
+const storyScore = (a) => (Number.isFinite(a.importance) ? a.importance : 50) + ((a.audience || []).length ? 20 : 0) - Math.max(0, ageH(a.updatedAt || a.publishedAt) - 6) * 1.5 - (a.numbers && !numbersOn() ? 25 : 0);
 const rankFront = (list) => list.map((a, i) => [a, storyScore(a), i]).sort((p, q) => q[1] - p[1] || p[2] - q[2]).map((x) => x[0]);
 /* World news is for everyone. A story that mostly matters in one or a few countries ("audience" in data/news.json) is
    only on the front page of readers there; search, country pages and the list of all stories always have everything.
@@ -1303,6 +1314,20 @@ const homeIso = () => store.get('ripple-country') || ZONE || guessCountry();
 const forReader = (a, home = homeIso()) => !(a.audience || []).length || a.audience.includes(home);
 const frontAll = () => ARTS.filter((a) => !a.offFront);
 function makeFront() { const home = homeIso(), all = frontAll(), mine = all.filter((a) => forReader(a, home)); return rankFront(mine.length >= 4 ? mine : all); }
+/* "New": stories that came after the reader's last visit (kept on the device only) */
+const lastSeen = sstore.get('ripple-since') ?? store.get('ripple-seen') ?? '';
+function noteSeen() { sstore.set('ripple-since', lastSeen); store.set('ripple-seen', ARTS.reduce((m, a) => (a.publishedAt > m ? a.publishedAt : m), '')); }
+const newTag = (a) => (lastSeen && a.publishedAt > lastSeen && !read.has(a.id) ? '<b class="isnew">New</b>' : '');
+function setNumbers(on) {
+  if (on === numbersOn()) return;
+  if (on) document.documentElement.dataset.numbers = 'on'; else delete document.documentElement.dataset.numbers;
+  store.set('ripple-numbers', on ? 'on' : 'off'); $('#numbtn').setAttribute('aria-pressed', String(on));
+  if (ARTS.length) { FRONT = makeFront(); renderAll(); }
+}
+$('#numbtn').addEventListener('click', () => setNumbers(!numbersOn()));
+$('#numbtn').setAttribute('aria-pressed', String(numbersOn()));
+document.addEventListener('click', (e) => { if (e.target.closest('[data-paycheck],a[href="#markets"]')) setNumbers(true); }, true);
+if (['#markets', '#make-sense'].includes(location.hash)) document.documentElement.dataset.numbers = 'on';
 /* news words: the ones in today's stories first */
 function rankTerms(gloss, arts) {
   const text = arts.map((a) => [a.headline, a.dek, a.whyItMatters, ...(a.keyPoints || []), ...(a.body || [])].join(' ')).join(' ').toLowerCase();
@@ -1459,7 +1484,7 @@ function renderLatest() {
   const left = frontAll().length - FRONT.length;
   const upd = NEWS && NEWS.updatedAt ? new Date(NEWS.updatedAt) : null;
   const when = upd && !isNaN(upd) ? `Updated ${timeEl(NEWS.updatedAt, upd.toLocaleTimeString([], { hour: '2-digit', minute: '2-digit' }))} · ` : '';
-  $('#latest-box').innerHTML = `<ol>${FRONT.slice(1, afterList()).map((a) => `<li><div><a href="${pageOf(a.id)}">${esc(a.headline)}</a><span class="meta">${(a.audience || []).length ? '<b style="color:var(--acc,#f5c21b)">For your country</b>' : ''}<span>${esc(a.topic)} · ${timeEl(a.publishedAt, ago(a.publishedAt))}</span>${srcLine(a)}</span></div></li>`).join('')}</ol><p class="lt-foot">${when}${left ? `${plural(left, 'story', 'stories')} that mostly ${left === 1 ? 'matters' : 'matter'} in other countries ${left === 1 ? 'is' : 'are'} not shown here. ` : ''}<a href="a/">Every story we have published</a> · <a href="#search">Search</a></p>`;
+  $('#latest-box').innerHTML = `<ol>${FRONT.slice(1, afterList()).map((a) => `<li><div><a href="${pageOf(a.id)}">${esc(a.headline)}</a><span class="meta">${(a.audience || []).length ? '<b class="isnew">For your country</b>' : ''}${newTag(a)}<span>${esc(a.topic)} · ${timeEl(a.publishedAt, ago(a.publishedAt))}</span>${srcLine(a)}</span></div></li>`).join('')}</ol><p class="lt-foot">${when}${left ? `${plural(left, 'story', 'stories')} that mostly ${left === 1 ? 'matters' : 'matter'} in other countries ${left === 1 ? 'is' : 'are'} not shown here. ` : ''}<a href="a/">Every story we have published</a> · <a href="#search">Search</a></p>`;
   const kp = smallEdition() && FRONT[0] ? (FRONT[0].keyPoints || []).slice(0, 3) : []; // room for the main story in short
   $('#rail-kp').innerHTML = kp.length ? `<h3>The main story in ${kp.length} points</h3><ul>${kp.map((p) => `<li>${esc(p)}</li>`).join('')}</ul>` : '';
 }
@@ -2296,17 +2321,28 @@ function renderAll() {
 function loadNews() {
   return Promise.all([get('data/news.json'), zonesDone]).then(([n]) => {
     NEWS = n; ARTS = calmDev(n.articles || []); FRONT = makeFront(); GLOSS = rankTerms(n.glossary || [], FRONT);
-    renderAll(); countriesDone.then(() => { route(); });
+    renderAll(); noteSeen(); countriesDone.then(() => { route(); });
   }).catch((e) => { console.error(e); document.documentElement.classList.remove('loading', 'has-dev'); $('#v-home').hidden = false; $$('.vskel').forEach((x) => x.remove()); fail($('#lead'), "Couldn't load the stories.", loadNews); fail($('#tgrid'), "Couldn't load the stories.", loadNews); });
 }
-/* a page left open for a while: when the reader comes back and there is a newer edition, show it on the front page */
-const opened = Date.now(); let newer = false, asked = opened;
-const toNewer = () => { if (newer && currentRoute.v === 'home') location.reload(); };
-document.addEventListener('visibilitychange', () => {
-  if (document.hidden || !NEWS || Date.now() - asked < 30 * 60e3) return;
+/* an open page looks for newer stories every three minutes, and when the reader comes back to it. At the top of the front
+   page it simply shows them; someone who is reading gets a button instead, so the page never jumps away */
+let newer = false, asked = Date.now();
+const newsKey = (n) => (n.articles || []).map((a) => a.id + (a.updatedAt || '') + (a.offFront ? 1 : 0)).join();
+function toNewer() {
+  if (!newer || currentRoute.v !== 'home') { const b = $('#newbar'); if (b) b.remove(); return; }
+  if (scrollY < 200) return location.reload();
+  if (!$('#newbar')) { document.body.insertAdjacentHTML('beforeend', '<button class="btn" type="button" id="newbar">New stories. Tap to see them</button>'); $('#newbar').onclick = () => { scrollTo(0, 0); location.reload(); }; }
+}
+function lookForNewer(wait) {
+  if (document.hidden || !NEWS || Date.now() - asked < wait) return;
   asked = Date.now();
-  get('data/news.json').then((n) => { newer = n.updatedAt !== NEWS.updatedAt; toNewer(); }).catch(() => {});
-});
+  get('data/news.json').then((n) => { newer = newsKey(n) !== newsKey(NEWS); toNewer(); }).catch(() => {});
+}
+document.addEventListener('visibilitychange', () => lookForNewer(60e3));
+addEventListener('pageshow', (e) => { if (e.persisted) lookForNewer(0); });
+addEventListener('online', () => lookForNewer(0));
+setInterval(() => lookForNewer(170e3), 180e3);
+setTimeout(() => lookForNewer(0), 20e3); // the first copy may have been a saved one (slow connection)
 addEventListener('hashchange', () => setTimeout(toNewer, 0));
 function loadCountries() {
   return Promise.all([get('data/countries.json'), zonesDone]).then(([cs]) => {
