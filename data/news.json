@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T14:17:41Z",
+  "updatedAt": "2026-12-19T14:20:27Z",
   "sample": false,
   "articles": [
     {
@@ -153,7 +153,23 @@
       "importance": 58,
       "audience": [
         "250"
-      ]
+      ],
+      "image": {
+        "src": "img/20261219-france-passes-its-2027-budget-without-a-vote-aft-1600.jpg",
+        "width": 1600,
+        "srcset": "img/20261219-france-passes-its-2027-budget-without-a-vote-aft-1600.jpg 1600w, img/20261219-france-passes-its-2027-budget-without-a-vote-aft-800.jpg 800w",
+        "height": 1064,
+        "alt": "Michel de l'Hospital statue, Louis-Pierre Deseine, Palais Bourbon, Paris, 2016",
+        "caption": "Illustrative image: Michel de l'Hospital statue, Louis-Pierre Deseine, Palais Bourbon, Paris, 2016.",
+        "credit": "\"Michel de l'Hospital statue, Louis-Pierre Deseine, Palais Bourbon, Paris, 2016\" by DimiTalen / Wikimedia Commons / CC0 1.0 (http://creativecommons.org/publicdomain/zero/1.0/deed.en) / https://commons.wikimedia.org/wiki/File:Michel_de_l%27Hospital_statue,_Louis-Pierre_Deseine,_Palais_Bourbon,_Paris,_2016.jpg",
+        "creditHtml": "&ldquo;<a href=\"https://commons.wikimedia.org/wiki/File:Michel_de_l%27Hospital_statue,_Louis-Pierre_Deseine,_Palais_Bourbon,_Paris,_2016.jpg\" rel=\"noopener\">Michel de l&#x27;Hospital statue, Louis-Pierre Deseine, Palais Bourbon, Paris, 2016</a>&rdquo; by <a href=\"https://commons.wikimedia.org/wiki/User:DimiTalen\" rel=\"noopener\">DimiTalen</a> / Wikimedia Commons / <a href=\"http://creativecommons.org/publicdomain/zero/1.0/deed.en\" rel=\"license noopener\">CC0 1.0</a>",
+        "license": "CC0 1.0",
+        "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "sourcePage": "https://commons.wikimedia.org/wiki/File:Michel_de_l%27Hospital_statue,_Louis-Pierre_Deseine,_Palais_Bourbon,_Paris,_2016.jpg",
+        "provider": "commons",
+        "approved": true,
+        "auto": true
+      }
     },
     {
       "id": "20261219-drones-hit-three-merchant-ships-off-romania-s-bl",
@@ -458,7 +474,23 @@
         "108",
         "728",
         "178"
-      ]
+      ],
+      "image": {
+        "src": "img/20261219-imf-approves-about-755-million-for-dr-congo-as-e-1600.jpg",
+        "width": 1600,
+        "srcset": "img/20261219-imf-approves-about-755-million-for-dr-congo-as-e-1600.jpg 1600w, img/20261219-imf-approves-about-755-million-for-dr-congo-as-e-800.jpg 800w",
+        "height": 1506,
+        "alt": "The headquarters of the International Monetary Fund is located at 700 19th Street NW in the Foggy Bottom neighborhood of Washington, D.C.",
+        "caption": "Illustrative image: The headquarters of the International Monetary Fund is located at 700 19th Street NW in the Foggy Bottom neighborhood of Washington, D.C.",
+        "credit": "\"International Monetary Fund headquarters\" by APK / Wikimedia Commons / CC BY 4.0 (https://creativecommons.org/licenses/by/4.0) / https://commons.wikimedia.org/wiki/File:International_Monetary_Fund_headquarters.jpg",
+        "creditHtml": "&ldquo;<a href=\"https://commons.wikimedia.org/wiki/File:International_Monetary_Fund_headquarters.jpg\" rel=\"noopener\">International Monetary Fund headquarters</a>&rdquo; by <a href=\"https://commons.wikimedia.org/wiki/User:APK\" rel=\"noopener\">APK</a> / Wikimedia Commons / <a href=\"https://creativecommons.org/licenses/by/4.0\" rel=\"license noopener\">CC BY 4.0</a>",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+        "sourcePage": "https://commons.wikimedia.org/wiki/File:International_Monetary_Fund_headquarters.jpg",
+        "provider": "commons",
+        "approved": true,
+        "auto": true
+      }
     },
     {
       "id": "20261219-us-moves-ahead-with-nearly-7-billion-in-arms-sal",
@@ -627,7 +659,23 @@
         "422",
         "364",
         "760"
-      ]
+      ],
+      "image": {
+        "src": "img/20261219-us-moves-ahead-with-nearly-7-billion-in-arms-sal-1600.jpg",
+        "width": 1600,
+        "srcset": "img/20261219-us-moves-ahead-with-nearly-7-billion-in-arms-sal-1600.jpg 1600w, img/20261219-us-moves-ahead-with-nearly-7-billion-in-arms-sal-800.jpg 800w",
+        "height": 982,
+        "alt": "Outside during the US Capitol during the January 6, 2021 attack on the building",
+        "caption": "Illustrative image: Outside during the US Capitol during the January 6, 2021 attack on the building.",
+        "credit": "\"2021 storming of the United States Capitol DSC09254-2 (50820534063) (retouched)\" by Tyler Merbler from USA / Wikimedia Commons / CC BY 2.0 (https://creativecommons.org/licenses/by/2.0) / https://commons.wikimedia.org/wiki/File:2021_storming_of_the_United_States_Capitol_DSC09254-2_(50820534063)_(retouched).jpg",
+        "creditHtml": "&ldquo;<a href=\"https://commons.wikimedia.org/wiki/File:2021_storming_of_the_United_States_Capitol_DSC09254-2_(50820534063)_(retouched).jpg\" rel=\"noopener\">2021 storming of the United States Capitol DSC09254-2 (50820534063) (retouched)</a>&rdquo; by <a href=\"https://www.flickr.com/people/37527185@N05\" rel=\"noopener\">Tyler Merbler from USA</a> / Wikimedia Commons / <a href=\"https://creativecommons.org/licenses/by/2.0\" rel=\"license noopener\">CC BY 2.0</a>",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+        "sourcePage": "https://commons.wikimedia.org/wiki/File:2021_storming_of_the_United_States_Capitol_DSC09254-2_(50820534063)_(retouched).jpg",
+        "provider": "commons",
+        "approved": true,
+        "auto": true
+      }
     },
     {
       "id": "20261219-un-security-council-plans-a-caretaker-chief-afte",
@@ -2159,7 +2207,23 @@
       "importance": 40,
       "audience": [
         "192"
-      ]
+      ],
+      "image": {
+        "src": "img/20261219-solar-now-provides-22-percent-of-cuba-s-electric-1600.jpg",
+        "width": 1600,
+        "srcset": "img/20261219-solar-now-provides-22-percent-of-cuba-s-electric-1600.jpg 1600w, img/20261219-solar-now-provides-22-percent-of-cuba-s-electric-800.jpg 800w",
+        "height": 1067,
+        "alt": "Oil pumpjack operating on a well in the Permian Basin near Monahans, Texas, one of the most productive oil-producing regions in the United States.",
+        "caption": "Illustrative image: Oil pumpjack operating on a well in the Permian Basin near Monahans, Texas, one of the most productive oil-producing regions in the United.",
+        "credit": "\"Oil pumpjack in the Permian Basin\" by Quintin Soloviev / Wikimedia Commons / CC BY 4.0 (https://creativecommons.org/licenses/by/4.0) / https://commons.wikimedia.org/wiki/File:Oil_pumpjack_in_the_Permian_Basin.jpg",
+        "creditHtml": "&ldquo;<a href=\"https://commons.wikimedia.org/wiki/File:Oil_pumpjack_in_the_Permian_Basin.jpg\" rel=\"noopener\">Oil pumpjack in the Permian Basin</a>&rdquo; by <a href=\"https://commons.wikimedia.org/wiki/User:Quintin_Soloviev\" rel=\"noopener\">Quintin Soloviev</a> / Wikimedia Commons / <a href=\"https://creativecommons.org/licenses/by/4.0\" rel=\"license noopener\">CC BY 4.0</a>",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+        "sourcePage": "https://commons.wikimedia.org/wiki/File:Oil_pumpjack_in_the_Permian_Basin.jpg",
+        "provider": "commons",
+        "approved": true,
+        "auto": true
+      }
     },
     {
       "id": "20261219-malaysian-banks-set-temporary-rm10-000-limit-on",
@@ -2252,7 +2316,23 @@
       "importance": 55,
       "audience": [
         "458"
-      ]
+      ],
+      "image": {
+        "src": "img/20261219-malaysian-banks-set-temporary-rm10-000-limit-on-1600.jpg",
+        "width": 1600,
+        "srcset": "img/20261219-malaysian-banks-set-temporary-rm10-000-limit-on-1600.jpg 1600w, img/20261219-malaysian-banks-set-temporary-rm10-000-limit-on-800.jpg 800w",
+        "height": 822,
+        "alt": "This is the first ISS 300PS by Giesecke+Devrient (G+D) installed at the Deutsche Bundesbank in 1986 and processing 8 banknotes per second.",
+        "caption": "Illustrative image: This is the first ISS 300PS by Giesecke+Devrient (G+D) installed at the Deutsche Bundesbank in 1986 and processing 8 banknotes per second.",
+        "credit": "\"Banknote Processing System ISS 300PS with transparent covers\" by SchmiAlf / Wikimedia Commons / CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0) / https://commons.wikimedia.org/wiki/File:Banknote_Processing_System_ISS_300PS_with_transparent_covers.jpg",
+        "creditHtml": "&ldquo;<a href=\"https://commons.wikimedia.org/wiki/File:Banknote_Processing_System_ISS_300PS_with_transparent_covers.jpg\" rel=\"noopener\">Banknote Processing System ISS 300PS with transparent covers</a>&rdquo; by <a href=\"https://commons.wikimedia.org/wiki/User:SchmiAlf\" rel=\"noopener\">SchmiAlf</a> / Wikimedia Commons / <a href=\"https://creativecommons.org/licenses/by-sa/4.0\" rel=\"license noopener\">CC BY-SA 4.0</a>",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "sourcePage": "https://commons.wikimedia.org/wiki/File:Banknote_Processing_System_ISS_300PS_with_transparent_covers.jpg",
+        "provider": "commons",
+        "approved": true,
+        "auto": true
+      }
     },
     {
       "id": "20261218-eu-fines-tiktok-1-91-billion-euros-over-design-i",
