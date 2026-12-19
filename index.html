@@ -228,6 +228,13 @@ main{display:block;min-height:70vh}
 .latest .more{display:flex;justify-content:center;border-top:1px solid var(--line);padding:10px 0 6px}
 
 /* ===== for you ===== */
+.hi3{display:grid;gap:16px;grid-template-columns:minmax(0,1fr)}
+@media(min-width:1280px){.hi3{grid-template-columns:repeat(3,minmax(0,1fr));gap:24px}}
+.hitile{background:var(--accent-soft);border:1px solid var(--accent-line);border-radius:var(--r-md);padding:18px;display:grid;gap:10px;align-content:space-between}
+.hitile p{font:500 17px/1.45 var(--sans);color:var(--ink)}
+.hitile .from{font:400 13px/1.4 var(--sans);color:var(--soft)}
+.hitile .from a{color:var(--accent-text);font-weight:600;text-decoration:none}
+.hitile .from a:hover{text-decoration:underline}
 .subh{font:600 17px/1.3 var(--sans);margin:32px 0 12px;display:flex;align-items:baseline;gap:10px;flex-wrap:wrap}
 .fc{display:grid;gap:12px;grid-template-columns:repeat(2,minmax(0,1fr))}
 @media(min-width:1280px){.fc{grid-template-columns:repeat(4,minmax(0,1fr));gap:24px}}
@@ -803,7 +810,7 @@ html[data-numbers=on] .numrow .off,html:not([data-numbers=on]) .numrow .on{displ
  .fp-bento[data-n="1"] .fp-t:first-child,.fp-bento[data-n="2"] .fp-t:first-child,.fp-bento[data-n="4"] .fp-t:first-child{grid-row:auto}
 }
 .fp-kp:empty{display:none}
-.fp-kp{margin-top:4px;padding-top:16px}
+.fp-kp{margin-top:4px;padding-top:16px;border-top:1px solid var(--fpline)}
 .fp-kp h3{margin:0 0 10px;font:600 17px/1.25 var(--sans);letter-spacing:-.01em}
 .fp-rail .fp-kp ul{margin:0;padding:0;list-style:none}
 .fp-rail .fp-kp li{display:block;padding:0 0 10px 16px;border:0;counter-increment:none;font:400 15px/1.45 var(--sans);color:var(--body)}
@@ -857,46 +864,7 @@ html[data-numbers=on] .numrow .off,html:not([data-numbers=on]) .numrow .on{displ
 .phome>div{padding:18px 20px 12px}
 .phome>[hidden]{display:none}
 @media(min-width:900px){.phome.one{grid-template-columns:1fr}}
-#br-box{padding-top:16px}
-#br-box h2{margin:0 0 10px;font:600 17px/1.25 var(--sans);letter-spacing:-.01em}
-#br-box .prow{border-color:var(--fpline)}
-#br-box .btn{margin:6px 0 0}
-#br-box[hidden]{display:none}
-@media(min-width:900px){#el-list{display:grid;grid-template-columns:1fr 1fr;gap:0 40px}}
-html:not([data-numbers=on]) #for-you .sh{display:none}
-html:not([data-numbers=on]) #for-you{padding:0;border:0;background:none;margin-top:24px}
-html:not([data-numbers=on]) #for-you .tools{margin-top:0;grid-template-columns:1fr}
-/* "How it reaches you": the event, the rings, and the reader's side in big words */
-.reach{border-top:1px solid var(--fpline)}
-.rw{position:relative;display:grid;color:var(--soft);border-bottom:1px solid var(--fpline)}
-.rw.near{color:light-dark(#b98900,#f5c21b)}
-.rw .ev{position:relative;isolation:isolate;display:flex;align-items:flex-end;min-height:190px;padding:44px 16px 14px;overflow:hidden;background:#0c0c0d;color-scheme:dark}
-.rw .ev::before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(to top,rgba(5,5,6,.94) 8%,rgba(5,5,6,.66) 52%,rgba(5,5,6,.1) 92%)}
-.rw .ev>.art{position:absolute;inset:0;z-index:-2;aspect-ratio:auto;--art-bg:#0b0b0c;--art-land:#2b2c30;--c:#f5c21b}
-.rw .ev .cap{display:none}
-.rw .pc{position:absolute;top:8px;right:8px;max-width:calc(100% - 16px);padding:3px 7px;border-radius:4px;background:rgba(5,5,6,.72);font:500 11px/1.3 var(--sans);color:#c9cbce;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
-.rw h3{margin:0;font:600 19px/1.25 var(--sans);letter-spacing:-.015em;text-wrap:balance}
-.rw h3 a{color:#fff;text-decoration:none}
-.rw h3 a::before{content:"";position:absolute;inset:0;z-index:1}
-.rw:hover h3 a,.rw:focus-within h3 a{text-decoration:underline;text-underline-offset:4px}
-.rw .waves{display:block;width:100%;height:30px}
-.rw .to{padding:2px 0 22px;min-width:0}
-.rw .to p{margin:0;font:500 clamp(20px,5.6vw,23px)/1.3 var(--sans);letter-spacing:-.02em;color:var(--ink);text-wrap:pretty}
-.rw .to p a{color:inherit;text-decoration:none}
-.rw .ft{display:flex;align-items:baseline;flex-wrap:wrap;gap:2px 12px;margin-top:12px;font:400 13px/1.45 var(--sans);color:var(--soft)}
-.rw .ft .src{margin:0;max-width:100%}
-@media(max-width:767px){.rw .waves:not(.down){display:none}}
-@media(min-width:768px){
- .rw .waves.down{display:none}
- .rw{grid-template-columns:minmax(0,5fr) 110px minmax(0,7fr);align-items:stretch}
- .rw .ev{min-height:210px;padding:48px 20px 18px}
- .rw .waves{height:100%}
- .rw .to{align-self:center;padding:24px 0 24px 8px}
- .rw .to p{font-size:clamp(21px,2vw,26px);max-width:27em}
- .rw:first-child .ev{min-height:300px}
- .rw:first-child h3{font-size:26px;line-height:1.15}
- .rw:first-child .to p{font-size:clamp(26px,2.9vw,38px);line-height:1.16;letter-spacing:-.03em}
-}
+.brt{margin:2px 0 0;font:400 15px/1.5 var(--sans);color:var(--soft)}
 #inshort .btn{margin:8px 0 10px}
 .phome h2{font:700 22px/1.2 var(--sans);letter-spacing:-.02em;margin:0 0 8px}
 .phome .prow a{min-height:24px}
@@ -969,7 +937,7 @@ html:not([data-numbers=on]) #for-you .tools{margin-top:0;grid-template-columns:1
  <div class="view" id="v-home">
   <section class="fp-sky" id="top" aria-labelledby="home-h">
    <div class="wrap">
-    <h1 id="home-h" tabindex="-1" data-edit="home.slogan" data-edit-label="Big words at the top of the front page">What happened, and how it reaches you.</h1>
+    <h1 id="home-h" tabindex="-1" data-edit="home.slogan" data-edit-label="Big words at the top of the front page">Big news. Plain English.</h1>
     <p class="fp-ai">Written and fact-checked by AI, using official sources and news reports. <a href="#about">How it works</a></p>
    </div>
   </section>
@@ -978,27 +946,29 @@ html:not([data-numbers=on]) #for-you .tools{margin-top:0;grid-template-columns:1
    <div class="fp-strip" id="ticker" hidden><div id="ticker-in" role="group" aria-label="Money markets"></div></div>
    <div class="fp-front" id="today">
     <section class="fp-lead" id="lead" aria-label="Lead story"><div class="in"><div class="skel" style="height:96px;background:#1d1d1f"></div></div></section>
-    <aside class="fp-rail" id="latest" aria-label="News in brief">
-     <div id="br-box" hidden><h2 tabindex="-1">News in brief</h2><div id="br-list"></div><button class="btn ghost" type="button" id="br-more">Show more</button></div>
-     <div class="fp-kp" id="rail-kp"></div>
+    <aside class="fp-rail" id="latest" aria-labelledby="lt-h">
+     <div class="fp-rh"><h2 id="lt-h" tabindex="-1" data-edit="home.latest" data-edit-label="Title of this part">Today in one minute</h2></div>
      <div id="latest-box"></div>
+     <div class="fp-kp" id="rail-kp"></div>
     </aside>
    </div>
 
    <section class="fp-sec" id="top-stories" aria-labelledby="ts-h">
-    <div class="fp-sh"><h2 id="ts-h" tabindex="-1" data-edit="home.top" data-edit-label="Title of this part">How it reaches you</h2><span class="meta" id="prog"></span></div>
+    <div class="fp-sh"><h2 id="ts-h" tabindex="-1" data-edit="home.top" data-edit-label="Title of this part">More stories</h2><span class="meta" id="prog"></span></div>
     <div class="fp-bento" id="tgrid"><div class="skel" style="height:360px"></div><div class="skel" style="height:360px"></div></div>
    </section>
 
-   <section class="fp-sec phome one" id="inshort" aria-label="More news" hidden>
+   <section class="fp-sec phome" id="inshort" aria-label="More news" hidden>
+    <div class="fp-panel" id="br-box"><h2 tabindex="-1">News in brief</h2><div id="br-list"></div><button class="btn ghost" type="button" id="br-more">Show more</button></div>
     <div class="fp-panel" id="el-box"><h2 tabindex="-1">From other countries</h2><div id="el-list"></div><button class="btn ghost" type="button" id="el-more">Show more</button></div>
    </section>
 
    <div class="numrow"><span class="off">Like numbers? See prices, interest rates and a check on your pay.</span><span class="on">You also see prices, interest rates and the pay check.</span><button class="btn ghost" type="button" id="numbtn" aria-pressed="false"><span class="off">Show the numbers</span><span class="on">Hide the numbers</span></button></div>
 
    <section class="sec" id="for-you" aria-labelledby="fy-h">
-    <div class="sh"><h2 id="fy-h" tabindex="-1" data-edit="home.you" data-edit-label="Title of this part">In your country</h2><span class="meta" id="fy-meta"></span></div>
+    <div class="sh"><h2 id="fy-h" tabindex="-1" data-edit="home.you" data-edit-label="Title of this part">What it means for you</h2><span class="meta" id="fy-meta"></span></div>
     <label class="pick fy-pick" style="margin-bottom:16px"><span>Your country:</span><select id="cty-fy" aria-label="Your country"><option>Loading…</option></select></label>
+    <div class="hi3" id="hi3"></div>
     <h3 class="subh" id="fc-h">Your money forecast</h3>
     <div class="fc" id="fc"><div class="skel" style="height:220px;grid-column:1/-1"></div></div>
     <details class="fp-more"><summary>Where these figures come from</summary><p class="based" id="based"></p></details>
@@ -1420,7 +1390,7 @@ function photoCredit(a) {
    The next five are picture tiles and the rest are by topic. When every story already fits in the list,
    the tiles further down show the list's stories again, with a picture and a line of explanation */
 const smallEdition = () => FRONT.length < 4, afterList = () => 1 + Math.min(6, Math.max(0, FRONT.length - 1));
-const rowsEnd = () => (FRONT.length - afterList() >= PER ? afterList() : FRONT.length); // the rest goes to "Browse by topic", or stays here when it is only one or two
+const inTiles = () => { const rest = FRONT.slice(afterList(), afterList() + 5); return rest.length >= 2 ? rest : FRONT.slice(1, 6); };
 function renderLead() {
   const a = FRONT[0]; if (!a) return;
   const [lbl, line] = forLine(a);
@@ -1510,19 +1480,9 @@ function helpTiles() {
     { bar: 'How we work', icon: 'i-check', href: '#about', title: 'How we check every story', text: 'Where our facts come from, and how we fix mistakes.' },
   ].map(tile);
 }
-/* one story = one row: what happened on the left, what it does to the reader in big words on the right. The rings of
-   the logo run from one to the other: yellow when it touches the reader, grey when it only explains why it matters */
-const WAVES = `<svg class="waves" viewBox="0 0 120 200" preserveAspectRatio="xMinYMid slice" aria-hidden="true"><g fill="none" stroke="currentColor">${[34, 62, 90, 118].map((r, i) => `<circle cx="0" cy="100" r="${r}" stroke-width="${3 - i * 0.6}" stroke-opacity="${[1, 0.65, 0.38, 0.18][i]}"/>`).join('')}</g></svg>`;
-const WAVES_DOWN = `<svg class="waves down" viewBox="0 0 390 30" preserveAspectRatio="xMinYMin slice" aria-hidden="true"><g fill="none" stroke="currentColor">${[10, 17, 24].map((r, i) => `<circle cx="30" cy="0" r="${r}" stroke-width="${2.4 - i * 0.5}" stroke-opacity="${[1, 0.6, 0.3][i]}"/>`).join('')}</g></svg>`;
-function reachRow(a) {
-  const [lbl, line] = forLine(a), you = lbl === 'What it means for you';
-  return `<article class="rw${you ? ' near' : ''}" data-id="${esc(a.id)}"><div class="ev">${photoEl(a, '(min-width:768px) 480px, 100vw') || `<div class="art skel" data-art="${esc(a.id)}" data-kind="tile" aria-hidden="true"></div>`}
-  ${photoOf(a) ? `<span class="pc">Photo: ${esc(photoBy(photoOf(a)))}</span>` : ''}<h3><a href="${pageOf(a.id)}">${esc(a.headline)}</a></h3></div>${WAVES}${WAVES_DOWN}
-  <div class="to"><p><a href="${pageOf(a.id)}" tabindex="-1">${esc(line || txt(a.dek))}</a></p><div class="ft">${(a.audience || []).length && forReader(a) ? '<b class="isnew">For your country</b>' : ''}<span>${esc(a.topic)}</span><span class="mr meta">${metaRow(a)}</span>${srcLine(a)}</div></div></article>`;
-}
 function renderTop() {
-  const rows = FRONT.slice(1, rowsEnd()), few = rows.length < 2, tiles = few ? [...rows.map(storyTile), ...helpTiles()].slice(0, 3) : rows.map(reachRow); // links only when stories are few
-  const g = $('#tgrid'); g.className = few ? 'fp-bento' : 'reach'; g.innerHTML = tiles.join(''); g.dataset.n = String(tiles.length);
+  const own = inTiles().map(storyTile), tiles = own.length >= 2 ? own : [...own, ...helpTiles()].slice(0, 3); // links only when stories are few
+  const g = $('#tgrid'); g.innerHTML = tiles.join(''); g.dataset.n = String(tiles.length);
   $('#top-stories').hidden = !tiles.length;
   renderProgress(); fillArt(g);
 }
@@ -1539,19 +1499,18 @@ function renderProgress() {
   $('#end-upd').innerHTML = newest ? `Newest story: ${timeEl(newest, ago(newest))}.` : '';
   $('#end-h').textContent = all ? "You're up to date." : `That's ${fresh() ? "today's" : "this edition's"} essentials.`;
 }
-/* the side of the lead story: short items (renderShort), or the main story in points when there are none */
+/* "Today in one minute": the next most important stories after the lead, headline only, and then it ends */
 function renderLatest() {
   const upd = NEWS && NEWS.updatedAt ? new Date(NEWS.updatedAt) : null;
   const when = upd && !isNaN(upd) ? `Updated ${timeEl(NEWS.updatedAt, upd.toLocaleTimeString([], { hour: '2-digit', minute: '2-digit' }))} · ` : '';
-  const short = ARTS.some((a) => a.brief && !a.offFront); // without short items, the main story's points take their place; every story is shown once
-  $('#latest-box').innerHTML = `<p class="lt-foot">${when}<a href="a/">Every story we have published</a> · <a href="#search">Search</a></p>`;
-  const kp = (!short || smallEdition()) && FRONT[0] ? (FRONT[0].keyPoints || []).slice(0, 3) : []; // room for the main story in short
+  $('#latest-box').innerHTML = `<ol>${FRONT.slice(1, afterList()).map((a) => `<li><div><a href="${pageOf(a.id)}">${esc(a.headline)}</a><span class="meta">${(a.audience || []).length && forReader(a) ? '<b class="isnew">For your country</b>' : ''}${newTag(a)}<span>${esc(a.topic)} · ${timeEl(a.publishedAt, ago(a.publishedAt))}</span>${srcLine(a)}</span></div></li>`).join('')}</ol><p class="lt-foot">${when}<a href="a/">Every story we have published</a> · <a href="#search">Search</a></p>`;
+  const kp = smallEdition() && FRONT[0] ? (FRONT[0].keyPoints || []).slice(0, 3) : []; // room for the main story in short
   $('#rail-kp').innerHTML = kp.length ? `<h3>The main story in ${kp.length} points</h3><ul>${kp.map((p) => `<li>${esc(p)}</li>`).join('')}</ul>` : '';
 }
 /* two lists below the pictures: many short items, and the full stories that mostly matter somewhere else */
-const inShort = { br: 5, el: 8 };
+const inShort = { br: 8, el: 8 };
 function renderShort() {
-  const row = (a) => `<div class="prow" data-id="${esc(a.id)}"><a href="${pageOf(a.id)}">${esc(a.headline)}</a><span class="meta">${newTag(a)} ${esc((a.countries || []).slice(0, 2).map(countryName).join(', ') || rname(a.region))} · ${timeEl(a.publishedAt, ago(a.publishedAt))}</span></div>`;
+  const row = (a) => `<div class="prow" data-id="${esc(a.id)}"><a href="${pageOf(a.id)}">${esc(a.headline)}</a>${a.brief ? `<p class="brt">${esc(a.dek)}</p>` : ''}<span class="meta">${newTag(a)} ${esc((a.countries || []).slice(0, 2).map(countryName).join(', ') || rname(a.region))} · ${timeEl(a.publishedAt, ago(a.publishedAt))}</span></div>`;
   const score = (a) => storyScore(a) - (forReader(a) ? 0 : 25);
   const br = newestFirst(ARTS.filter((a) => a.brief && !a.offFront).sort((a, b) => score(b) - score(a)));
   const el = newestFirst(rankFront(frontAll().filter((a) => !FRONT.includes(a))));
@@ -1560,21 +1519,27 @@ function renderShort() {
     $(`#${k}-list`).innerHTML = list.slice(0, inShort[k]).map(row).join('');
     $(`#${k}-more`).hidden = list.length <= inShort[k];
   });
-  $('#inshort').hidden = !el.length;
+  $('#inshort').hidden = !br.length && !el.length; $('#inshort').classList.toggle('one', !br.length || !el.length);
 }
 ['br', 'el'].forEach((k) => $(`#${k}-more`).addEventListener('click', () => { const n = inShort[k]; inShort[k] += 12; renderShort(); const a = $$(`#${k}-list a`)[n]; if (a) a.focus(); }));
+function renderHighlights() {
+  const mine = me ? me.iso_n3 : null, isMine = (a) => !!mine && (a.countries || []).includes(mine);
+  const list = FRONT.slice(1).filter((a) => forLine(a)[0] === 'What it means for you'); // the lead's line is already at the top
+  $('#hi3').hidden = smallEdition(); // the tiles just above already say it
+  $('#hi3').innerHTML = smallEdition() ? '' : [...list.filter(isMine), ...list.filter((a) => !isMine(a))].slice(0, 3).map((a) => `<div class="hitile"><p>${esc(forLine(a)[1])}</p><p class="from">From: <a href="${pageOf(a.id)}">${esc(a.headline)}</a></p></div>`).join('');
+}
 /* stories by topic: three at a time, with arrows. With only a few stories there is nothing to browse, so it is hidden
    and the menu's Topics button opens the list of all stories instead */
 let topicSel = 'All', topicPage = 0;
 const PER = 3;
 function renderTopics() {
-  const sec = $('#topics'); sec.hidden = FRONT.length < afterList() + PER;
+  const sec = $('#topics'); sec.hidden = FRONT.length < afterList() + 5 + PER;
   $$('[data-menu="topics"],#tabbar [data-tab="topics"]').forEach((a) => a.setAttribute('href', sec.hidden ? '#search' : '#topics'));
   if (sec.hidden) return;
   const tabs = ['All', ...D.topics.filter((t) => FRONT.some((a) => a.topic === t))];
   if (!tabs.includes(topicSel)) topicSel = 'All';
   $('#ttabs').innerHTML = tabs.map((t) => `<button class="tab" type="button" role="tab" id="tab-${esc(tslug(t))}" aria-selected="${t === topicSel}" tabindex="${t === topicSel ? 0 : -1}" aria-controls="tpanel" data-t="${esc(t)}">${esc(t)}</button>`).join('');
-  const list = topicSel === 'All' ? FRONT.slice(afterList()) : FRONT.filter((a) => a.topic === topicSel), pages = Math.ceil(list.length / PER);
+  const list = topicSel === 'All' ? FRONT.slice(afterList() + 5) : FRONT.filter((a) => a.topic === topicSel), pages = Math.ceil(list.length / PER);
   topicPage = Math.min(Math.max(0, topicPage), pages - 1);
   const show = list.slice(topicPage * PER, topicPage * PER + PER), [back, fwd] = $$('#tarrows button');
   $('#tarrows').style.visibility = pages < 2 ? 'hidden' : ''; back.disabled = topicPage === 0; fwd.disabled = topicPage >= pages - 1;
@@ -1653,7 +1618,7 @@ function setCountry(id, auto = false) {
   renderMarkets(); calc();
   if (!ARTS.length) return;
   const f = makeFront();
-  if (f.map((a) => a.id).join() !== FRONT.map((a) => a.id).join()) { FRONT = f; renderAll(); } else renderTop();
+  if (f.map((a) => a.id).join() !== FRONT.map((a) => a.id).join()) { FRONT = f; renderAll(); } else { renderHighlights(); renderTop(); }
 }
 ['#cty-nav', '#cty-fy'].forEach((s) => $(s).addEventListener('change', (e) => setCountry(e.target.value)));
 function focusPicker() {
@@ -2381,7 +2346,7 @@ const fileMsg = location.protocol === 'file:' ? ' Open the site through a web se
 const fail = (el, msg, retry) => { el.innerHTML = `<div class="err" style="grid-column:1/-1"><span>${esc(msg + fileMsg)}</span><button class="btn ghost sm" type="button">Try again</button></div>`; el.querySelector('button').onclick = retry; };
 function renderAll() {
   derive(); buildIndex();
-  renderEditionWords(); renderNav(); renderDevBar(); renderLead(); renderCountryList(); renderTop(); renderLatest(); renderShort(); renderTopics(); renderRegions(); renderTerms(); renderMarkets(); orderSections();
+  renderEditionWords(); renderNav(); renderDevBar(); renderLead(); renderCountryList(); renderTop(); renderLatest(); renderShort(); renderHighlights(); renderTopics(); renderRegions(); renderTerms(); renderMarkets(); orderSections();
   countriesDone.then(() => { const cs = COUNTRIES.some(figSample), ms = NEWS.marketsSample ?? NEWS.sample;
     $('#fine-note').textContent = NEWS.sample ? 'Prototype: all stories and figures are samples, not live news'
       : 'Stories written with AI from official and public sources, then checked.' + (cs || ms ? ` ${[cs && 'Some country figures', ms && 'market numbers'].filter(Boolean).join(' and ')} are still samples.` : ' Figures come from official sources, named next to each one.'); });
